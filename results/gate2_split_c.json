@@ -1,0 +1,1206 @@
+{
+ "thresholds": {
+  "ifng_z_min": 22.064,
+  "ifng_sign_acc_min": 0.8,
+  "integrity": "100*valid >= 95*(valid+invalid) (integers), >=20 unique up and >=20 down"
+ },
+ "procedure": "exact 02b replay: shared rng(123) 1,000-perm and rng(7) 10,000-perm streams with caches, Colab greedy, candidate greedy, Colab T=0.7, candidate T=0.7; Gate 1 parse_genes lists reparsed from raw text",
+ "reference": {
+  "wetlab_concordance_z": 27.58,
+  "sign_accuracy": 0.8484,
+  "n_up": 510,
+  "n_down": 505
+ },
+ "generators": {
+  "outer_A_microglia": {
+   "colab_greedy_rescored": {
+    "n_up": 506,
+    "n_down": 506,
+    "signed_score": 0.09334281503719488,
+    "wetlab_concordance_z": 27.490847586772805,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.602285281325265,
+    "sign_accuracy": 0.8532494758909853,
+    "n_sign_evaluated": 954,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "GBP5",
+     "CD74",
+     "LYZ",
+     "HLA-DPA1",
+     "TMSB10",
+     "HLA-DPB1"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "MT-ND3",
+     "SELENOP",
+     "DAB2",
+     "CD84",
+     "ATP6AP2",
+     "MT-ND4",
+     "MT-CYB"
+    ]
+   },
+   "ifng_greedy": {
+    "n_up": 507,
+    "n_down": 497,
+    "signed_score": 0.09326808130021212,
+    "wetlab_concordance_z": 27.62642688127079,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.931785947411836,
+    "sign_accuracy": 0.8566912539515279,
+    "n_sign_evaluated": 949,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP5",
+     "GBP1",
+     "CD74",
+     "HLA-DPA1",
+     "LYZ",
+     "HLA-DPB1",
+     "TMSB10"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "APOC1",
+     "GPNMB",
+     "CD84",
+     "MT-CYB"
+    ],
+    "status": "truncated",
+    "n_gen_tokens": 2048
+   },
+   "colab_T0.7_rescored": {
+    "n_up": 510,
+    "n_down": 508,
+    "signed_score": 0.09095217734677935,
+    "wetlab_concordance_z": 26.990364255503003,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.82330885540994,
+    "sign_accuracy": 0.8482328482328483,
+    "n_sign_evaluated": 962,
+    "top10_up": [
+     "FGL2",
+     "CD74",
+     "HLA-DPA1",
+     "TMSB10",
+     "GBP5",
+     "LYZ",
+     "HLA-DPB1",
+     "HLA-DRA",
+     "HLA-DRB1",
+     "HLA-DRB5"
+    ],
+    "top10_down": [
+     "SPP1",
+     "FTH1",
+     "SELENOP",
+     "DAB2",
+     "APLP2",
+     "APOC1",
+     "GPNMB",
+     "MT-ND3",
+     "CD84",
+     "VSIG4"
+    ]
+   },
+   "ifng_T0.7_descriptive": {
+    "n_up": 500,
+    "n_down": 501,
+    "signed_score": 0.08863569049913049,
+    "wetlab_concordance_z": 26.081891109434082,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 25.813126690372002,
+    "sign_accuracy": 0.8461538461538461,
+    "n_sign_evaluated": 936,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "GBP5",
+     "IDO1",
+     "CXCL11",
+     "GBP1",
+     "LYZ",
+     "HLA-DPA1",
+     "SLAMF7",
+     "FGL2"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "MT-ND4",
+     "MT-ND1",
+     "APOC1",
+     "GPNMB"
+    ]
+   },
+   "smoke__k562_MYC_KD": {
+    "n_valid": 898,
+    "n_invalid_tokens": 0,
+    "n_up": 400,
+    "n_down": 498,
+    "status": "ok",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "ALAS2",
+     "BLVRB",
+     "FAM210B",
+     "GYPA",
+     "GYPB",
+     "HBG1",
+     "HBG2",
+     "HBZ",
+     "SLC25A37"
+    ],
+    "marker_hits_down_in_down": [
+     "ENO1",
+     "GAPDH",
+     "HMGA1",
+     "HSP90AA1",
+     "HSPD1",
+     "MYC",
+     "NCL",
+     "NME1",
+     "NOP56",
+     "NPM1",
+     "PPP1R14B",
+     "SRM",
+     "TOMM40"
+    ],
+    "marker_wrong_sign": [
+     "TFRC"
+    ],
+    "pass": true
+   },
+   "smoke__tahoe_Panobinostat_0.5uM": {
+    "n_valid": 988,
+    "n_invalid_tokens": 0,
+    "n_up": 497,
+    "n_down": 491,
+    "status": "truncated",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "AREG",
+     "H1-0",
+     "H1-2",
+     "H3-3B",
+     "HSP90AA1",
+     "STMN1"
+    ],
+    "marker_hits_down_in_down": [
+     "CA12",
+     "MDM2",
+     "SMAD3"
+    ],
+    "marker_wrong_sign": [],
+    "pass": true
+   },
+   "ifng_pass": true,
+   "role": "primary outer Arm 3 adapter (gated)"
+  },
+  "outer_A_astrocytes": {
+   "colab_greedy_rescored": {
+    "n_up": 506,
+    "n_down": 506,
+    "signed_score": 0.09334281503719488,
+    "wetlab_concordance_z": 27.490847586772805,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.602285281325265,
+    "sign_accuracy": 0.8532494758909853,
+    "n_sign_evaluated": 954,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "GBP5",
+     "CD74",
+     "LYZ",
+     "HLA-DPA1",
+     "TMSB10",
+     "HLA-DPB1"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "MT-ND3",
+     "SELENOP",
+     "DAB2",
+     "CD84",
+     "ATP6AP2",
+     "MT-ND4",
+     "MT-CYB"
+    ]
+   },
+   "ifng_greedy": {
+    "n_up": 504,
+    "n_down": 501,
+    "signed_score": 0.09605647528822568,
+    "wetlab_concordance_z": 26.40586284127253,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 28.031125099099103,
+    "sign_accuracy": 0.8548728813559322,
+    "n_sign_evaluated": 944,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP5",
+     "GBP1",
+     "CD74",
+     "HLA-DPA1",
+     "LYZ",
+     "HLA-DPB1",
+     "TMSB10"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "APOC1",
+     "GPNMB",
+     "CD84",
+     "MT-CYB"
+    ],
+    "status": "truncated",
+    "n_gen_tokens": 2048
+   },
+   "colab_T0.7_rescored": {
+    "n_up": 510,
+    "n_down": 508,
+    "signed_score": 0.09095217734677935,
+    "wetlab_concordance_z": 27.554117519288518,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.681234051910806,
+    "sign_accuracy": 0.8482328482328483,
+    "n_sign_evaluated": 962,
+    "top10_up": [
+     "FGL2",
+     "CD74",
+     "HLA-DPA1",
+     "TMSB10",
+     "GBP5",
+     "LYZ",
+     "HLA-DPB1",
+     "HLA-DRA",
+     "HLA-DRB1",
+     "HLA-DRB5"
+    ],
+    "top10_down": [
+     "SPP1",
+     "FTH1",
+     "SELENOP",
+     "DAB2",
+     "APLP2",
+     "APOC1",
+     "GPNMB",
+     "MT-ND3",
+     "CD84",
+     "VSIG4"
+    ]
+   },
+   "ifng_T0.7_descriptive": {
+    "n_up": 873,
+    "n_down": 0,
+    "signed_score": 0.0733363610857365,
+    "wetlab_concordance_z": 20.040147035585555,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 20.414007084399984,
+    "sign_accuracy": 0.6521739130434783,
+    "n_sign_evaluated": 460,
+    "top10_up": [
+     "CXCL9",
+     "GBP5",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "FGL2",
+     "LYZ",
+     "CD74",
+     "HLA-DPA1",
+     "SLAMF7"
+    ],
+    "top10_down": []
+   },
+   "smoke__k562_MYC_KD": {
+    "n_valid": 804,
+    "n_invalid_tokens": 0,
+    "n_up": 399,
+    "n_down": 405,
+    "status": "ok",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "ALAS2",
+     "BLVRB",
+     "FAM210B",
+     "GYPA",
+     "GYPB",
+     "HBG2",
+     "HBZ",
+     "SLC25A37"
+    ],
+    "marker_hits_down_in_down": [
+     "ENO1",
+     "GAPDH",
+     "HMGA1",
+     "HSP90AA1",
+     "HSPD1",
+     "MYC",
+     "NCL",
+     "NME1",
+     "NOP56",
+     "NPM1",
+     "PPP1R14B",
+     "SRM",
+     "TOMM40"
+    ],
+    "marker_wrong_sign": [
+     "TFRC"
+    ],
+    "pass": true
+   },
+   "smoke__tahoe_Panobinostat_0.5uM": {
+    "n_valid": 983,
+    "n_invalid_tokens": 0,
+    "n_up": 500,
+    "n_down": 483,
+    "status": "truncated",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "AREG",
+     "H1-0",
+     "H1-2",
+     "H3-3B",
+     "HSP90AA1",
+     "STMN1"
+    ],
+    "marker_hits_down_in_down": [
+     "CA12",
+     "MDM2",
+     "SMAD3"
+    ],
+    "marker_wrong_sign": [],
+    "pass": true
+   },
+   "ifng_pass": true,
+   "role": "primary outer Arm 3 adapter (gated)"
+  },
+  "outer_A_neurons": {
+   "colab_greedy_rescored": {
+    "n_up": 506,
+    "n_down": 506,
+    "signed_score": 0.09334281503719488,
+    "wetlab_concordance_z": 27.490847586772805,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.602285281325265,
+    "sign_accuracy": 0.8532494758909853,
+    "n_sign_evaluated": 954,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "GBP5",
+     "CD74",
+     "LYZ",
+     "HLA-DPA1",
+     "TMSB10",
+     "HLA-DPB1"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "MT-ND3",
+     "SELENOP",
+     "DAB2",
+     "CD84",
+     "ATP6AP2",
+     "MT-ND4",
+     "MT-CYB"
+    ]
+   },
+   "ifng_greedy": {
+    "n_up": 506,
+    "n_down": 502,
+    "signed_score": 0.0905934153210493,
+    "wetlab_concordance_z": 25.511223418105654,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.803359513850197,
+    "sign_accuracy": 0.8446808510638298,
+    "n_sign_evaluated": 940,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP5",
+     "GBP1",
+     "CD74",
+     "HLA-DPA1",
+     "LYZ",
+     "HLA-DPB1",
+     "TMSB10"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "APOC1",
+     "GPNMB",
+     "CD84",
+     "MT-CYB"
+    ],
+    "status": "truncated",
+    "n_gen_tokens": 2048
+   },
+   "colab_T0.7_rescored": {
+    "n_up": 510,
+    "n_down": 508,
+    "signed_score": 0.09095217734677935,
+    "wetlab_concordance_z": 25.990735923344992,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.776096929460866,
+    "sign_accuracy": 0.8482328482328483,
+    "n_sign_evaluated": 962,
+    "top10_up": [
+     "FGL2",
+     "CD74",
+     "HLA-DPA1",
+     "TMSB10",
+     "GBP5",
+     "LYZ",
+     "HLA-DPB1",
+     "HLA-DRA",
+     "HLA-DRB1",
+     "HLA-DRB5"
+    ],
+    "top10_down": [
+     "SPP1",
+     "FTH1",
+     "SELENOP",
+     "DAB2",
+     "APLP2",
+     "APOC1",
+     "GPNMB",
+     "MT-ND3",
+     "CD84",
+     "VSIG4"
+    ]
+   },
+   "ifng_T0.7_descriptive": {
+    "n_up": 42,
+    "n_down": 0,
+    "signed_score": 0.4489325418995413,
+    "wetlab_concordance_z": 24.93361081447057,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.0209907704984,
+    "sign_accuracy": 0.975609756097561,
+    "n_sign_evaluated": 41,
+    "top10_up": [
+     "CXCL9",
+     "GBP5",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "CXCL11",
+     "LYZ",
+     "MT2A",
+     "TNFSF10",
+     "FGL2"
+    ],
+    "top10_down": []
+   },
+   "smoke__k562_MYC_KD": {
+    "n_valid": 854,
+    "n_invalid_tokens": 2,
+    "n_up": 391,
+    "n_down": 463,
+    "status": "ok",
+    "valid_token_ratio_descriptive": 0.9976635514018691,
+    "marker_hits_up_in_up": [
+     "ALAS2",
+     "BLVRB",
+     "FAM210B",
+     "GYPA",
+     "GYPB",
+     "HBA1",
+     "HBA2",
+     "HBG2",
+     "HBZ",
+     "SLC25A37"
+    ],
+    "marker_hits_down_in_down": [
+     "ENO1",
+     "GAPDH",
+     "HMGA1",
+     "HSP90AA1",
+     "HSPD1",
+     "MYC",
+     "NCL",
+     "NME1",
+     "NOP56",
+     "NPM1",
+     "PPP1R14B",
+     "SRM",
+     "TOMM40"
+    ],
+    "marker_wrong_sign": [
+     "TFRC"
+    ],
+    "pass": true
+   },
+   "smoke__tahoe_Panobinostat_0.5uM": {
+    "n_valid": 997,
+    "n_invalid_tokens": 0,
+    "n_up": 499,
+    "n_down": 498,
+    "status": "truncated",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "AREG",
+     "H1-0",
+     "H1-2",
+     "H3-3B",
+     "HSP90AA1",
+     "STMN1"
+    ],
+    "marker_hits_down_in_down": [
+     "CA12",
+     "MDM2",
+     "SMAD3"
+    ],
+    "marker_wrong_sign": [
+     "E2F1"
+    ],
+    "pass": true
+   },
+   "ifng_pass": true,
+   "role": "primary outer Arm 3 adapter (gated)"
+  },
+  "outer_B_columbia": {
+   "colab_greedy_rescored": {
+    "n_up": 506,
+    "n_down": 506,
+    "signed_score": 0.09334281503719488,
+    "wetlab_concordance_z": 27.490847586772805,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.602285281325265,
+    "sign_accuracy": 0.8532494758909853,
+    "n_sign_evaluated": 954,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "GBP5",
+     "CD74",
+     "LYZ",
+     "HLA-DPA1",
+     "TMSB10",
+     "HLA-DPB1"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "MT-ND3",
+     "SELENOP",
+     "DAB2",
+     "CD84",
+     "ATP6AP2",
+     "MT-ND4",
+     "MT-CYB"
+    ]
+   },
+   "ifng_greedy": {
+    "n_up": 505,
+    "n_down": 502,
+    "signed_score": 0.09422947735442394,
+    "wetlab_concordance_z": 28.122379037559252,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.68574380236979,
+    "sign_accuracy": 0.8674443266171792,
+    "n_sign_evaluated": 943,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP5",
+     "GBP1",
+     "CD74",
+     "HLA-DPA1",
+     "HLA-DPB1",
+     "LYZ",
+     "TMSB10"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "APOC1",
+     "GPNMB",
+     "CD84",
+     "MT-CYB"
+    ],
+    "status": "truncated",
+    "n_gen_tokens": 2048
+   },
+   "colab_T0.7_rescored": {
+    "n_up": 510,
+    "n_down": 508,
+    "signed_score": 0.09095217734677935,
+    "wetlab_concordance_z": 25.780038677447926,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.616179338012884,
+    "sign_accuracy": 0.8482328482328483,
+    "n_sign_evaluated": 962,
+    "top10_up": [
+     "FGL2",
+     "CD74",
+     "HLA-DPA1",
+     "TMSB10",
+     "GBP5",
+     "LYZ",
+     "HLA-DPB1",
+     "HLA-DRA",
+     "HLA-DRB1",
+     "HLA-DRB5"
+    ],
+    "top10_down": [
+     "SPP1",
+     "FTH1",
+     "SELENOP",
+     "DAB2",
+     "APLP2",
+     "APOC1",
+     "GPNMB",
+     "MT-ND3",
+     "CD84",
+     "VSIG4"
+    ]
+   },
+   "ifng_T0.7_descriptive": {
+    "n_up": 67,
+    "n_down": 0,
+    "signed_score": 0.3091193448513834,
+    "wetlab_concordance_z": 22.43850722729735,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 22.286798473989133,
+    "sign_accuracy": 0.9333333333333333,
+    "n_sign_evaluated": 60,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "GBP5",
+     "IDO1",
+     "GBP1",
+     "CXCL11",
+     "SERPING1",
+     "HLA-DPA1",
+     "FGL2",
+     "CD74"
+    ],
+    "top10_down": []
+   },
+   "smoke__k562_MYC_KD": {
+    "n_valid": 778,
+    "n_invalid_tokens": 0,
+    "n_up": 356,
+    "n_down": 422,
+    "status": "ok",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "ALAS2",
+     "BLVRB",
+     "FAM210B",
+     "GYPA",
+     "GYPB",
+     "HBA2",
+     "HBZ",
+     "KEL",
+     "SLC25A37"
+    ],
+    "marker_hits_down_in_down": [
+     "ENO1",
+     "GAPDH",
+     "HMGA1",
+     "HSP90AA1",
+     "HSPD1",
+     "MYC",
+     "NCL",
+     "NME1",
+     "NOP56",
+     "NPM1",
+     "PPP1R14B",
+     "SRM",
+     "TOMM40"
+    ],
+    "marker_wrong_sign": [
+     "TFRC"
+    ],
+    "pass": true
+   },
+   "smoke__tahoe_Panobinostat_0.5uM": {
+    "n_valid": 991,
+    "n_invalid_tokens": 0,
+    "n_up": 503,
+    "n_down": 488,
+    "status": "truncated",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "AREG",
+     "H1-0",
+     "H1-2",
+     "H3-3B",
+     "HSP90AA1",
+     "STMN1"
+    ],
+    "marker_hits_down_in_down": [
+     "CA12",
+     "MDM2",
+     "SMAD3"
+    ],
+    "marker_wrong_sign": [
+     "MCM3"
+    ],
+    "pass": true
+   },
+   "ifng_pass": true,
+   "role": "primary outer Arm 3 adapter (gated)"
+  },
+  "arm4_B_microglia_only": {
+   "colab_greedy_rescored": {
+    "n_up": 506,
+    "n_down": 506,
+    "signed_score": 0.09334281503719488,
+    "wetlab_concordance_z": 27.490847586772805,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.602285281325265,
+    "sign_accuracy": 0.8532494758909853,
+    "n_sign_evaluated": 954,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "GBP5",
+     "CD74",
+     "LYZ",
+     "HLA-DPA1",
+     "TMSB10",
+     "HLA-DPB1"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "MT-ND3",
+     "SELENOP",
+     "DAB2",
+     "CD84",
+     "ATP6AP2",
+     "MT-ND4",
+     "MT-CYB"
+    ]
+   },
+   "ifng_greedy": {
+    "n_up": 501,
+    "n_down": 503,
+    "signed_score": 0.0894366638362363,
+    "wetlab_concordance_z": 27.48312315279882,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.15542506081351,
+    "sign_accuracy": 0.8568376068376068,
+    "n_sign_evaluated": 936,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP5",
+     "GBP1",
+     "CD74",
+     "HLA-DPA1",
+     "LYZ",
+     "HLA-DPB1",
+     "TMSB10"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "APOC1",
+     "GPNMB",
+     "CD84",
+     "MT-CYB"
+    ],
+    "status": "truncated",
+    "n_gen_tokens": 2048
+   },
+   "colab_T0.7_rescored": {
+    "n_up": 510,
+    "n_down": 508,
+    "signed_score": 0.09095217734677935,
+    "wetlab_concordance_z": 26.990364255503003,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.145429379100463,
+    "sign_accuracy": 0.8482328482328483,
+    "n_sign_evaluated": 962,
+    "top10_up": [
+     "FGL2",
+     "CD74",
+     "HLA-DPA1",
+     "TMSB10",
+     "GBP5",
+     "LYZ",
+     "HLA-DPB1",
+     "HLA-DRA",
+     "HLA-DRB1",
+     "HLA-DRB5"
+    ],
+    "top10_down": [
+     "SPP1",
+     "FTH1",
+     "SELENOP",
+     "DAB2",
+     "APLP2",
+     "APOC1",
+     "GPNMB",
+     "MT-ND3",
+     "CD84",
+     "VSIG4"
+    ]
+   },
+   "ifng_T0.7_descriptive": {
+    "n_up": 501,
+    "n_down": 496,
+    "signed_score": 0.09053010298246977,
+    "wetlab_concordance_z": 27.15569997450805,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.29030604096517,
+    "sign_accuracy": 0.8421610169491526,
+    "n_sign_evaluated": 944,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "LYZ",
+     "GBP1",
+     "GBP5",
+     "CD74",
+     "TMSB10",
+     "HLA-DPA1",
+     "HLA-DPB1"
+    ],
+    "top10_down": [
+     "MT-ND2",
+     "SPP1",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "ATP6AP2",
+     "GPNMB",
+     "CD84",
+     "CALM1"
+    ]
+   },
+   "smoke__k562_MYC_KD": {
+    "n_valid": 798,
+    "n_invalid_tokens": 0,
+    "n_up": 427,
+    "n_down": 371,
+    "status": "ok",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "ALAS2",
+     "BLVRB",
+     "FAM210B",
+     "GYPA",
+     "GYPB",
+     "HBG2",
+     "HBZ",
+     "SLC25A37"
+    ],
+    "marker_hits_down_in_down": [
+     "ENO1",
+     "GAPDH",
+     "HMGA1",
+     "HSP90AA1",
+     "HSPD1",
+     "MYC",
+     "NCL",
+     "NME1",
+     "NOP56",
+     "NPM1",
+     "PPP1R14B",
+     "SRM",
+     "TOMM40"
+    ],
+    "marker_wrong_sign": [
+     "TFRC"
+    ],
+    "pass": true
+   },
+   "smoke__tahoe_Panobinostat_0.5uM": {
+    "n_valid": 993,
+    "n_invalid_tokens": 0,
+    "n_up": 499,
+    "n_down": 494,
+    "status": "truncated",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "AREG",
+     "H1-0",
+     "H1-2",
+     "H3-3B",
+     "HSP90AA1",
+     "STMN1"
+    ],
+    "marker_hits_down_in_down": [
+     "CA12",
+     "MDM2",
+     "SMAD3"
+    ],
+    "marker_wrong_sign": [
+     "E2F1"
+    ],
+    "pass": true
+   },
+   "ifng_pass": true,
+   "role": "descriptive"
+  },
+  "frozen": {
+   "colab_greedy_rescored": {
+    "n_up": 506,
+    "n_down": 506,
+    "signed_score": 0.09334281503719488,
+    "wetlab_concordance_z": 27.490847586772805,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.602285281325265,
+    "sign_accuracy": 0.8532494758909853,
+    "n_sign_evaluated": 954,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "GBP5",
+     "CD74",
+     "LYZ",
+     "HLA-DPA1",
+     "TMSB10",
+     "HLA-DPB1"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "MT-ND3",
+     "SELENOP",
+     "DAB2",
+     "CD84",
+     "ATP6AP2",
+     "MT-ND4",
+     "MT-CYB"
+    ]
+   },
+   "ifng_greedy": {
+    "n_up": 507,
+    "n_down": 503,
+    "signed_score": 0.08899861401926551,
+    "wetlab_concordance_z": 26.332378492818943,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.099592244403905,
+    "sign_accuracy": 0.8301886792452831,
+    "n_sign_evaluated": 954,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP5",
+     "GBP1",
+     "CD74",
+     "HLA-DPA1",
+     "LYZ",
+     "HLA-DPB1",
+     "TMSB10"
+    ],
+    "top10_down": [
+     "SPP1",
+     "MT-ND2",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "APOC1",
+     "GPNMB",
+     "CD84",
+     "VSIG4"
+    ],
+    "status": "truncated",
+    "n_gen_tokens": 2048
+   },
+   "colab_T0.7_rescored": {
+    "n_up": 510,
+    "n_down": 508,
+    "signed_score": 0.09095217734677935,
+    "wetlab_concordance_z": 25.6442631472039,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 26.97026943026301,
+    "sign_accuracy": 0.8482328482328483,
+    "n_sign_evaluated": 962,
+    "top10_up": [
+     "FGL2",
+     "CD74",
+     "HLA-DPA1",
+     "TMSB10",
+     "GBP5",
+     "LYZ",
+     "HLA-DPB1",
+     "HLA-DRA",
+     "HLA-DRB1",
+     "HLA-DRB5"
+    ],
+    "top10_down": [
+     "SPP1",
+     "FTH1",
+     "SELENOP",
+     "DAB2",
+     "APLP2",
+     "APOC1",
+     "GPNMB",
+     "MT-ND3",
+     "CD84",
+     "VSIG4"
+    ]
+   },
+   "ifng_T0.7_descriptive": {
+    "n_up": 501,
+    "n_down": 505,
+    "signed_score": 0.09304620651448313,
+    "wetlab_concordance_z": 26.647039689992027,
+    "wetlab_p": 0.000999000999000999,
+    "wetlab_concordance_z_10k_perm": 27.237131217363363,
+    "sign_accuracy": 0.8444444444444444,
+    "n_sign_evaluated": 945,
+    "top10_up": [
+     "CXCL9",
+     "CXCL10",
+     "IDO1",
+     "GBP1",
+     "GBP5",
+     "HLA-A",
+     "LYZ",
+     "HLA-DPB1",
+     "HLA-DPA1",
+     "TMSB10"
+    ],
+    "top10_down": [
+     "MT-ND2",
+     "SPP1",
+     "APLP2",
+     "SELENOP",
+     "DAB2",
+     "MT-ND3",
+     "MT-ATP8",
+     "MT-ND1",
+     "APOC1",
+     "GPNMB"
+    ]
+   },
+   "smoke__k562_MYC_KD": {
+    "n_valid": 612,
+    "n_invalid_tokens": 1,
+    "n_up": 280,
+    "n_down": 332,
+    "status": "ok",
+    "valid_token_ratio_descriptive": 0.99836867862969,
+    "marker_hits_up_in_up": [
+     "ALAS2",
+     "BLVRB",
+     "FAM210B",
+     "GYPA",
+     "GYPB",
+     "HBZ",
+     "SLC25A37"
+    ],
+    "marker_hits_down_in_down": [
+     "ENO1",
+     "GAPDH",
+     "HMGA1",
+     "HSP90AA1",
+     "HSPD1",
+     "MYC",
+     "NCL",
+     "NME1",
+     "NOP56",
+     "NPM1",
+     "PPP1R14B",
+     "SRM",
+     "TOMM40"
+    ],
+    "marker_wrong_sign": [
+     "TFRC"
+    ],
+    "pass": true
+   },
+   "smoke__tahoe_Panobinostat_0.5uM": {
+    "n_valid": 1003,
+    "n_invalid_tokens": 0,
+    "n_up": 502,
+    "n_down": 501,
+    "status": "truncated",
+    "valid_token_ratio_descriptive": 1.0,
+    "marker_hits_up_in_up": [
+     "AREG",
+     "H1-0",
+     "H1-2",
+     "H3-3B",
+     "HSP90AA1",
+     "STMN1"
+    ],
+    "marker_hits_down_in_down": [
+     "CA12",
+     "MDM2",
+     "SMAD3"
+    ],
+    "marker_wrong_sign": [
+     "E2F1"
+    ],
+    "pass": true
+   },
+   "ifng_pass": true,
+   "role": "frozen backbone reference (descriptive)"
+  }
+ }
+}

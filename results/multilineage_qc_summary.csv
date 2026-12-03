@@ -1,0 +1,1098 @@
+lineage,geo_accession,cohort_id,cell_type,condition,modality,target,n_cells,passed_min_cells,target_in_panel,target_ntc_expr,target_pert_expr,target_log2fc,n_sig_fdr05
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,Non-Targeting,862,True,False,,,0.0,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,ARID2,492,True,True,0.2742,0.2194,-0.0791,1
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,ARID5B,465,True,True,0.088,0.0763,-0.0168,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,ATMIN,157,True,True,0.2619,0.2835,0.0312,84
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,BHLHE40,343,True,True,0.497,0.4089,-0.1271,2
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,BHLHE41,243,True,True,0.2904,0.1684,-0.176,4
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,BPTF,432,True,True,1.0263,0.8563,-0.2453,3
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,CEBPD,144,True,True,1.0112,0.8191,-0.2772,76
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,CNOT10,508,True,True,0.1689,0.1874,0.0266,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,DEAF1,389,True,True,0.1707,0.1149,-0.0805,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,DNMT1,1261,True,True,0.5748,0.2168,-0.5164,3864
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,FOXK1,612,True,True,0.1236,0.0799,-0.0631,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,IRF9,389,True,True,0.2758,0.249,-0.0388,8
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,MAF,312,True,True,1.6297,1.6462,0.0237,1
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,MEF2C,300,True,True,0.3791,0.1499,-0.3307,6
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,MEF2D,142,True,True,0.0689,0.0154,-0.0772,103
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,MITF,352,True,True,0.0372,0.0332,-0.0056,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,POU5F1,313,True,False,,,,32
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,PRDM1,221,True,True,0.3484,0.2588,-0.1294,30
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,RELA,491,True,True,0.1681,0.1951,0.039,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,RUNX1,368,True,True,0.4944,0.4877,-0.0097,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,SALL4,424,True,True,0.0261,0.0063,-0.0286,0
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,SMAD3,364,True,True,0.0456,0.0235,-0.0319,332
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,SPI1,334,True,True,0.0589,0.0099,-0.0706,1
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,SREBF1,446,True,True,0.1653,0.1493,-0.0231,1
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,STAT1,241,True,True,2.3561,2.0505,-0.4409,22
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,STAT2,484,True,True,1.0785,0.3755,-1.0142,841
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,TCF4,292,True,True,0.4809,0.3151,-0.2392,4
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,ZNF148,406,True,True,0.552,0.4648,-0.1258,1
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,ZNF532,1007,True,True,0.098,0.0571,-0.059,90
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,ZNF644,2243,True,True,0.5594,0.5279,-0.0455,777
+microglia,GSE335887,GSE335887_iTF_crop,human_iTF_microglia,baseline,CRISPRi,ZNF783,337,True,True,0.0099,0.0026,-0.0106,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,Non-Targeting,661,True,False,,,0.0,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,ARID2,509,True,True,0.1302,0.0596,-0.1018,515
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,ARID5B,432,True,True,0.0728,0.0426,-0.0435,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,ATMIN,67,True,True,0.1644,0.1303,-0.0491,550
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,BHLHE40,311,True,True,0.1227,0.0784,-0.0639,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,BHLHE41,52,True,True,0.5872,0.3845,-0.2923,969
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,BPTF,162,True,True,0.6049,0.5973,-0.0109,45
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,CEBPD,17,False,True,0.9674251675605774,,,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,CNOT10,79,True,True,0.1245,0.0532,-0.1028,444
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,DEAF1,66,True,True,0.1214,0.083,-0.0553,747
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,DNMT1,23,False,True,0.6184394359588623,,,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,FOXK1,288,True,True,0.0678,0.0602,-0.0109,127
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,IRF9,365,True,True,0.0443,0.0198,-0.0354,5
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,MAF,204,True,True,0.9417,0.7639,-0.2566,12
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,MEF2C,94,True,True,1.3459,0.8036,-0.7824,237
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,MEF2D,106,True,True,0.0764,0.0578,-0.0268,239
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,MITF,229,True,True,0.0675,0.0335,-0.049,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,POU5F1,3,False,False,,,,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,PRDM1,661,True,True,0.1662,0.1573,-0.0128,64
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,RELA,445,True,True,0.0965,0.0372,-0.0855,2
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,RUNX1,169,True,True,0.024,0.0748,0.0733,6
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,SALL4,20,False,True,0.07027709484100342,,,0
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,SMAD3,183,True,False,,,,3
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,SPI1,31,True,True,1.106,1.243,0.1977,2028
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,SREBF1,218,True,True,0.0819,0.0475,-0.0496,5
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,STAT1,266,True,True,0.3104,0.1369,-0.2504,1
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,STAT2,566,True,True,0.2353,0.0741,-0.2326,4
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,TCF4,93,True,True,0.7002,0.5462,-0.2221,261
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,ZNF148,182,True,True,0.545,0.4811,-0.0922,5
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,ZNF532,871,True,True,0.0465,0.0093,-0.0537,527
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,ZNF644,705,True,True,0.3847,0.0663,-0.4593,928
+microglia,GSE335887,GSE335887_iMG_cite_crop,human_iMG_microglia,baseline,CRISPRi,ZNF783,271,True,True,0.0159,0.0031,-0.0185,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,Non-Targeting,696,True,False,,,0.0,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,ARID2,376,True,True,0.2304,0.2071,-0.0336,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,ARID5B,324,True,True,0.1347,0.1516,0.0244,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,ATMIN,110,True,True,0.213,0.1277,-0.123,203
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,BHLHE40,259,True,True,0.3441,0.3567,0.0181,2
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,BHLHE41,240,True,True,0.0462,0.0417,-0.0065,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,BPTF,400,True,True,0.8905,0.704,-0.269,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,CEBPD,133,True,True,0.7514,0.4717,-0.4036,83
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,CNOT10,318,True,True,0.1593,0.1311,-0.0407,1
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,DEAF1,319,True,True,0.18,0.1019,-0.1127,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,DNMT1,239,True,True,0.4496,0.1922,-0.3714,1053
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,FOXK1,198,True,True,0.1153,0.099,-0.0235,10
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,IRF9,269,True,True,0.1538,0.13,-0.0343,14
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,MAF,248,True,True,1.4792,1.4723,-0.0099,4
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,MEF2C,238,True,True,0.2911,0.0663,-0.3243,7
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,MEF2D,118,True,True,0.0586,0.0482,-0.0149,152
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,MITF,253,True,True,0.0597,0.0531,-0.0095,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,POU5F1,77,True,False,,,,453
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,PRDM1,192,True,True,0.3176,0.2373,-0.1158,33
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,RELA,313,True,True,0.1314,0.126,-0.0079,2
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,RUNX1,285,True,True,0.3214,0.2771,-0.0639,4
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,SALL4,318,True,True,0.0135,0.0073,-0.009,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,SMAD3,432,True,True,0.0456,0.0354,-0.0147,108
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,SPI1,265,True,True,0.085,0.0354,-0.0716,1
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,SREBF1,314,True,True,0.1031,0.0842,-0.0273,2
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,STAT1,235,True,True,1.9718,1.5031,-0.6762,3
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,STAT2,268,True,True,0.7879,0.1342,-0.9431,316
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,TCF4,273,True,True,0.2482,0.1787,-0.1002,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,ZNF148,331,True,True,0.5052,0.3438,-0.2329,0
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,ZNF532,430,True,True,0.1155,0.0509,-0.0932,1
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,ZNF644,335,True,True,0.4992,0.2418,-0.3713,545
+microglia,GSE335887,GSE335887_iTF_cite_crop,human_iTF_microglia,cite_crop,CRISPRi,ZNF783,234,True,True,0.0035,0.0,-0.005,0
+microglia,GSE289721,GSE289721_iMGL_vehicle,human_iMGL_microglia,vehicle,CRISPRi,Non-Targeting,1307,True,False,,,0.0,0
+microglia,GSE289721,GSE289721_iMGL_vehicle,human_iMGL_microglia,vehicle,CRISPRi,AGFG2,618,True,True,0.0371,0.0083,-0.0415,4
+microglia,GSE289721,GSE289721_iMGL_vehicle,human_iMGL_microglia,vehicle,CRISPRi,EED,746,True,True,0.247,0.2503,0.0048,8
+microglia,GSE289721,GSE289721_iMGL_vehicle,human_iMGL_microglia,vehicle,CRISPRi,INPP5D,590,True,True,1.0689,0.4478,-0.896,455
+microglia,GSE289721,GSE289721_iMGL_vehicle,human_iMGL_microglia,vehicle,CRISPRi,MS4A6A,780,True,True,1.1618,0.1865,-1.407,65
+microglia,GSE289721,GSE289721_iMGL_vehicle,human_iMGL_microglia,vehicle,CRISPRi,PVR,621,True,True,0.046,0.0202,-0.0373,5
+microglia,GSE289721,GSE289721_iMGL_vehicle,human_iMGL_microglia,vehicle,CRISPRi,RABEP1,1045,True,True,0.6668,0.4111,-0.3689,723
+microglia,GSE289721,GSE289721_iMGL_polyIC,human_iMGL_microglia,polyIC,CRISPRi,Non-Targeting,1446,True,False,,,0.0,0
+microglia,GSE289721,GSE289721_iMGL_polyIC,human_iMGL_microglia,polyIC,CRISPRi,AGFG2,721,True,True,0.0254,0.0062,-0.0277,55
+microglia,GSE289721,GSE289721_iMGL_polyIC,human_iMGL_microglia,polyIC,CRISPRi,EED,782,True,True,0.3034,0.3162,0.0183,39
+microglia,GSE289721,GSE289721_iMGL_polyIC,human_iMGL_microglia,polyIC,CRISPRi,INPP5D,625,True,True,0.9367,0.3977,-0.7777,825
+microglia,GSE289721,GSE289721_iMGL_polyIC,human_iMGL_microglia,polyIC,CRISPRi,MS4A6A,758,True,True,1.0864,0.2235,-1.2449,115
+microglia,GSE289721,GSE289721_iMGL_polyIC,human_iMGL_microglia,polyIC,CRISPRi,PVR,650,True,True,0.0633,0.0165,-0.0675,2
+microglia,GSE289721,GSE289721_iMGL_polyIC,human_iMGL_microglia,polyIC,CRISPRi,RABEP1,989,True,True,0.6155,0.4128,-0.2925,517
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,Non-Targeting,953,True,False,,,0.0,0
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,ABCE1,778,True,True,0.3389,0.0451,-0.4238,2543
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,ARPC3,1428,True,True,1.529,0.233,-1.8697,30
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,ATF5,191,True,True,0.16,0.0254,-0.1942,394
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,CEBPB,1234,True,True,0.2512,0.0544,-0.2839,58
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,CEBPD,1372,True,True,0.7609,0.1837,-0.8327,7
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,CHUK,1425,True,True,0.0448,0.0056,-0.0565,1
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,ETS1,706,True,True,0.1345,0.0145,-0.1732,108
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,FOXC2,572,True,True,0.2591,0.1172,-0.2046,183
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,FOXK1,1037,True,True,0.098,0.0234,-0.1075,56
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,GRK2,1119,True,True,0.0909,0.0116,-0.1144,1
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,HIF1A,1440,True,True,1.0184,0.1281,-1.2845,4
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,IKBKG,745,True,True,0.0863,0.022,-0.0928,2
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,IRAK4,74,True,True,0.0917,0.0384,-0.0769,599
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,IRF1,784,True,True,0.2438,0.0311,-0.3068,27
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,JUN,1119,True,True,0.5686,0.0769,-0.7094,434
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,JUND,496,True,True,0.9116,0.1107,-1.1556,4
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,LATS2,918,True,True,0.1041,0.0109,-0.1344,26
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,MAP3K14,1167,True,True,0.0335,0.0091,-0.0352,2
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,MAP3K7,806,True,True,0.1632,0.018,-0.2095,1
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,NFKB1,656,True,True,0.0768,0.0214,-0.0799,4
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,NFKB2,611,True,True,0.0173,0.0028,-0.0209,0
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,NR3C1,150,True,True,0.258,0.1611,-0.1398,107
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,NRF1,490,True,True,0.0125,0.0015,-0.0159,1185
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,REL,1547,True,True,0.0659,0.0137,-0.0753,1
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,RELA,399,True,True,0.1436,0.0158,-0.1843,4
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,RELB,569,True,True,0.039,0.0028,-0.0522,1
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,RIPK1,1005,True,True,0.1323,0.0199,-0.1622,41
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,STAT2,1129,True,True,0.2209,0.0257,-0.2816,1
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,STAT3,911,True,True,0.6148,0.0791,-0.7729,731
+astrocytes,GSE182308,GSE182308_iAstrocytes_Veh,human_iAstrocyte,Veh,CRISPRi,ZBTB7A,566,True,True,0.1629,0.0999,-0.0909,17
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,Non-Targeting,830,True,False,,,0.0,0
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,ABCE1,677,True,True,0.5575,0.071,-0.7019,4094
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,ARPC3,1156,True,True,1.8373,0.3981,-2.0764,34
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,ATF5,162,True,True,0.2855,0.0334,-0.3637,693
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,CEBPB,1091,True,True,0.9567,0.4846,-0.681,1012
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,CEBPD,1098,True,True,1.7176,0.5355,-1.7054,448
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,CHUK,1224,True,True,0.0583,0.0049,-0.0771,185
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,ETS1,496,True,True,0.2501,0.0535,-0.2837,268
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,FOXC2,439,True,True,0.2329,0.1799,-0.0765,474
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,FOXK1,927,True,True,0.0917,0.0122,-0.1147,203
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,GRK2,903,True,True,0.0839,0.0089,-0.1082,2
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,HIF1A,1302,True,True,1.7274,0.2869,-2.0782,13
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,IKBKG,483,True,True,0.0968,0.0321,-0.0933,1043
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,IRAK4,57,True,True,0.0747,0.0257,-0.0707,738
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,IRF1,637,True,True,0.8606,0.1172,-1.0725,356
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,JUN,1143,True,True,0.5957,0.1221,-0.6833,854
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,JUND,390,True,True,0.9247,0.1866,-1.0649,14
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,LATS2,737,True,True,0.1178,0.0252,-0.1336,18
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,MAP3K14,1050,True,True,0.0313,0.0036,-0.0399,3
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,MAP3K7,602,True,True,0.1567,0.022,-0.1944,1066
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,NFKB1,621,True,True,0.3881,0.1134,-0.3963,534
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,NFKB2,434,True,True,0.3279,0.0525,-0.3974,2141
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,NR3C1,92,True,True,0.4495,0.2672,-0.263,303
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,NRF1,453,True,True,0.0176,0.0023,-0.0221,1687
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,REL,1364,True,True,0.1614,0.0218,-0.2013,12
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,RELA,237,True,True,0.1685,0.0264,-0.2051,1560
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,RELB,502,True,True,0.3915,0.0344,-0.5151,11
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,RIPK1,837,True,True,0.1079,0.0158,-0.133,1399
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,STAT2,958,True,True,0.2014,0.0246,-0.255,30
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,STAT3,640,True,True,0.5368,0.0544,-0.6959,1567
+astrocytes,GSE182308,GSE182308_iAstrocytes_ITC,human_iAstrocyte,ITC,CRISPRi,ZBTB7A,511,True,True,0.2092,0.104,-0.1517,32
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,Non-Targeting,437,True,False,,,0.0,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ADAM10,181,True,True,0.2144,0.1792,-0.0508,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ADARB2,137,True,True,0.2356,0.1791,-0.0815,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,AFG3L2,181,True,True,0.5321,0.3334,-0.2866,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,AIFM1,145,True,True,0.2257,0.1587,-0.0967,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,AKAP9,165,True,True,1.7815,1.2977,-0.6979,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,AMFR,120,True,True,0.1369,0.0741,-0.0906,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ANO10,226,True,True,0.2177,0.1201,-0.1408,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,AP2A2,239,True,True,0.8696,0.565,-0.4395,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,APEX1,161,True,True,0.9789,0.5266,-0.6525,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ARID1B,160,True,True,0.8935,0.8992,0.0083,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATG5,119,True,True,0.1791,0.1479,-0.0451,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATP1A3,205,True,True,1.1613,0.4586,-1.0137,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATP5C1,111,True,False,,,,6
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATP5H,152,True,False,,,,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATP6AP2,204,True,True,0.8958,0.6842,-0.3052,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATXN1,188,True,True,0.3191,0.2902,-0.0417,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATXN10,140,True,True,1.2281,1.0394,-0.2723,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ATXN7,153,True,True,0.0073,0.0181,0.0157,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,BAX,178,True,True,0.3712,0.1601,-0.3045,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,BCS1L,149,True,True,0.202,0.0953,-0.1539,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,BECN1,234,True,True,0.2142,0.0774,-0.1974,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,BIN1,145,True,True,0.7385,0.4526,-0.4124,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,BLMH,109,True,True,0.2822,0.217,-0.094,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,BNIP1,168,True,True,0.128,0.0668,-0.0883,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CALB1,152,True,True,0.0822,0.0111,-0.1027,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CASP3,244,True,True,0.9162,0.3562,-0.808,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CDC42EP3,143,True,True,0.3593,0.2546,-0.151,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CDH11,125,True,True,0.1496,0.07,-0.1148,7
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CELF1,149,True,True,0.7238,0.4986,-0.3249,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CEP63,232,True,True,0.2225,0.1546,-0.098,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CIC,197,True,True,0.2528,0.2749,0.0319,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CNTNAP2,137,True,True,1.2619,1.1928,-0.0997,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,COASY,180,True,True,0.1676,0.0564,-0.1605,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,COG4,169,True,True,0.2584,0.1695,-0.1282,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,COX10,203,True,True,0.1194,0.0286,-0.131,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,COX15,154,True,True,0.1148,0.0823,-0.0468,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CREBBP,324,True,True,0.4591,0.3279,-0.1894,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CTSD,120,True,True,0.3307,0.2263,-0.1506,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CYB561,279,True,True,0.2005,0.0797,-0.1743,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CYCS,99,True,True,1.529,1.0675,-0.6657,19
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,CYP46A1,133,True,True,0.2506,0.1381,-0.1623,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DAP,162,True,True,0.2335,0.1251,-0.1564,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DBR1,138,True,True,0.0781,0.0372,-0.0589,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DCTN1,144,True,True,1.2014,1.0886,-0.1627,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DMXL1,248,True,True,0.1591,0.087,-0.104,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DNAJC6,362,True,True,0.4574,0.3668,-0.1306,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DNM2,203,True,True,0.121,0.0978,-0.0334,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DROSHA,139,True,True,0.1834,0.122,-0.0886,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,DYNC1H1,171,True,True,1.8274,1.7854,-0.0605,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ECHS1,181,True,True,0.8436,0.6309,-0.3069,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,EEF2,194,True,True,1.9239,1.468,-0.6577,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,EIF2S1,111,True,True,0.405,0.3934,-0.0168,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,EIF4G1,138,True,True,0.5209,0.3769,-0.2078,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ELMO1,195,True,True,0.1694,0.1566,-0.0185,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ELOVL5,195,True,True,0.2855,0.1508,-0.1943,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ELP3,148,True,True,0.1677,0.1086,-0.0853,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,EPC2,155,True,True,0.2908,0.2563,-0.0497,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,EWSR1,141,True,True,0.5845,0.4384,-0.2107,6
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,EXOC4,139,True,True,0.2876,0.2071,-0.1163,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FAM171A2,152,True,True,0.4527,0.3421,-0.1595,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FAM57B,175,True,True,0.8496,0.6142,-0.3396,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FARP1,211,True,True,0.8849,0.6923,-0.2779,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FBXO7,193,True,True,0.2347,0.2423,0.011,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FERMT2,169,True,True,0.2429,0.1865,-0.0813,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FGD4,117,True,True,0.424,0.3245,-0.1435,8
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FOXC1,222,True,True,0.0694,0.0333,-0.0522,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FOXRED1,195,True,True,0.1955,0.0918,-0.1496,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FRMD4A,241,True,True,0.553,0.4109,-0.2049,2133
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,FXN,216,True,True,0.1746,0.088,-0.125,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,GARS,207,True,True,0.5906,0.5703,-0.0294,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,GLE1,171,True,True,0.0446,0.0349,-0.014,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,GOLIM4,182,True,True,0.1582,0.1316,-0.0383,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,GRN,205,True,True,0.1584,0.0584,-0.1443,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,GSR,177,True,True,0.157,0.0946,-0.09,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,GSTA4,114,True,True,0.9512,0.4397,-0.7379,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,GTF2H3,217,True,True,0.1844,0.1595,-0.0359,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,HEXA,229,True,True,0.1489,0.101,-0.0691,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,HNRNPA2B1,137,True,True,1.8915,1.7742,-0.1692,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,HSPA5,81,True,True,1.0295,1.0133,-0.0233,55
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,HSPA9,167,True,True,0.6738,0.671,-0.004,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,HTT,277,True,True,0.3014,0.1998,-0.1466,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,HYOU1,187,True,True,0.2926,0.1935,-0.1431,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,IGF1R,178,True,True,0.3678,0.3891,0.0308,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,KIF1B,73,True,True,1.5301,1.314,-0.3118,35
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,KIFAP3,152,True,True,1.1611,0.4901,-0.968,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,LRPPRC,129,True,True,0.7717,0.6672,-0.1508,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,MAPT,248,True,True,1.7313,1.0628,-0.9644,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,MATR3,235,True,True,0.0013,0.0046,0.0047,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,MRPL10,210,True,True,0.1762,0.1131,-0.091,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,MTA1,149,True,True,0.2573,0.1921,-0.0941,5
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NCSTN,108,True,True,0.1806,0.0995,-0.117,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NDUFA2,107,True,True,1.0055,0.8338,-0.2477,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NDUFA9,195,True,True,0.3891,0.3274,-0.089,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NDUFAF2,159,True,True,0.6272,0.5844,-0.0618,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NDUFAF5,124,True,True,0.3317,0.3338,0.003,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NDUFAF6,160,True,True,0.2254,0.1605,-0.0937,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NDUFS8,152,True,True,1.0485,0.5419,-0.7309,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NDUFV1,256,True,True,0.7002,0.407,-0.423,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NSF,180,True,True,0.7723,0.5405,-0.3345,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,NTRK2,178,True,True,0.4437,0.2535,-0.2744,74
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,OPA3,130,True,True,0.1764,0.1737,-0.004,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,OPTN,203,True,True,0.8338,0.4805,-0.5097,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,OSBPL6,126,True,True,0.2187,0.1806,-0.0551,8
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PARP1,214,True,True,0.7937,0.5249,-0.3878,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PAXIP1,305,True,True,0.1145,0.1289,0.0208,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PCDH1,137,True,True,0.0466,0.03,-0.0238,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PDS5B,148,True,True,0.469,0.3112,-0.2277,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PFDN1,131,True,True,0.8071,0.605,-0.2916,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PFN1,142,True,True,1.454,1.1156,-0.4882,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PGBD1,167,True,True,0.1394,0.0941,-0.0655,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PLD3,133,True,True,1.5292,1.4558,-0.1059,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PLEKHG5,273,True,True,0.0411,0.0398,-0.0019,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PMPCA,197,True,True,0.3127,0.2599,-0.0761,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,POLG,159,True,True,0.0528,0.0436,-0.0134,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PON2,219,True,True,0.15,0.025,-0.1803,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,POU4F1,167,True,True,1.0707,0.928,-0.206,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PPP1R37,167,True,True,0.1595,0.1122,-0.0682,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PPP2R2B,264,True,True,0.8218,0.6553,-0.2402,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PRKAG2,119,True,True,0.2362,0.2237,-0.0181,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PRNP,137,True,True,0.4488,0.2558,-0.2783,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PRRC2C,161,True,True,1.4419,1.3876,-0.0783,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PSAP,206,True,True,0.9486,0.7968,-0.219,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PSMF1,175,True,True,0.4444,0.3491,-0.1374,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,PVR,138,True,True,0.0614,0.0033,-0.0837,5
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RAB10,128,True,True,0.873,0.7356,-0.1982,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RAB7A,266,True,True,0.9036,0.6051,-0.4307,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RBM17,178,True,True,0.625,0.5364,-0.1279,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,REEP2,72,True,True,0.5233,0.3502,-0.2497,49
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RELN,166,True,True,0.1514,0.0677,-0.1208,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RFC3,143,True,True,0.1126,0.103,-0.0139,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RGL1,173,True,True,0.085,0.0825,-0.0036,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RGS2,182,True,True,0.1689,0.0799,-0.1284,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RHOT1,175,True,True,0.4034,0.3575,-0.0661,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RIMBP2,128,True,True,0.1949,0.1548,-0.0579,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RNF165,116,True,True,0.5822,0.3626,-0.3168,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RPL14,134,True,True,1.9913,1.8363,-0.2236,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,RPL6,223,True,True,2.6862,2.2379,-0.6468,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SARM1,134,True,True,0.1558,0.1066,-0.0709,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SASH1,233,True,True,0.0786,0.0628,-0.0228,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SCAPER,159,True,True,0.676,0.3422,-0.4817,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SCFD1,142,True,True,0.4376,0.2775,-0.2309,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SCO2,152,True,True,0.0,0.0,0.0,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SEC24B,152,True,True,0.1144,0.1086,-0.0083,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SERAC1,190,True,True,0.169,0.1206,-0.0698,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SETX,127,True,True,0.351,0.2128,-0.1995,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SH3RF1,85,True,True,0.1203,0.0808,-0.057,19
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SLC4A1AP,171,True,True,0.2895,0.2619,-0.0398,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SLMAP,180,True,True,0.1814,0.0936,-0.1266,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SNCB,297,True,True,0.2031,0.0852,-0.1701,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SOD1,149,True,True,1.4005,0.8174,-0.8413,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SOD2,161,True,True,0.3223,0.1902,-0.1906,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SPG7,184,True,True,0.488,0.3971,-0.1312,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ST6GAL1,139,True,True,0.2002,0.1064,-0.1353,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,STX1B,192,True,True,0.4038,0.1382,-0.3831,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,SYNJ1,230,True,True,0.2514,0.2286,-0.0329,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TAF1,375,True,True,0.2297,0.224,-0.0082,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TARDBP,45,True,True,0.3851,0.498,0.1629,145
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TDP2,183,True,True,0.1868,0.1075,-0.1144,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TFAM,182,True,True,0.3361,0.2838,-0.0755,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,THAP1,143,True,True,0.1635,0.1536,-0.0143,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TMEM55A,177,True,False,,,,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TOP1,253,True,True,0.9272,0.7832,-0.2077,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TRAP1,175,True,True,0.3276,0.1831,-0.2085,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TRIM26,164,True,True,0.098,0.0415,-0.0816,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TRIP4,147,True,True,0.1758,0.0935,-0.1189,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TRPM7,161,True,True,0.1296,0.0709,-0.0848,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,TUBB4A,142,True,True,0.7201,0.2548,-0.6713,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,UBA5,304,True,True,0.2175,0.2085,-0.013,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,UBTD2,192,True,True,0.4114,0.2668,-0.2087,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,VAPB,157,True,True,0.4759,0.414,-0.0893,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,VCP,128,True,True,0.7821,0.6899,-0.133,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,VPS13A,160,True,True,0.457,0.3349,-0.1761,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,VPS13C,187,True,True,0.5093,0.4476,-0.0891,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,VPS35,135,True,True,0.9,0.5117,-0.5601,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,VPS54,214,True,True,0.0895,0.0938,0.0062,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,WDR45,208,True,True,0.1548,0.0705,-0.1216,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,WDR66,147,True,True,0.099,0.0882,-0.0156,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,WWOX,93,True,True,0.1042,0.0439,-0.087,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,XIAP,158,True,True,0.5043,0.3476,-0.226,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,XRCC1,200,True,True,0.1648,0.1342,-0.0441,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,YARS,160,True,True,0.4651,0.3876,-0.1117,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ZNF292,127,True,True,1.0276,0.4725,-0.8009,9
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ZNF592,148,True,True,0.0852,0.0589,-0.0379,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRi,human_iPSC_neuron,baseline,CRISPRi,ZNF599,210,True,True,0.0577,0.0314,-0.038,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,Non-Targeting,434,True,False,,,0.0,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ACE,106,True,True,0.0071,0.1307,0.1783,21
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ACHE,191,True,True,0.549,1.1353,0.8458,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ADAMTS20,115,True,True,0.0015,0.2002,0.2868,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ARHGAP20,179,True,True,0.0219,0.2865,0.3818,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ARID1B,311,True,True,0.8999,0.9678,0.098,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ATM,186,True,True,0.3268,0.3648,0.0549,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ATP5C1,197,True,False,,,,398
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,ATXN7,157,True,True,0.0077,0.0042,-0.0049,16
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,BCL2,208,True,True,0.0362,0.2555,0.3163,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,BCL2L1,298,True,True,0.1984,0.3333,0.1947,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,BDH1,142,True,True,0.0456,0.1387,0.1344,5
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,BDNF,176,True,True,0.0191,0.0672,0.0694,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,BMPER,218,True,True,0.0199,0.0764,0.0815,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,C6ORF203,193,True,True,0.2618,0.1987,-0.091,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CASP3,295,True,True,1.3326,1.8615,0.7631,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CCDC85C,225,True,True,0.0839,0.1157,0.0458,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CCR5,204,True,True,0.0,0.0,0.0,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CDC42EP3,341,True,True,0.3028,0.4753,0.2489,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CDC5L,171,True,True,0.4264,0.5753,0.2149,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CH25H,282,True,True,0.0,0.0235,0.0339,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CIC,67,True,True,0.2269,0.1796,-0.0682,152
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CLRN2,171,True,True,0.0,0.0,0.0,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CPS1,138,True,True,0.0402,0.0632,0.0331,93
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CSMD1,162,True,True,0.0047,0.1457,0.2035,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,CYCS,110,True,True,1.4356,2.0228,0.8471,21
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,DAPL1,99,True,True,0.0031,0.0565,0.077,12
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,DDIT4,68,True,True,0.1682,0.4427,0.3961,37
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,EFNA5,247,True,True,0.4452,0.4772,0.0461,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,EGR2,201,True,True,0.0022,0.0593,0.0823,5
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,EPC2,224,True,True,0.2596,0.403,0.2068,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,FAM171A2,147,True,True,0.3131,0.629,0.4558,6
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,FEZF2,155,True,True,0.0045,0.6526,0.935,257
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,FGD4,196,True,True,0.3894,0.3967,0.0106,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,FMNL1,158,True,True,0.0166,0.035,0.0266,5
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,FRMD4A,238,True,True,0.2506,0.3432,0.1336,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GABRG3,242,True,True,0.0247,0.3984,0.5391,8
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GBX2,287,True,True,0.0395,0.6862,0.933,804
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GDI1,162,True,True,1.326,1.2444,-0.1177,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GIGYF2,143,True,True,0.5052,0.7556,0.3612,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GLIS3,351,True,True,0.0027,0.3318,0.4749,11
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GPR156,218,True,True,0.0012,0.0691,0.098,204
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GRID2,211,True,True,0.0473,0.5937,0.7884,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GSTP1,162,True,True,1.0452,2.3656,1.905,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,GSX2,223,True,True,0.0,0.5631,0.8124,1402
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,HDAC9,284,True,True,0.2043,0.4212,0.313,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,HECW1,206,True,True,0.1782,0.2205,0.0609,1189
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,HMGA2,272,True,True,0.0263,0.1655,0.2009,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,HNRNPA2B1,225,True,True,1.8943,2.0142,0.1729,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,HRK,37,True,True,0.2768,0.1956,-0.1171,364
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,IGF1R,309,True,True,0.3795,0.3991,0.0282,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,INSR,494,True,True,0.188,0.5863,0.5747,2231
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,JPH3,415,True,True,0.2044,0.211,0.0095,50
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,KSR2,250,True,True,0.0798,0.2041,0.1794,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,LOXHD1,173,True,True,0.0,0.0931,0.1342,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,LTF,176,True,True,0.0,0.0,0.0,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,MAOA,165,True,True,0.0015,0.0022,0.001,8
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,MEF2C,157,True,True,0.3732,0.4021,0.0418,4
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,MEGF10,150,True,True,0.0037,0.1957,0.277,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,MEGF6,242,True,True,0.0,0.0289,0.0417,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,NOP56,467,True,True,0.725,0.7252,0.0003,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,NOS1,130,True,True,0.0069,0.2638,0.3707,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,NOS3,205,True,True,0.0,0.0279,0.0402,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,NQO1,116,True,True,0.0699,2.3169,3.2417,1212
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,NR2F2,278,True,True,0.0122,0.7838,1.1131,71
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,NTRK1,126,True,True,0.0176,0.5385,0.7514,20
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,NUAK1,271,True,True,0.0587,0.1513,0.1335,65
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,P4HB,292,True,True,0.3679,0.4152,0.0683,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PCDHA3,259,True,True,0.0126,0.0327,0.029,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PDGFA,105,True,True,0.0751,0.0734,-0.0025,6
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PICALM,182,True,True,0.2595,0.3898,0.1881,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,POU4F1,139,True,True,1.263,1.3581,0.1372,9
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PPARGC1A,164,True,True,0.0539,0.1887,0.1945,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PPP1R3B,156,True,True,0.0192,0.1757,0.2257,11
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PPP2R2B,241,True,True,0.7886,0.8182,0.0426,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PRNP,276,True,True,0.32,0.6409,0.463,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,PRRC2C,277,True,True,1.3888,1.4957,0.1542,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,RBMS1,142,True,True,0.7034,0.9366,0.3365,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,RRAS2,422,True,True,0.1295,0.3158,0.2688,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,RUNX1T1,324,True,True,0.8589,0.9343,0.1088,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SEMA3C,181,True,True,0.0779,0.3937,0.4556,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SERAC1,213,True,True,0.1747,0.1727,-0.003,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SETX,195,True,True,0.3426,0.5105,0.2422,3
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SHC1,233,True,True,0.2365,0.5104,0.3952,1
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SLC2A3,154,True,True,0.1838,0.4807,0.4283,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SLC4A1,45,True,True,0.0,0.0,0.0,542
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SMEK1,154,True,False,,,,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SNCB,102,True,True,0.0859,0.6065,0.751,15
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SOX5,221,True,True,0.1718,0.5865,0.5983,690
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SPAST,220,True,True,0.5088,0.6456,0.1974,22
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,SPI1,40,True,True,0.0,0.1588,0.2291,403
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,TFAM,115,True,True,0.4435,0.6216,0.2569,20
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,TMSB4X,131,True,True,2.9993,3.9092,1.3127,29
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,TNS3,167,True,True,0.0,0.069,0.0995,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,TP53,115,True,True,0.0882,0.0992,0.0159,7
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,TSEN15,284,True,True,0.1981,0.2436,0.0657,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,TTBK2,592,True,True,0.3276,0.5289,0.2904,3801
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,TUSC1,291,True,True,0.2576,0.4016,0.2077,2
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,WNT3,158,True,True,0.0234,0.3139,0.4192,10
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,XIAP,206,True,True,0.4746,0.5552,0.1163,0
+neurons,GSE152988,Tian2021_iNeurons_CRISPRa,human_iPSC_neuron,baseline,CRISPRa,YAP1,240,True,True,0.0013,0.0431,0.0603,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,Non-Targeting,169,True,False,,,0.0,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ARX,49,True,True,0.4294,0.404,-0.0367,9
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ASCL1,10,False,True,0.18642504513263702,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ATF7,15,False,True,0.6145302057266235,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,BHLHE22,50,True,True,0.0,0.0,0.0,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,CTCF,51,True,True,0.4298,0.2665,-0.2356,8
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,DEAF1,15,False,True,0.33477646112442017,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,E2F1,12,False,True,0.23521605134010315,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,EMX1,54,True,True,0.1174,0.0857,-0.0457,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,FOS,10,False,True,0.021169545128941536,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,JUN,29,False,True,0.6563933491706848,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,KAT7,18,False,True,0.293567419052124,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,KLF10,8,False,True,0.08292824774980545,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,KLF11,16,False,True,0.0403524786233902,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,KLF3,21,False,True,0.3697192370891571,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,MEF2C,49,True,True,0.1555,0.147,-0.0122,2
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,MEIS2,5,False,True,2.113529920578003,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,NEUROD2,30,True,True,0.0,0.0,0.0,44
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,NEUROD6,35,True,True,0.0,0.0,0.0,54
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,NFIA,23,False,True,2.891578435897827,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,NFIB,14,False,True,2.187873363494873,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,NR2E1,41,True,True,0.1621,0.0,-0.2339,37
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,NR4A2,73,True,True,0.0197,0.0096,-0.0146,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,PHF21A,7,False,True,0.9641843438148499,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,POU2F1,53,True,True,1.2914,0.9879,-0.4379,1
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,POU3F1,41,True,True,0.0047,0.0,-0.0067,14
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,POU3F2,30,True,True,0.9625,0.7043,-0.3725,20
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,RFX2,17,False,True,0.41808223724365234,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,SATB2,20,False,True,0.5559363961219788,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,SOX2,88,True,True,1.368,0.5032,-1.2476,53
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,SOX5,65,True,True,2.4995,2.1276,-0.5365,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,SOX6,58,True,True,2.4513,2.491,0.0573,2
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,SOX9,57,True,True,1.2096,1.1667,-0.0618,15
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,TBR1,18,False,True,0.002370847389101982,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,TCF12,39,True,True,1.9316,1.175,-1.0915,25
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,TCF3,68,True,True,0.6978,0.0131,-0.9878,2
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,TCF7L1,33,True,True,0.9217,0.0391,-1.2733,37
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,TFAP2C,34,True,True,0.1102,0.0867,-0.0339,18
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,VEZF1,58,True,True,0.567,0.0199,-0.7893,4
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ZBTB18,25,False,True,0.19155143201351166,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ZBTB20,71,True,True,1.8108,1.7762,-0.0499,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ZNF148,25,False,True,1.3343437910079956,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ZNF219,19,False,True,0.19568032026290894,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ZNF281,20,False,True,0.1814831793308258,,,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D0_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D0;class=Radial Glia,CRISPRi,ZNF441,13,False,True,0.021098285913467407,,,0
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,Non-Targeting,902,True,False,,,0.0,0
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ARX,391,True,True,0.0012,0.0031,0.0027,128
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ASCL1,73,True,True,0.1212,0.1268,0.0081,543
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ATF7,103,True,True,0.8005,0.186,-0.8866,301
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,BHLHE22,262,True,True,0.8941,0.237,-0.948,53
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,CTCF,215,True,True,0.5214,0.1953,-0.4704,310
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,DEAF1,117,True,True,0.2312,0.0876,-0.2072,250
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,E2F1,136,True,True,0.0052,0.0044,-0.001,135
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,EMX1,299,True,True,0.2235,0.1381,-0.1231,8
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,FOS,122,True,True,0.0276,0.0067,-0.0302,142
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,JUN,189,True,True,0.3274,0.0525,-0.3965,38
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,KAT7,112,True,True,0.168,0.0266,-0.2039,562
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,KLF10,135,True,True,0.0637,0.0561,-0.0109,142
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,KLF11,115,True,True,0.1448,0.0,-0.2089,312
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,KLF3,152,True,True,0.3519,0.0957,-0.3696,217
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,MEF2C,211,True,True,0.2812,0.2061,-0.1084,21
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,MEIS2,64,True,True,3.399,3.1054,-0.4236,898
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,NEUROD2,136,True,True,1.2132,0.1324,-1.5592,462
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,NEUROD6,123,True,True,1.3016,0.1008,-1.7323,237
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,NFIA,124,True,True,2.0946,1.6808,-0.597,231
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,NFIB,168,True,True,3.4715,3.2649,-0.2981,54
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,NR2E1,149,True,True,0.0036,0.0,-0.0052,95
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,NR4A2,338,True,True,0.1088,0.0669,-0.0605,0
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,PHF21A,65,True,True,1.0854,0.5164,-0.8209,621
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,POU2F1,385,True,True,1.4059,1.2433,-0.2347,92
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,POU3F1,90,True,True,0.0953,0.0206,-0.1078,200
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,POU3F2,185,True,True,1.8242,1.1623,-0.955,16
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,RFX2,170,True,True,0.0699,0.0604,-0.0137,51
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,SATB2,90,True,True,2.0035,1.7197,-0.4095,466
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,SOX2,251,True,True,0.012,0.0017,-0.0148,468
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,SOX5,430,True,True,2.7414,2.6385,-0.1484,1
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,SOX6,252,True,True,0.5065,0.5429,0.0526,15
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,SOX9,201,True,True,0.0269,0.028,0.0017,39
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,TBR1,143,True,True,0.5936,0.2134,-0.5485,225
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,TCF12,117,True,True,2.2575,1.5669,-0.9964,133
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,TCF3,244,True,True,0.3543,0.0502,-0.4387,15
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,TCF7L1,289,True,True,0.0015,0.0,-0.0021,1
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,TFAP2C,198,True,True,0.0174,0.0313,0.0202,31
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,VEZF1,252,True,True,0.4705,0.0811,-0.5618,129
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ZBTB18,223,True,True,1.4008,1.3639,-0.0533,0
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ZBTB20,290,True,True,1.5274,1.5152,-0.0177,25
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ZNF148,131,True,True,1.417,0.455,-1.3878,125
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ZNF219,169,True,True,0.1368,0.0407,-0.1387,238
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ZNF281,138,True,True,0.3267,0.0191,-0.4438,132
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons,human_fetal_cortical_excitatory_neuron,timepoint=D7;class=Excitatory Neurons,CRISPRi,ZNF441,139,True,True,0.0803,0.0246,-0.0804,95
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,Non-Targeting,1461,True,False,,,0.0,0
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ARX,281,True,True,1.4727,0.9726,-0.7215,881
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ASCL1,119,True,True,0.2695,0.3137,0.0638,514
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ATF7,169,True,True,0.5481,0.1458,-0.5805,380
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,BHLHE22,444,True,True,0.0,0.0,0.0,0
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,CTCF,276,True,True,0.7202,0.3079,-0.5948,446
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,DEAF1,142,True,True,0.2038,0.0942,-0.1581,426
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,E2F1,234,True,True,0.1171,0.007,-0.1588,347
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,EMX1,484,True,True,0.0045,0.0012,-0.0048,1
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,FOS,172,True,True,0.0475,0.0037,-0.0632,255
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,JUN,204,True,True,0.1444,0.015,-0.1867,108
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,KAT7,175,True,True,0.2265,0.0807,-0.2104,343
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,KLF10,238,True,True,0.0876,0.0667,-0.0302,64
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,KLF11,165,True,True,0.0549,0.0111,-0.0631,258
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,KLF3,251,True,True,0.2735,0.058,-0.3109,74
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,MEF2C,349,True,True,0.0797,0.0285,-0.074,29
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,MEIS2,123,True,True,3.0376,2.7809,-0.3703,964
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,NEUROD2,188,True,True,0.0004,0.0,-0.0006,233
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,NEUROD6,210,True,True,0.0,0.0,0.0,139
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,NFIA,201,True,True,3.1756,2.5605,-0.8874,148
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,NFIB,258,True,True,3.1988,2.9819,-0.313,82
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,NR2E1,439,True,True,0.018,0.0021,-0.0231,1557
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,NR4A2,509,True,True,0.0048,0.0048,-0.0,4
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,PHF21A,76,True,True,1.3172,0.6149,-1.0132,1224
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,POU2F1,625,True,True,1.7846,1.4642,-0.4623,14
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,POU3F1,163,True,True,0.0194,0.0026,-0.0243,189
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,POU3F2,260,True,True,0.3494,0.1648,-0.2663,82
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,RFX2,235,True,True,0.2172,0.1714,-0.0661,128
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,SATB2,158,True,True,0.0099,0.005,-0.007,395
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,SOX2,395,True,True,1.0639,0.408,-0.9463,1761
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,SOX5,712,True,True,2.3446,2.1364,-0.3005,0
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,SOX6,293,True,True,1.7645,1.7819,0.0251,55
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,SOX9,226,True,True,0.9578,0.6516,-0.4417,528
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,TBR1,216,True,True,0.0,0.0,0.0,107
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,TCF12,148,True,True,2.7735,2.3253,-0.6466,416
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,TCF3,292,True,True,0.5674,0.107,-0.6642,26
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,TCF7L1,422,True,True,0.182,0.0377,-0.2083,8
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,TFAP2C,395,True,True,0.0668,0.053,-0.02,5
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,VEZF1,480,True,True,0.6265,0.1146,-0.7385,248
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ZBTB18,333,True,True,0.2161,0.1079,-0.1561,25
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ZBTB20,438,True,True,1.4551,1.0754,-0.5478,3
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ZNF148,229,True,True,1.4433,0.415,-1.4835,895
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ZNF219,197,True,True,0.1862,0.0587,-0.1839,704
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ZNF281,186,True,True,0.2983,0.052,-0.3554,128
+neurons,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons,human_fetal_cortical_inhibitory_neuron,timepoint=D7;class=Inhibitory Neurons,CRISPRi,ZNF441,185,True,True,0.0599,0.0152,-0.0645,181
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,Non-Targeting,754,True,False,,,0.0,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ARX,215,True,True,0.5315,0.4881,-0.0627,132
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ASCL1,72,True,True,0.5939,0.7928,0.287,384
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ATF7,90,True,True,0.6133,0.282,-0.4781,202
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,BHLHE22,207,True,True,0.06,0.0177,-0.061,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,CTCF,153,True,True,0.6233,0.2506,-0.5376,83
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,DEAF1,73,True,True,0.2759,0.0942,-0.2622,274
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,E2F1,119,True,True,0.1435,0.028,-0.1665,30
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,EMX1,244,True,True,0.0649,0.041,-0.0345,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,FOS,103,True,True,0.474,0.0643,-0.591,110
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,JUN,121,True,True,0.3804,0.1074,-0.3939,105
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,KAT7,103,True,True,0.281,0.1533,-0.1842,152
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,KLF10,112,True,True,0.0454,0.0307,-0.0212,170
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,KLF11,117,True,True,0.0668,0.0154,-0.0742,128
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,KLF3,154,True,True,0.29,0.1396,-0.217,21
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,MEF2C,199,True,True,0.409,0.2999,-0.1573,9
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,MEIS2,59,True,True,2.8594,2.8792,0.0285,563
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,NEUROD2,134,True,True,0.0733,0.0273,-0.0665,100
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,NEUROD6,99,True,True,0.0812,0.0341,-0.068,159
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,NFIA,101,True,True,3.2364,2.9774,-0.3737,161
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,NFIB,134,True,True,2.866,2.6923,-0.2506,70
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,NR2E1,109,True,True,0.1876,0.0504,-0.198,122
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,NR4A2,283,True,True,0.0308,0.0193,-0.0166,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,PHF21A,51,True,True,1.1751,0.7962,-0.5467,615
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,POU2F1,322,True,True,1.5683,1.3714,-0.284,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,POU3F1,115,True,True,0.0236,0.0141,-0.0137,138
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,POU3F2,165,True,True,1.2291,0.8017,-0.6166,21
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,RFX2,134,True,True,0.4213,0.3091,-0.1619,72
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,SATB2,78,True,True,0.3222,0.414,0.1324,185
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,SOX2,286,True,True,1.3648,0.6739,-0.9967,413
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,SOX5,399,True,True,2.6292,2.4844,-0.209,0
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,SOX6,220,True,True,2.5218,2.5662,0.064,13
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,SOX9,175,True,True,1.1917,1.069,-0.177,112
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,TBR1,116,True,True,0.0452,0.0329,-0.0177,126
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,TCF12,133,True,True,2.0189,1.5196,-0.7203,47
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,TCF3,202,True,True,0.4921,0.1819,-0.4476,13
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,TCF7L1,231,True,True,0.4998,0.2145,-0.4116,4
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,TFAP2C,209,True,True,0.1919,0.1692,-0.0328,7
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,VEZF1,231,True,True,0.5149,0.1412,-0.5391,30
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ZBTB18,150,True,True,0.4543,0.3125,-0.2046,40
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ZBTB20,240,True,True,2.7232,2.6719,-0.074,1
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ZNF148,86,True,True,1.1876,0.6206,-0.818,277
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ZNF219,103,True,True,0.184,0.102,-0.1184,744
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ZNF281,125,True,True,0.1946,0.066,-0.1855,54
+neural_progenitors,GSE284197,GSE284197_fetalCortex_CRISPRi_D7_RadialGlia,human_fetal_cortical_radial_glia_progenitor,timepoint=D7;class=Radial Glia,CRISPRi,ZNF441,100,True,True,0.0722,0.017,-0.0797,92
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,Non-Targeting,522,True,False,,,0.0,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,ADAM10,158,True,True,0.379,0.1253,-0.3661,9
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,AP2S1,38,True,True,0.9418,0.5528,-0.5611,441
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,APEX1,21,False,True,0.9010060429573059,,,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,ASXL3,121,True,True,0.9795,0.2081,-1.1129,28
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,ATF4,61,True,True,0.5657,0.1891,-0.5433,474
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,BAX,540,True,True,0.2765,0.0453,-0.3336,9
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,BLOC1S1,33,True,True,0.6071,0.0668,-0.7795,946
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,CACNG2,177,True,True,0.2918,0.0334,-0.3728,2
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,CACNG7,141,True,True,0.2222,0.0153,-0.2986,5
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,CALR,279,True,True,0.7578,0.0758,-0.984,23
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,CELF4,124,True,True,1.5888,0.6636,-1.3347,13
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,CPNE1,3,False,True,0.47606194019317627,,,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,ELAVL3,40,True,True,1.1576,0.2036,-1.3764,604
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,GAP43,258,True,True,2.9991,0.6837,-3.3403,1
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,GIGYF2,125,True,True,0.6324,0.074,-0.8055,77
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,GRIA2,171,True,True,0.4435,0.081,-0.523,4
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,GRIN2A,176,True,True,0.2375,0.062,-0.2531,3
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,GRIN2B,197,True,True,0.0742,0.0146,-0.086,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,GSK3B,1382,True,True,1.2977,0.3091,-1.4263,52
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,H2AFZ,146,True,False,,,,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,HNRNPA2B1,24,False,True,2.459482192993164,,,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,KCNT2,277,True,True,0.2333,0.0283,-0.2958,1
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,KDM1A,25,False,True,1.2347486019134521,,,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,KMT2E,186,True,True,1.2081,0.3175,-1.2849,6
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,MYT1L,324,True,True,1.2256,0.3662,-1.2397,10
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,NPRL3,234,True,True,0.1131,0.0269,-0.1243,35
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,NSD1,91,True,True,0.7606,0.3365,-0.6118,216
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,PHF21A,100,True,True,0.4548,0.2305,-0.3236,63
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,PICALM,171,True,True,0.5066,0.0978,-0.5898,1
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,POGZ,42,True,True,0.6078,0.4176,-0.2743,643
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,PTEN,1509,True,True,0.6379,0.1338,-0.7272,2209
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,RFX3,98,True,True,0.4309,0.0919,-0.489,73
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,RMI1,158,True,True,0.2174,0.1536,-0.0921,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,SETD5,70,True,True,0.8252,0.4698,-0.5128,135
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,TAOK1,581,True,True,1.0346,0.1403,-1.2902,12
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,TARDBP,45,True,True,0.5523,0.3175,-0.3389,535
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,TCF7L2,346,True,True,0.2794,0.1278,-0.2187,0
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,TLK2,79,True,True,0.4007,0.1469,-0.3663,245
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,TRIP12,197,True,True,0.6401,0.0777,-0.8113,698
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,TSC1,438,True,True,0.3751,0.0687,-0.442,99
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,UBE3A,160,True,True,1.0669,0.1823,-1.2761,8
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,UBR1,208,True,True,0.4129,0.0575,-0.5128,2
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,VEZF1,409,True,True,0.5473,0.0567,-0.7077,155
+neurons,GSE289235,GSE289235_iNeurons_CRISPRi,human_iPSC_NGN2_neuron_day21,baseline,CRISPRi,ZMYND8,206,True,True,0.9079,0.4266,-0.6943,15
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,Non-Targeting,942,True,False,,,0.0,0
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,ADNP,583,True,True,0.2182,0.1966,-0.0312,13
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,ARID1B,470,True,True,0.3081,0.2542,-0.0778,6
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,ASH1L,327,True,True,0.2791,0.1278,-0.2182,14
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,CHD2,434,True,True,0.347,0.1065,-0.347,52
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,CHD8,1193,True,True,0.3341,0.2618,-0.1043,6
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,CTNND2,488,True,True,0.2171,0.2002,-0.0244,1
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,DYRK1A,879,True,True,0.0666,0.055,-0.0168,0
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,HDAC5,680,True,True,0.2127,0.0647,-0.2135,1
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,MECP2,528,True,True,0.4971,0.2418,-0.3683,1
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,MYT1L,746,True,True,0.0141,0.0026,-0.0166,0
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,POGZ,240,True,True,0.2998,0.2194,-0.1161,8
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,PTEN,689,True,True,0.0658,0.03,-0.0516,116
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,RELN,464,True,True,0.0039,0.0,-0.0057,0
+neurons,GSE142078,GSE142078_LUHMES_neurons,human_LUHMES_dopaminergic_neuron_day8,baseline,CRISPRi,SETD5,180,True,True,0.4253,0.258,-0.2413,30
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,Non-Targeting,1468,True,False,,,0.0,0
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ADNP,228,True,True,0.4402,0.1853,-0.3677,94
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ANK2,203,True,True,0.1242,0.1082,-0.0231,64
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ANKRD11,101,True,True,0.5148,0.2161,-0.4309,415
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,AP2S1,345,True,True,1.7921,0.6038,-1.7143,454
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ARID1B,245,True,True,0.2507,0.1921,-0.0845,60
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ASH1L,223,True,True,0.5551,0.3897,-0.2386,48
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ASXL3,68,True,True,0.166,0.136,-0.0434,1055
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,BCL11A,280,True,True,0.0744,0.0357,-0.0558,16
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,CACNA2D3,101,True,True,0.0025,0.0032,0.001,496
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,CELF4,210,True,True,0.0177,0.0097,-0.0116,65
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,CHD2,189,True,True,0.272,0.119,-0.2207,97
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,CHD8,173,True,True,0.5621,0.4893,-0.105,129
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,CORO1A,230,True,True,0.0273,0.0047,-0.0327,46
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,CREBBP,263,True,True,0.5164,0.2468,-0.389,128
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,CTNNB1,181,True,True,0.2751,0.1352,-0.2018,296
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,DEAF1,211,True,True,0.4054,0.1653,-0.3464,76
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,DIP2A,132,True,True,0.4175,0.139,-0.4017,322
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,DNMT3A,292,True,True,0.4065,0.1554,-0.3623,38
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,DPYSL2,246,True,True,1.5114,0.9475,-0.8136,29
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,DSCAM,242,True,True,0.0026,0.0,-0.0037,34
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,DYNC1H1,85,True,True,0.9746,0.4173,-0.804,724
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,DYRK1A,147,True,True,0.255,0.215,-0.0576,220
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ELAVL3,155,True,True,0.1974,0.0871,-0.1591,186
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,FOXP1,261,True,True,0.444,0.4875,0.0628,17
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,FOXP2,244,True,True,0.121,0.0989,-0.0319,31
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,GABRB3,217,True,True,0.3072,0.1368,-0.2458,66
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,GFAP,147,True,True,0.0,0.0,0.0,267
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,GIGYF1,143,True,True,0.3223,0.3259,0.0052,288
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,GNAI1,128,True,True,0.3031,0.0715,-0.3342,550
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,GRIA2,150,True,True,0.0316,0.0342,0.0038,236
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,GRIN2B,235,True,True,0.0085,0.0078,-0.001,52
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,HDLBP,170,True,True,1.0304,0.8671,-0.2356,189
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,HECTD4,234,True,True,0.1377,0.039,-0.1423,69
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,IRF2BPL,171,True,True,0.6227,0.3483,-0.3959,144
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,KCNQ3,203,True,True,0.0069,0.0049,-0.0029,107
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,KDM5B,149,True,True,0.6364,0.2353,-0.5786,229
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,KDM6B,264,True,True,0.3682,0.422,0.0776,6
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,KIAA0232,226,True,True,0.5209,0.2302,-0.4193,333
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,KMT2C,217,True,True,0.4732,0.3071,-0.2396,59
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,KMT2E,98,True,True,0.8314,0.2628,-0.8204,409
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,KMT5B,338,True,True,0.3877,0.2256,-0.2339,23
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,LDB1,329,True,True,0.2866,0.1022,-0.266,93
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,MAP1A,190,True,True,0.4945,0.2674,-0.3276,117
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,MED13L,188,True,True,0.1629,0.0983,-0.0932,73
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,MYT1L,265,True,True,0.0035,0.0043,0.0011,40
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,NACC1,268,True,True,0.0662,0.015,-0.0739,11
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,NCOA1,173,True,True,0.2005,0.1195,-0.1168,124
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,NRXN1,236,True,True,0.06,0.0378,-0.032,50
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,NSD1,46,True,True,0.31,0.0948,-0.3104,1613
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,NUP155,73,True,True,0.2882,0.2976,0.0136,978
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PHF12,150,True,True,0.1634,0.0764,-0.1254,331
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PHF2,217,True,True,0.1292,0.0545,-0.1077,55
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PHF21A,215,True,True,0.2788,0.0859,-0.2782,82
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,POGZ,183,True,True,0.5881,0.2367,-0.507,163
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PPP1R9B,246,True,True,0.0968,0.0344,-0.09,39
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PPP2R5D,308,True,True,0.0622,0.0226,-0.0571,24
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PPP5C,208,True,True,0.1023,0.0163,-0.124,84
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PRR12,97,True,True,0.3617,0.0741,-0.415,525
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PTEN,157,True,True,0.4477,0.2013,-0.3556,202
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,PTK7,225,True,True,0.204,0.0818,-0.1763,47
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,RAI1,138,True,True,0.0423,0.0324,-0.0143,237
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,RFX3,160,True,True,0.4695,0.1421,-0.4723,253
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,RORB,206,True,True,0.0253,0.0118,-0.0194,71
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SATB1,88,True,True,0.0036,0.0,-0.0051,667
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SCN2A,183,True,True,0.013,0.0081,-0.007,107
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SETD5,209,True,True,0.4098,0.1199,-0.4182,78
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SHANK2,263,True,True,0.0227,0.0167,-0.0087,17
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SIN3A,238,True,True,0.3052,0.2186,-0.125,457
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SKI,266,True,True,0.2154,0.1772,-0.0551,4
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SLC6A1,217,True,True,0.0012,0.0,-0.0017,44
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SMARCC2,498,True,True,0.3881,0.1118,-0.3985,6
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SPAST,442,True,True,0.3161,0.098,-0.3146,1
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SRPRA,420,True,True,0.4237,0.1491,-0.3962,24
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,STXBP1,168,True,True,0.0488,0.0101,-0.0558,132
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,SYNGAP1,193,True,True,0.0518,0.0544,0.0036,102
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TAOK1,70,True,True,0.6387,0.1766,-0.6667,919
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TBL1XR1,262,True,True,0.4884,0.2227,-0.3833,19
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TCF20,73,True,True,0.1663,0.1032,-0.0911,988
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TCF4,245,True,True,0.7634,0.3418,-0.6082,47
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TLK2,375,True,True,0.3552,0.3222,-0.0476,14
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TM9SF4,243,True,True,0.3553,0.0893,-0.3837,27
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TRAF7,163,True,True,0.097,0.0571,-0.0576,178
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TRIM23,214,True,True,0.1477,0.0337,-0.1645,70
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,TRIP12,137,True,True,0.5648,0.2005,-0.5257,312
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,VEZF1,160,True,True,0.6698,0.2558,-0.5972,272
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,WAC,212,True,True,0.7047,0.3997,-0.4401,79
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D0,human_NPC_neurogenesis_progenitor,differentiation_day=D0,CRISPRi,ZMYND8,224,True,True,1.0237,0.6151,-0.5895,62
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,Non-Targeting,1418,True,False,,,0.0,0
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ADNP,250,True,True,0.4491,0.3085,-0.2028,92
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ANK2,174,True,True,0.1613,0.1117,-0.0715,177
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ANKRD11,122,True,True,0.482,0.3044,-0.2562,349
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,AP2S1,221,True,True,1.5952,0.5286,-1.5387,190
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ARID1B,259,True,True,0.2792,0.2372,-0.0606,17
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ASH1L,190,True,True,0.5427,0.4489,-0.1353,96
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ASXL3,52,True,True,0.2919,0.1315,-0.2313,1886
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,BCL11A,262,True,True,0.1987,0.0657,-0.192,50
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,CACNA2D3,94,True,True,0.0078,0.0066,-0.0017,713
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,CELF4,221,True,True,0.0514,0.0214,-0.0432,77
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,CHD2,199,True,True,0.353,0.2143,-0.2002,154
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,CHD8,162,True,True,0.589,0.4498,-0.2008,166
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,CORO1A,207,True,True,0.0273,0.0245,-0.004,67
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,CREBBP,305,True,True,0.3933,0.1862,-0.2987,261
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,CTNNB1,169,True,True,0.3938,0.2337,-0.231,149
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,DEAF1,246,True,True,0.3469,0.1987,-0.2137,19
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,DIP2A,130,True,True,0.3266,0.1212,-0.2963,337
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,DNMT3A,318,True,True,0.3598,0.1986,-0.2326,9
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,DPYSL2,251,True,True,1.519,0.957,-0.8108,23
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,DSCAM,228,True,True,0.0056,0.0,-0.008,66
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,DYNC1H1,87,True,True,0.7975,0.698,-0.1435,682
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,DYRK1A,116,True,True,0.2388,0.1838,-0.0794,519
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ELAVL3,150,True,True,0.6856,0.3183,-0.5299,200
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,FOXP1,223,True,True,0.5584,0.5708,0.018,36
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,FOXP2,214,True,True,0.1185,0.1012,-0.0249,78
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,GABRB3,215,True,True,0.2056,0.126,-0.1148,45
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,GFAP,125,True,True,0.0,0.0,0.0,492
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,GIGYF1,134,True,True,0.3561,0.3837,0.0399,315
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,GNAI1,130,True,True,0.2974,0.174,-0.178,313
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,GRIA2,166,True,True,0.0157,0.0154,-0.0005,169
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,GRIN2B,246,True,True,0.0024,0.0012,-0.0017,25
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,HDLBP,183,True,True,1.0172,0.9169,-0.1447,135
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,HECTD4,232,True,True,0.1854,0.0882,-0.1402,35
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,IRF2BPL,146,True,True,0.3541,0.2098,-0.2082,328
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,KCNQ3,202,True,True,0.1211,0.076,-0.0651,122
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,KDM5B,137,True,True,0.9829,0.3842,-0.8637,256
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,KDM6B,205,True,True,0.6075,0.6059,-0.0023,67
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,KIAA0232,261,True,True,0.5051,0.4142,-0.1311,74
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,KMT2C,222,True,True,0.6013,0.5123,-0.1283,70
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,KMT2E,102,True,True,1.0587,0.2797,-1.1238,405
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,KMT5B,273,True,True,0.3817,0.3259,-0.0805,22
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,LDB1,252,True,True,0.3461,0.1543,-0.2767,154
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,MAP1A,176,True,True,0.6582,0.2963,-0.522,173
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,MED13L,207,True,True,0.1702,0.0919,-0.113,90
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,MYT1L,242,True,True,0.0208,0.0017,-0.0276,108
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,NACC1,295,True,True,0.0461,0.0242,-0.0316,15
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,NCOA1,134,True,True,0.2232,0.1858,-0.0538,338
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,NRXN1,205,True,True,0.2212,0.0699,-0.2182,51
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,NSD1,69,True,True,0.1852,0.0367,-0.2142,1078
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,NUP155,96,True,True,0.1902,0.1699,-0.0293,632
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PHF12,126,True,True,0.1902,0.0714,-0.1714,413
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PHF2,234,True,True,0.1121,0.0428,-0.0999,80
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PHF21A,175,True,True,0.3421,0.1527,-0.2733,244
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,POGZ,206,True,True,0.6559,0.2833,-0.5375,150
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PPP1R9B,240,True,True,0.0783,0.0396,-0.0559,31
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PPP2R5D,282,True,True,0.0405,0.0223,-0.0262,33
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PPP5C,239,True,True,0.0623,0.024,-0.0552,89
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PRR12,79,True,True,0.282,0.0723,-0.3026,1046
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PTEN,122,True,True,0.5847,0.3097,-0.3968,417
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,PTK7,243,True,True,0.2729,0.1186,-0.2227,60
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,RAI1,126,True,True,0.0344,0.0207,-0.0197,355
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,RFX3,140,True,True,0.6992,0.1558,-0.7839,621
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,RORB,181,True,True,0.0248,0.019,-0.0084,166
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SATB1,75,True,True,0.0024,0.0,-0.0034,851
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SCN2A,192,True,True,0.0318,0.0145,-0.025,99
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SETD5,187,True,True,0.3966,0.1784,-0.3148,151
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SHANK2,293,True,True,0.043,0.0439,0.0013,23
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SIN3A,236,True,True,0.279,0.2013,-0.1121,413
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SKI,252,True,True,0.2503,0.2401,-0.0147,21
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SLC6A1,189,True,True,0.0459,0.0139,-0.0462,147
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SMARCC2,450,True,True,0.2868,0.0786,-0.3003,3
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SPAST,484,True,True,0.2454,0.1171,-0.185,1
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SRPRA,424,True,True,0.3546,0.2236,-0.189,10
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,STXBP1,205,True,True,0.0802,0.0239,-0.0813,121
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,SYNGAP1,177,True,True,0.0415,0.0205,-0.0303,281
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TAOK1,67,True,True,0.7923,0.3526,-0.6343,1067
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TBL1XR1,291,True,True,0.4424,0.284,-0.2286,72
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TCF20,67,True,True,0.1729,0.1557,-0.0247,1246
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TCF4,243,True,True,0.8174,0.2727,-0.7859,31
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TLK2,378,True,True,0.3112,0.3243,0.0188,5
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TM9SF4,268,True,True,0.323,0.097,-0.3262,30
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TRAF7,196,True,True,0.1082,0.0353,-0.1052,124
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TRIM23,172,True,True,0.1606,0.0493,-0.1606,222
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,TRIP12,131,True,True,0.4974,0.2148,-0.4077,385
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,VEZF1,159,True,True,0.4851,0.2135,-0.3918,247
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,WAC,145,True,True,0.6468,0.5593,-0.1262,207
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D2,human_NPC_neurogenesis_progenitor,differentiation_day=D2,CRISPRi,ZMYND8,224,True,True,0.9361,0.3836,-0.7971,91
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,Non-Targeting,1691,True,False,,,0.0,0
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ADNP,295,True,True,0.4438,0.2703,-0.2504,56
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ANK2,255,True,True,0.2613,0.2312,-0.0435,41
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ANKRD11,112,True,True,0.4764,0.308,-0.2429,600
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,AP2S1,335,True,True,1.5089,0.6191,-1.2838,268
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ARID1B,286,True,True,0.3268,0.283,-0.0631,28
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ASH1L,229,True,True,0.6078,0.494,-0.1641,101
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ASXL3,58,True,True,0.3418,0.2519,-0.1297,1626
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,BCL11A,312,True,True,0.2267,0.0791,-0.2129,29
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,CACNA2D3,109,True,True,0.003,0.0,-0.0043,624
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,CELF4,243,True,True,0.1367,0.0892,-0.0686,47
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,CHD2,238,True,True,0.4161,0.1829,-0.3364,147
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,CHD8,214,True,True,0.6214,0.5174,-0.15,101
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,CORO1A,223,True,True,0.0394,0.007,-0.0467,113
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,CREBBP,466,True,True,0.4673,0.2373,-0.3319,439
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,CTNNB1,208,True,True,0.3615,0.2341,-0.1839,176
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,DEAF1,304,True,True,0.3544,0.207,-0.2128,47
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,DIP2A,149,True,True,0.4004,0.1497,-0.3616,446
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,DNMT3A,327,True,True,0.4441,0.2341,-0.303,27
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,DPYSL2,331,True,True,1.7808,1.3282,-0.6529,22
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,DSCAM,239,True,True,0.0051,0.0,-0.0074,89
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,DYNC1H1,102,True,True,0.9729,0.8527,-0.1733,909
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,DYRK1A,150,True,True,0.2701,0.2673,-0.0041,347
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ELAVL3,222,True,True,0.8946,0.3856,-0.7344,185
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,FOXP1,299,True,True,0.5475,0.5256,-0.0316,34
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,FOXP2,256,True,True,0.1299,0.0822,-0.0688,44
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,GABRB3,225,True,True,0.3467,0.1859,-0.232,133
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,GFAP,166,True,True,0.0,0.0,0.0,201
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,GIGYF1,164,True,True,0.3654,0.3854,0.0288,255
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,GNAI1,147,True,True,0.3486,0.1714,-0.2557,378
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,GRIA2,179,True,True,0.0572,0.0268,-0.0439,235
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,GRIN2B,285,True,True,0.0033,0.0,-0.0048,38
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,HDLBP,219,True,True,1.0169,0.9473,-0.1005,99
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,HECTD4,290,True,True,0.2511,0.1347,-0.1679,24
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,IRF2BPL,204,True,True,0.3677,0.2129,-0.2234,189
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,KCNQ3,227,True,True,0.095,0.0846,-0.0149,110
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,KDM5B,177,True,True,0.9157,0.4328,-0.6966,278
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,KDM6B,265,True,True,0.5729,0.5776,0.0066,76
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,KIAA0232,309,True,True,0.5643,0.437,-0.1836,95
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,KMT2C,306,True,True,0.6397,0.551,-0.1279,82
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,KMT2E,100,True,True,1.1075,0.2994,-1.1658,792
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,KMT5B,319,True,True,0.4753,0.3675,-0.1555,257
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,LDB1,227,True,True,0.3907,0.2214,-0.2443,508
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,MAP1A,201,True,True,0.7842,0.4179,-0.5285,139
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,MED13L,245,True,True,0.1643,0.107,-0.0828,86
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,MYT1L,260,True,True,0.0754,0.0268,-0.0701,16
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,NACC1,341,True,True,0.0485,0.0374,-0.0159,7
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,NCOA1,156,True,True,0.3147,0.2446,-0.1012,299
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,NRXN1,224,True,True,0.4544,0.2145,-0.3461,82
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,NSD1,84,True,True,0.199,0.0451,-0.2221,1220
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,NUP155,120,True,True,0.188,0.2162,0.0408,552
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PHF12,139,True,True,0.2246,0.1722,-0.0755,482
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PHF2,243,True,True,0.1353,0.0503,-0.1226,119
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PHF21A,182,True,True,0.3754,0.1615,-0.3086,197
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,POGZ,237,True,True,0.6626,0.3706,-0.4213,143
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PPP1R9B,258,True,True,0.1033,0.0389,-0.0929,61
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PPP2R5D,356,True,True,0.0579,0.0298,-0.0407,14
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PPP5C,222,True,True,0.071,0.0329,-0.055,77
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PRR12,97,True,True,0.3109,0.139,-0.2479,887
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PTEN,149,True,True,0.5599,0.446,-0.1643,399
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,PTK7,282,True,True,0.2732,0.1313,-0.2047,58
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,RAI1,176,True,True,0.0392,0.0235,-0.0227,235
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,RFX3,131,True,True,0.7382,0.2133,-0.7573,690
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,RORB,210,True,True,0.0444,0.0159,-0.0411,145
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SATB1,78,True,True,0.0036,0.0,-0.0051,1549
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SCN2A,234,True,True,0.0851,0.0553,-0.043,111
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SETD5,169,True,True,0.4295,0.2117,-0.3142,419
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SHANK2,350,True,True,0.0543,0.0667,0.0178,4
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SIN3A,194,True,True,0.3216,0.2579,-0.0919,419
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SKI,305,True,True,0.229,0.2573,0.0409,28
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SLC6A1,195,True,True,0.084,0.03,-0.0779,159
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SMARCC2,517,True,True,0.3462,0.1044,-0.3489,3
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SPAST,526,True,True,0.304,0.1273,-0.2549,7
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SRPRA,515,True,True,0.3411,0.1896,-0.2186,7
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,STXBP1,247,True,True,0.0787,0.0332,-0.0656,91
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,SYNGAP1,190,True,True,0.0404,0.0413,0.0013,181
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TAOK1,93,True,True,0.8223,0.4106,-0.5939,685
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TBL1XR1,433,True,True,0.4782,0.2963,-0.2623,113
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TCF20,69,True,True,0.2103,0.2167,0.0092,1429
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TCF4,317,True,True,0.8072,0.269,-0.7765,34
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TLK2,368,True,True,0.3202,0.2883,-0.046,40
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TM9SF4,300,True,True,0.3444,0.1182,-0.3264,52
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TRAF7,228,True,True,0.1051,0.0263,-0.1136,116
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TRIM23,258,True,True,0.1848,0.0749,-0.1584,68
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,TRIP12,159,True,True,0.5318,0.2384,-0.4234,348
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,VEZF1,208,True,True,0.4938,0.2365,-0.3712,242
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,WAC,203,True,True,0.6753,0.5278,-0.2128,175
+neural_progenitors,GSE250378,GSE250378_NPC_neurogenesis_D4,human_NPC_neurogenesis_progenitor,differentiation_day=D4,CRISPRi,ZMYND8,288,True,True,0.7724,0.347,-0.6138,74
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,Non-Targeting,232,True,False,,,0.0,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,AK5,255,True,True,0.146,0.075,-0.1025,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,AKAP13,198,True,True,0.4032,0.2361,-0.241,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,AKAP4,331,True,True,0.0,0.0,0.0,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,CACNB1,336,True,True,0.0606,0.055,-0.008,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,CDK13,215,True,True,0.4901,0.463,-0.0391,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,CDK8,749,True,True,0.6111,0.2004,-0.5924,27
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,CHRNA7,192,True,True,0.0542,0.0405,-0.0198,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,CLU,549,True,True,0.2262,0.0703,-0.2249,1
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,DECR1,381,True,True,0.1356,0.0699,-0.0947,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,ENO3,169,True,True,0.0284,0.007,-0.0308,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,FECH,4,False,True,0.07138758897781372,,,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,GABRA2,321,True,True,0.078,0.0322,-0.0659,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,GPRC5A,332,True,True,0.0026,0.0,-0.0037,1
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,GSK3B,1499,True,True,1.2908,0.5304,-1.097,86
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,GYG1,168,True,True,0.0495,0.029,-0.0295,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,HLA-DRA,330,True,True,0.0,0.0,0.0,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,HMGCR,9,False,True,0.37817996740341187,,,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,HMGCS1,9,False,True,0.765828013420105,,,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,LMAN1,371,True,True,0.2463,0.0866,-0.2303,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,MAP3K12,449,True,True,0.1482,0.0993,-0.0705,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,MAP3K4,1127,True,True,0.176,0.0774,-0.1423,16
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,NEFL,375,True,True,2.0605,1.1786,-1.2724,1
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,PANK2,286,True,True,0.4129,0.2828,-0.1877,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,PDHA2,204,True,True,0.0,0.0,0.0,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,PKN2,185,True,True,0.5133,0.2491,-0.3812,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,PPP2R5E,527,True,True,0.8015,0.2876,-0.7414,2
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,PROC,173,True,True,0.0,0.0128,0.0184,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,RPS6KA4,116,True,True,0.0133,0.0196,0.0091,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,SCARB1,294,True,True,0.0419,0.0156,-0.038,3
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,SLC16A1,89,True,True,0.1484,0.1014,-0.0678,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,SNCG,120,True,True,1.7318,0.6389,-1.5766,1
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,SPG11,313,True,True,0.4188,0.1442,-0.3962,1
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,SSH2,402,True,True,1.0457,0.4147,-0.9103,1
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,SYNC,215,True,True,0.4764,0.457,-0.028,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,TTN,252,True,True,0.1028,0.1189,0.0233,0
+organoids,GSE272093,GSE272093_iNeurons_iAssembloid,human_iPSC_neuron_in_iAssembloid,iAssembloid,CRISPRi,UQCRQ,63,True,True,0.4244,0.1957,-0.3299,13
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,Non-Targeting,1703,True,False,,,0.0,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,AK5,1466,True,True,0.0594,0.0466,-0.0184,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,AKAP13,1880,True,True,0.0961,0.0839,-0.0176,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,AKAP4,2254,True,True,0.0,0.0,0.0,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,CACNB1,2295,True,True,0.1135,0.0819,-0.0456,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,CDK13,1134,True,True,0.1602,0.1482,-0.0173,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,CDK8,2121,True,True,0.1438,0.1152,-0.0413,1
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,CHRNA7,1167,True,True,0.006,0.0045,-0.0022,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,CLU,4477,True,True,0.0887,0.042,-0.0674,2
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,DECR1,2260,True,True,0.1033,0.0919,-0.0166,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,ENO3,938,True,True,0.0099,0.0103,0.0006,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,FECH,12,False,True,0.0385516993701458,,,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,GABRA2,1743,True,True,0.1368,0.0883,-0.07,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,GPRC5A,2200,True,True,0.0,0.0,0.0,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,GSK3B,5163,True,True,0.5891,0.4894,-0.1438,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,GYG1,996,True,True,0.0287,0.0199,-0.0126,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,HLA-DRA,2201,True,True,0.0,0.0,0.0,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,HMGCR,34,True,True,1.0127,1.3015,0.4167,3156
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,HMGCS1,48,True,True,1.4986,1.4872,-0.0164,1880
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,LMAN1,2219,True,True,0.1959,0.1706,-0.0364,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,MAP3K12,3060,True,True,0.105,0.1149,0.0142,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,MAP3K4,4044,True,True,0.0875,0.0588,-0.0413,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,NEFL,2256,True,True,3.0048,2.7245,-0.4045,1
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,PANK2,2051,True,True,0.1269,0.1207,-0.0089,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,PDHA2,991,True,True,0.0,0.0,0.0,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,PKN2,1281,True,True,0.1571,0.1008,-0.0812,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,PPP2R5E,2604,True,True,0.4936,0.399,-0.1365,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,PROC,770,True,True,0.0012,0.0013,0.0001,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,RPS6KA4,1015,True,True,0.0191,0.0182,-0.0013,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,SCARB1,831,True,True,0.0341,0.0101,-0.0345,1
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,SLC16A1,477,True,True,0.0507,0.0583,0.0111,4
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,SNCG,751,True,True,1.9947,1.7725,-0.3206,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,SPG11,2113,True,True,0.1039,0.0622,-0.0602,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,SSH2,2371,True,True,0.179,0.1329,-0.0665,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,SYNC,1269,True,True,0.3362,0.3287,-0.0108,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,TTN,1788,True,True,0.0166,0.0273,0.0155,0
+neurons,GSE272093,GSE272093_iNeurons_Monoculture_2DCROP,human_iPSC_neuron_monoculture,Monoculture_2DCROP,CRISPRi,UQCRQ,437,True,True,0.9646,0.8018,-0.235,1
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,Non-Targeting,1046,True,False,,,0.0,0
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,BIN1,100,True,True,0.1345,0.0315,-0.1486,361
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,C3,241,True,True,1.7286,1.4168,-0.4498,22
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,CD86,244,True,True,1.0611,0.6233,-0.6316,16
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,ELMO1,259,True,True,0.7655,0.3729,-0.5663,5
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,IFNGR1,100,True,True,0.9481,0.0473,-1.2996,293
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,IRF5,186,True,True,0.4131,0.1738,-0.3452,25
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,MAF,130,True,True,0.7945,0.7414,-0.0766,154
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,MARCHF1,73,True,False,,,,731
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,MERTK,222,True,True,1.0471,0.4602,-0.8468,26
+microglia,GSE311359,GSE311359_iMGL_CRISPRi_TSS,human_iPSC_iMGL_microglia,baseline,CRISPRi,SLC25A19,172,True,True,0.3178,0.0476,-0.3898,96
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,Non-Targeting,83,True,False,,,0.0,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,CALN1,338,True,True,0.0135,0.1117,0.1417,11
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,CLCN3,5,False,True,0.20547406375408173,,,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,FES,280,True,True,0.0144,0.2049,0.2749,4
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,NAGA,691,True,True,0.0604,0.2103,0.2162,234
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,NEK4,191,True,True,0.0791,0.1026,0.0339,3
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,PLCL1,474,True,True,0.0224,0.0669,0.0642,133
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,SNAP91,1,False,True,0.007539112586528063,,,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,TSNARE1,12,False,True,0.0035069920122623444,,,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,UBE2Q2L,292,True,True,0.0124,0.0839,0.1031,3
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D7,human_iPSC_NGN2_glutamatergic_neuron,day=D7,CRISPRa,ZNF804A,501,True,True,0.0321,0.3135,0.4059,60
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,Non-Targeting,216,True,False,,,0.0,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,CALN1,381,True,True,0.0008,0.0014,0.0009,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,CLCN3,30,True,True,0.5138,0.8407,0.4716,232
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,CUL9,118,True,True,0.044,0.0062,-0.0545,19
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,DOC2A,11,False,True,0.024740658700466156,,,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,INO80E,9,False,True,0.44464775919914246,,,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,SF3B1,289,True,True,1.0837,1.1049,0.0306,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,SNAP91,3,False,True,0.06481920182704926,,,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,TMEM219,28,False,True,0.775894284248352,,,0
+neurons,GSE200774,GSE200774_iGLUT_CRISPRa_D21,human_iPSC_NGN2_glutamatergic_neuron,day=D21,CRISPRa,ZNF823,259,True,True,0.0286,0.0465,0.0259,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,Non-Targeting,663,True,False,,,0.0,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,ANK3,38,True,True,0.4723,0.4761,0.0055,1335
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,ARID1B,110,True,True,0.4298,0.363,-0.0964,244
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,ASH1L,574,True,True,0.631,0.5879,-0.0623,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,ASXL3,761,True,True,0.169,0.1528,-0.0234,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,BCL11A,400,True,True,0.0146,0.0075,-0.0103,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,CHD2,548,True,True,0.3347,0.345,0.0148,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,CHD8,540,True,True,0.2976,0.2726,-0.0361,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,CREBBP,486,True,True,0.299,0.3269,0.0402,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,DPYSL2,20,False,True,0.21765761077404022,,,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,FOXP2,55,True,True,0.0543,0.0339,-0.0294,1046
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,KDM5B,410,True,True,0.8189,0.8153,-0.0052,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,KDM6B,657,True,True,0.2815,0.2714,-0.0146,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,KMT2C,503,True,True,0.5561,0.5417,-0.0207,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,KMT5B,464,True,True,0.7769,0.8273,0.0727,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,MBD5,529,True,True,0.3267,0.2955,-0.045,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,MED13L,585,True,True,0.3554,0.3382,-0.0249,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,NRXN1,308,True,True,0.6275,0.6755,0.0694,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,PHF12,424,True,True,0.2372,0.2788,0.06,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,PHF21A,551,True,True,0.0939,0.0858,-0.0116,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,POGZ,28,False,True,0.4659097492694855,,,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,SCN2A,34,True,True,0.281,0.0573,-0.3227,3033
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,SETD5,335,True,True,0.3836,0.3897,0.0087,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,SHANK3,3,False,True,0.08283883333206177,,,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,SIN3A,384,True,True,0.1127,0.0845,-0.0407,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,SKI,492,True,True,0.1218,0.107,-0.0213,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,SLC6A1,6,False,True,0.008789450861513615,,,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,SMARCC2,603,True,True,0.3794,0.3782,-0.0017,0
+neurons,GSE319096,GSE319096_iGLUT_D21_CRISPRko,human_iPSC_iGLUT_glutamatergic_neuron_day21,iGLUT_D21,CRISPR-KO,WAC,364,True,True,0.815,0.7799,-0.0507,0

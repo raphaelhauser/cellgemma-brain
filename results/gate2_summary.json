@@ -1,0 +1,1677 @@
+{
+ "design": "docs/gate2_design.md Sections 1-5 + Section 6 Fast-Track",
+ "mode": "7030",
+ "gate2_run_id": "81bfe3eaee3b657b105dcb4f9e652379f25d7600be07af1c78cc0ae5bcc5fca7",
+ "budgets": {
+  "n_perm": 1000,
+  "n_boot": 10000,
+  "n_shuffle_A": 1000,
+  "n_perm_B": 720,
+  "split_c": true
+ },
+ "prediction_seal_sha256": "50a18238c9d4646499fa30e1b8642579f6aca5d743b97fd9f24a273103f6272c",
+ "test_table": {
+  "A_microglia": {
+   "cohorts": [
+    "GSE311359_iMGL_CRISPRi_TSS"
+   ],
+   "eligible_pairs": 10,
+   "active_pairs": 4,
+   "distinct_active_genes": 4
+  },
+  "A_astrocytes": {
+   "cohorts": [
+    "GSE182308_iAstrocytes_ITC",
+    "GSE182308_iAstrocytes_Veh"
+   ],
+   "eligible_pairs": 60,
+   "active_pairs": 29,
+   "distinct_active_genes": 20
+  },
+  "A_neurons": {
+   "cohorts": [
+    "GSE289235_iNeurons_CRISPRi"
+   ],
+   "eligible_pairs": 40,
+   "active_pairs": 12,
+   "distinct_active_genes": 12
+  },
+  "B_columbia": {
+   "cohorts": [
+    "GSE289721_iMGL_polyIC",
+    "GSE289721_iMGL_vehicle"
+   ],
+   "eligible_pairs": 12,
+   "active_pairs": 5,
+   "distinct_active_genes": 3
+  }
+ },
+ "oracle_residual_exactly_zero": true,
+ "active_heldout_scoreboard": [
+  {
+   "split": "B_columbia",
+   "arm": "arm1",
+   "spearman": 0.03588549091489993,
+   "z": -22.45439181135437,
+   "sign_acc_decision": 0.3466666666666666,
+   "raw_sign_acc_decision": 0.49410180289699374,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "arm1",
+   "spearman": 0.06917019046204863,
+   "z": 4.825029206226518,
+   "sign_acc_decision": 0.5610555555555555,
+   "raw_sign_acc_decision": 0.4629927844344914,
+   "n_pairs": 45,
+   "n_targets": 36
+  },
+  {
+   "split": "B_columbia",
+   "arm": "arm2",
+   "spearman": 0.03680616810555595,
+   "z": -9.539297917815583,
+   "sign_acc_decision": 0.4398247894356689,
+   "raw_sign_acc_decision": 0.4639131410406156,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "arm2",
+   "spearman": 0.06771390445410523,
+   "z": 1.9461048847851343,
+   "sign_acc_decision": 0.4930671703640006,
+   "raw_sign_acc_decision": 0.47550063863783393,
+   "n_pairs": 45,
+   "n_targets": 36
+  },
+  {
+   "split": "B_columbia",
+   "arm": "arm3",
+   "spearman": 0.035863056011389144,
+   "z": -22.65421461713861,
+   "sign_acc_decision": 0.34944444444444445,
+   "raw_sign_acc_decision": 0.4639131410406156,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "arm3",
+   "spearman": 0.06864889350831449,
+   "z": 4.225977416691122,
+   "sign_acc_decision": 0.5589074074074075,
+   "raw_sign_acc_decision": 0.47550063863783393,
+   "n_pairs": 45,
+   "n_targets": 36
+  },
+  {
+   "split": "B_columbia",
+   "arm": "mean_shift",
+   "spearman": 0.03604743273882405,
+   "z": -22.721131486217896,
+   "sign_acc_decision": 0.3477777777777778,
+   "raw_sign_acc_decision": 0.5440843078718771,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "mean_shift",
+   "spearman": 0.06913481522290287,
+   "z": 4.621247153829996,
+   "sign_acc_decision": 0.5615925925925925,
+   "raw_sign_acc_decision": 0.4889572458364404,
+   "n_pairs": 45,
+   "n_targets": 36
+  },
+  {
+   "split": "B_columbia",
+   "arm": "oracle_h",
+   "spearman": 0.0,
+   "z": 0.0,
+   "sign_acc_decision": 0.5,
+   "raw_sign_acc_decision": 0.5,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "oracle_h",
+   "spearman": 0.0,
+   "z": 0.0,
+   "sign_acc_decision": 0.5,
+   "raw_sign_acc_decision": 0.5,
+   "n_pairs": 45,
+   "n_targets": 36
+  },
+  {
+   "split": "B_columbia",
+   "arm": "ridge",
+   "spearman": 0.033639202068668286,
+   "z": -20.857690655356933,
+   "sign_acc_decision": 0.3727777777777777,
+   "raw_sign_acc_decision": 0.5,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "ridge",
+   "spearman": 0.06826539204767328,
+   "z": 5.041932591461895,
+   "sign_acc_decision": 0.5563611111111112,
+   "raw_sign_acc_decision": 0.5,
+   "n_pairs": 45,
+   "n_targets": 36
+  },
+  {
+   "split": "B_columbia",
+   "arm": "vehicle_cal",
+   "spearman": 0.037547944080342004,
+   "z": -4.363000608353166,
+   "sign_acc_decision": 0.4744827510182506,
+   "raw_sign_acc_decision": 0.4940323535292113,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "vehicle_cal",
+   "spearman": 0.0663462789777889,
+   "z": 3.105027694903138,
+   "sign_acc_decision": 0.5156843776436015,
+   "raw_sign_acc_decision": 0.4683114373931951,
+   "n_pairs": 45,
+   "n_targets": 36
+  },
+  {
+   "split": "B_columbia",
+   "arm": "zero_shot",
+   "spearman": 0.037813457702759005,
+   "z": -4.210921188668995,
+   "sign_acc_decision": 0.47508490708775003,
+   "raw_sign_acc_decision": 0.49410180289699374,
+   "n_pairs": 5,
+   "n_targets": 3
+  },
+  {
+   "split": "A",
+   "arm": "zero_shot",
+   "spearman": 0.06849763833132429,
+   "z": 3.701158180546669,
+   "sign_acc_decision": 0.5003115699811514,
+   "raw_sign_acc_decision": 0.4629927844344914,
+   "n_pairs": 45,
+   "n_targets": 36
+  }
+ ],
+ "active_transfer_scoreboard": [
+  {
+   "split": "B_columbia",
+   "arm": "arm1",
+   "spearman": 0.015002851643898604,
+   "z": -0.03619268471785212,
+   "sign_acc_decision": 0.5237986126957627,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "arm1",
+   "spearman": 0.0054755969344480356,
+   "z": 0.3129761704312385,
+   "sign_acc_decision": 0.506713540332842,
+   "n_pairs": 45
+  },
+  {
+   "split": "B_columbia",
+   "arm": "arm2",
+   "spearman": -0.0010804072107931165,
+   "z": -4.187991761157231,
+   "sign_acc_decision": 0.4652816257569696,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "arm2",
+   "spearman": 0.00777215856133004,
+   "z": 3.076168523210878,
+   "sign_acc_decision": 0.49896525435531863,
+   "n_pairs": 45
+  },
+  {
+   "split": "B_columbia",
+   "arm": "arm3",
+   "spearman": -0.0060092481246259944,
+   "z": -0.28779973063264797,
+   "sign_acc_decision": 0.47942843446839567,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "arm3",
+   "spearman": 0.002638433929759159,
+   "z": -1.0129350286381082,
+   "sign_acc_decision": 0.4958104979889662,
+   "n_pairs": 45
+  },
+  {
+   "split": "B_columbia",
+   "arm": "mean_shift",
+   "spearman": 0.0,
+   "z": 0.0,
+   "sign_acc_decision": 0.5,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "mean_shift",
+   "spearman": 0.0,
+   "z": 0.0,
+   "sign_acc_decision": 0.5,
+   "n_pairs": 45
+  },
+  {
+   "split": "B_columbia",
+   "arm": "oracle_h",
+   "spearman": 0.5827951064153222,
+   "z": 80.64966078461002,
+   "sign_acc_decision": 0.9383333333333334,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "oracle_h",
+   "spearman": 0.3807744501929715,
+   "z": 27.119024192697726,
+   "sign_acc_decision": 0.7573796296296296,
+   "n_pairs": 45
+  },
+  {
+   "split": "B_columbia",
+   "arm": "ridge",
+   "spearman": 0.08176781680748091,
+   "z": 6.879999694631375,
+   "sign_acc_decision": 0.6099457136928406,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "ridge",
+   "spearman": 0.015550621065492563,
+   "z": 1.797721811322732,
+   "sign_acc_decision": 0.5445567381412038,
+   "n_pairs": 45
+  },
+  {
+   "split": "B_columbia",
+   "arm": "vehicle_cal",
+   "spearman": 0.006229151947099376,
+   "z": -2.5509793867002766,
+   "sign_acc_decision": 0.4913928873353241,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "vehicle_cal",
+   "spearman": 0.003599899426939826,
+   "z": 3.0517499776477606,
+   "sign_acc_decision": 0.5169113836947036,
+   "n_pairs": 45
+  },
+  {
+   "split": "B_columbia",
+   "arm": "zero_shot",
+   "spearman": 0.010011213028023968,
+   "z": -2.4994429334906747,
+   "sign_acc_decision": 0.4908587802264555,
+   "n_pairs": 5
+  },
+  {
+   "split": "A",
+   "arm": "zero_shot",
+   "spearman": 0.011471869282541972,
+   "z": 2.5616305747041697,
+   "sign_acc_decision": 0.5013617880619199,
+   "n_pairs": 45
+  }
+ ],
+ "target_shuffle": {
+  "A_microglia": {
+   "observed": 0.11391789953785718,
+   "n_perm": 1000,
+   "p95": 0.11551798144306062,
+   "frac_ge_obs": 0.914,
+   "n_active_recipients": 4,
+   "n_conditions": 1
+  },
+  "A_astrocytes": {
+   "observed": 0.04066029454720612,
+   "n_perm": 1000,
+   "p95": 0.040741670311280564,
+   "frac_ge_obs": 0.081,
+   "n_active_recipients": 29,
+   "n_conditions": 2
+  },
+  "A_neurons": {
+   "observed": 0.05136848643988018,
+   "n_perm": 1000,
+   "p95": 0.0519299338878121,
+   "frac_ge_obs": 0.273,
+   "n_active_recipients": 12,
+   "n_conditions": 1
+  },
+  "B_columbia": {
+   "observed": 0.035863056011389144,
+   "n_perm": 720,
+   "p95": 0.036203025207268515,
+   "frac_ge_obs": 0.23333333333333334,
+   "n_active_recipients": 5,
+   "n_conditions": 2
+  },
+  "A": {
+   "observed": 0.06864889350831449,
+   "n_perm": 1000,
+   "p95": 0.06909473032318028,
+   "frac_ge_obs": 0.487
+  }
+ },
+ "bootstrap_arm3_minus_ridge": {
+  "A": {
+   "spearman": {
+    "diff_arm3_minus_ridge": 0.0003835014606412168,
+    "n_boot": 10000,
+    "ci95": [
+     -0.0014666835437649834,
+     0.0023547919443246937
+    ]
+   },
+   "sign_acc": {
+    "diff_arm3_minus_ridge": 0.0025462962962963034,
+    "n_boot": 10000,
+    "ci95": [
+     -0.005592824074074068,
+     0.011296296296296303
+    ]
+   },
+   "z": {
+    "diff_arm3_minus_ridge": -0.8159551747707728,
+    "n_boot": 10000,
+    "ci95": [
+     -1.5698076427766687,
+     -0.09979023952231326
+    ]
+   }
+  },
+  "B_columbia": {
+   "spearman": {
+    "diff_arm3_minus_ridge": 0.002223853942720857,
+    "n_boot": 10000,
+    "ci95": [
+     -0.0016977232693619546,
+     0.0044933746024371155
+    ]
+   },
+   "sign_acc": {
+    "diff_arm3_minus_ridge": -0.023333333333333334,
+    "n_boot": 10000,
+    "ci95": [
+     -0.031666666666666676,
+     -0.013333333333333308
+    ]
+   },
+   "z": {
+    "diff_arm3_minus_ridge": -1.7965239617816746,
+    "n_boot": 10000,
+    "ci95": [
+     -4.006998300509185,
+     1.324763227731033
+    ]
+   }
+  }
+ },
+ "B_leave_one_active_gene_out": {
+  "INPP5D": {
+   "arm3_spearman": 0.033692885969977625,
+   "arm3_sign_acc": 0.32,
+   "arm3_z": -30.635874817802396,
+   "ridge_spearman": 0.0326037923571149,
+   "ridge_sign_acc": 0.3425,
+   "ridge_z": -29.944588025384476
+  },
+  "MS4A6A": {
+   "arm3_spearman": 0.028370158690447234,
+   "arm3_sign_acc": 0.3258333333333333,
+   "arm3_z": -22.654911598718982,
+   "ridge_spearman": 0.024185516141684973,
+   "ridge_sign_acc": 0.3541666666666667,
+   "ridge_z": -19.297744042180955
+  },
+  "RABEP1": {
+   "arm3_spearman": 0.04552612337374257,
+   "arm3_sign_acc": 0.40249999999999997,
+   "arm3_z": -14.671857434894445,
+   "ridge_spearman": 0.04412829770720499,
+   "ridge_sign_acc": 0.42166666666666663,
+   "ridge_z": -13.330739898505367
+  }
+ },
+ "B_gene_spearman_diff_arm3_minus_ridge": {
+  "INPP5D": 0.0044933746024371155,
+  "MS4A6A": -0.0016977232693619546,
+  "RABEP1": 0.00387591049508741
+ },
+ "ntc_table": [
+  {
+   "split": "A_microglia",
+   "cohort_id": "GSE311359_iMGL_CRISPRi_TSS",
+   "modality": "CRISPRi",
+   "ntc_status": "truncated",
+   "ntc_finish_reason": "length",
+   "ntc_valid_unique": 956,
+   "ntc_raw_words": 1024,
+   "ntc_invalid_words": 1,
+   "ntc_both_sign_conflicts": 4,
+   "frozen_ntc_valid_unique": 975,
+   "median_active_valid_count": 964.0,
+   "n_active_pairs": 4,
+   "ntc_count_excess_over_20pct": 763.2,
+   "ntc_count_decision": false,
+   "ntc_count_ratio_descriptive": 0.991701244813278,
+   "M_ntc_total": 0.009088882498449975,
+   "M_ntc_correction": 0.0029323190602642433,
+   "median_active_M_total_predicted": 0.009481344505932816,
+   "median_active_M_correction_predicted": 0.00402648636367718,
+   "median_active_M_total_observed": 0.040764984275961265,
+   "median_active_M_correction_observed": 0.04151188331622237,
+   "ratio_total_predicted_denominator": 0.9586069246574405,
+   "decision_total_predicted_denominator": false,
+   "ratio_total_observed_denominator": 0.22295807688584354,
+   "decision_total_observed_denominator": true,
+   "ratio_correction_predicted_denominator": 0.7282575415420778,
+   "decision_correction_predicted_denominator": false,
+   "ratio_correction_observed_denominator": 0.07063806375458583,
+   "decision_correction_observed_denominator": true,
+   "active_predicted_to_observed_total_rms": 0.2325855062704851
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "modality": "CRISPRi",
+   "ntc_status": "ok",
+   "ntc_finish_reason": "stop",
+   "ntc_valid_unique": 61,
+   "ntc_raw_words": 61,
+   "ntc_invalid_words": 0,
+   "ntc_both_sign_conflicts": 0,
+   "frozen_ntc_valid_unique": 977,
+   "median_active_valid_count": 974.5,
+   "n_active_pairs": 20,
+   "ntc_count_excess_over_20pct": -133.9,
+   "ntc_count_decision": true,
+   "ntc_count_ratio_descriptive": 0.06259620318111853,
+   "M_ntc_total": 0.004934819589922373,
+   "M_ntc_correction": 0.0004941560650339022,
+   "median_active_M_total_predicted": 0.005014003649777532,
+   "median_active_M_correction_predicted": 0.0010341498656645056,
+   "median_active_M_total_observed": 0.03981325018205696,
+   "median_active_M_correction_observed": 0.0400874444424485,
+   "ratio_total_predicted_denominator": 0.984207418784254,
+   "decision_total_predicted_denominator": false,
+   "ratio_total_observed_denominator": 0.12394917690358266,
+   "decision_total_observed_denominator": true,
+   "ratio_correction_predicted_denominator": 0.47783796279505025,
+   "decision_correction_predicted_denominator": false,
+   "ratio_correction_observed_denominator": 0.012326953536370644,
+   "decision_correction_observed_denominator": true,
+   "active_predicted_to_observed_total_rms": 0.12593806400757612
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "modality": "CRISPRi",
+   "ntc_status": "truncated",
+   "ntc_finish_reason": "length",
+   "ntc_valid_unique": 902,
+   "ntc_raw_words": 1024,
+   "ntc_invalid_words": 3,
+   "ntc_both_sign_conflicts": 5,
+   "frozen_ntc_valid_unique": 963,
+   "median_active_valid_count": 970.0,
+   "n_active_pairs": 9,
+   "ntc_count_excess_over_20pct": 708.0,
+   "ntc_count_decision": false,
+   "ntc_count_ratio_descriptive": 0.9298969072164949,
+   "M_ntc_total": 0.005031576074404491,
+   "M_ntc_correction": 0.0010195068135488347,
+   "median_active_M_total_predicted": 0.004996734224714075,
+   "median_active_M_correction_predicted": 0.0009950481066580588,
+   "median_active_M_total_observed": 0.03245580751341624,
+   "median_active_M_correction_observed": 0.03280112187003293,
+   "ratio_total_predicted_denominator": 1.0069729243388785,
+   "decision_total_predicted_denominator": false,
+   "ratio_total_observed_denominator": 0.15502852832500286,
+   "decision_total_observed_denominator": true,
+   "ratio_correction_predicted_denominator": 1.0245804265413079,
+   "decision_correction_predicted_denominator": false,
+   "ratio_correction_observed_denominator": 0.03108146171305973,
+   "decision_correction_observed_denominator": true,
+   "active_predicted_to_observed_total_rms": 0.15395501167698805
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "modality": "CRISPRi",
+   "ntc_status": "truncated",
+   "ntc_finish_reason": "length",
+   "ntc_valid_unique": 884,
+   "ntc_raw_words": 1025,
+   "ntc_invalid_words": 2,
+   "ntc_both_sign_conflicts": 7,
+   "frozen_ntc_valid_unique": 913,
+   "median_active_valid_count": 936.5,
+   "n_active_pairs": 12,
+   "ntc_count_excess_over_20pct": 696.7,
+   "ntc_count_decision": false,
+   "ntc_count_ratio_descriptive": 0.9439402028830752,
+   "M_ntc_total": 0.009293685136495485,
+   "M_ntc_correction": 0.002331138620984986,
+   "median_active_M_total_predicted": 0.009151179641893978,
+   "median_active_M_correction_predicted": 0.001976202442162217,
+   "median_active_M_total_observed": 0.058309552040207296,
+   "median_active_M_correction_observed": 0.059517006369212505,
+   "ratio_total_predicted_denominator": 1.01557236336495,
+   "decision_total_predicted_denominator": false,
+   "ratio_total_observed_denominator": 0.1593852947127262,
+   "decision_total_observed_denominator": true,
+   "ratio_correction_predicted_denominator": 1.1796051716414357,
+   "decision_correction_predicted_denominator": false,
+   "ratio_correction_observed_denominator": 0.03916760541556503,
+   "decision_correction_observed_denominator": true,
+   "active_predicted_to_observed_total_rms": 0.1569413470297935
+  },
+  {
+   "split": "B_columbia",
+   "cohort_id": "GSE289721_iMGL_polyIC",
+   "modality": "CRISPRi",
+   "ntc_status": "ok",
+   "ntc_finish_reason": "stop",
+   "ntc_valid_unique": 5,
+   "ntc_raw_words": 5,
+   "ntc_invalid_words": 0,
+   "ntc_both_sign_conflicts": 0,
+   "frozen_ntc_valid_unique": 134,
+   "median_active_valid_count": 955.0,
+   "n_active_pairs": 3,
+   "ntc_count_excess_over_20pct": -186.0,
+   "ntc_count_decision": true,
+   "ntc_count_ratio_descriptive": 0.005235602094240838,
+   "M_ntc_total": 0.008146575013969991,
+   "M_ntc_correction": 3.855163881517229e-05,
+   "median_active_M_total_predicted": 0.00825096353986662,
+   "median_active_M_correction_predicted": 0.0014714916916829571,
+   "median_active_M_total_observed": 0.026184189500155736,
+   "median_active_M_correction_observed": 0.02707842904823606,
+   "ratio_total_predicted_denominator": 0.9873483229695236,
+   "decision_total_predicted_denominator": false,
+   "ratio_total_observed_denominator": 0.3111257277572612,
+   "decision_total_observed_denominator": true,
+   "ratio_correction_predicted_denominator": 0.026199019017960245,
+   "decision_correction_predicted_denominator": true,
+   "ratio_correction_observed_denominator": 0.001423702931455088,
+   "decision_correction_observed_denominator": true,
+   "active_predicted_to_observed_total_rms": 0.3151124284300473
+  },
+  {
+   "split": "B_columbia",
+   "cohort_id": "GSE289721_iMGL_vehicle",
+   "modality": "CRISPRi",
+   "ntc_status": "ok",
+   "ntc_finish_reason": "stop",
+   "ntc_valid_unique": 5,
+   "ntc_raw_words": 5,
+   "ntc_invalid_words": 0,
+   "ntc_both_sign_conflicts": 0,
+   "frozen_ntc_valid_unique": 240,
+   "median_active_valid_count": 983.0,
+   "n_active_pairs": 2,
+   "ntc_count_excess_over_20pct": -191.60000000000002,
+   "ntc_count_decision": true,
+   "ntc_count_ratio_descriptive": 0.00508646998982706,
+   "M_ntc_total": 0.008147101163410005,
+   "M_ntc_correction": 4.163881047946717e-05,
+   "median_active_M_total_predicted": 0.00851532590863291,
+   "median_active_M_correction_predicted": 0.0024764334272542174,
+   "median_active_M_total_observed": 0.0272610455911294,
+   "median_active_M_correction_observed": 0.028039754129871964,
+   "ratio_total_predicted_denominator": 0.9567574102067432,
+   "decision_total_predicted_denominator": false,
+   "ratio_total_observed_denominator": 0.2988550507417451,
+   "decision_total_observed_denominator": true,
+   "ratio_correction_predicted_denominator": 0.016814023757398086,
+   "decision_correction_predicted_denominator": true,
+   "ratio_correction_observed_denominator": 0.0014849919969557631,
+   "decision_correction_observed_denominator": true,
+   "active_predicted_to_observed_total_rms": 0.31236241031795753
+  }
+ ],
+ "lineage_leakage": [
+  {
+   "split": "A_microglia",
+   "cohort_id": "GSE311359_iMGL_CRISPRi_TSS",
+   "target": "BIN1",
+   "frac": 0.0708245243128964,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.06666666666666667
+  },
+  {
+   "split": "A_microglia",
+   "cohort_id": "GSE311359_iMGL_CRISPRi_TSS",
+   "target": "IFNGR1",
+   "frac": 0.060988433228180865,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.13333333333333333
+  },
+  {
+   "split": "A_microglia",
+   "cohort_id": "GSE311359_iMGL_CRISPRi_TSS",
+   "target": "MAF",
+   "frac": 0.06960081883316274,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.26666666666666666
+  },
+  {
+   "split": "A_microglia",
+   "cohort_id": "GSE311359_iMGL_CRISPRi_TSS",
+   "target": "MARCHF1",
+   "frac": 0.08802456499488229,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.13333333333333333
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "ABCE1",
+   "frac": 0.0,
+   "is_empty": false,
+   "status": "ok",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "ATF5",
+   "frac": 0.07,
+   "is_empty": false,
+   "status": "ok",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "CEBPB",
+   "frac": 0.03270042194092827,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "CEBPD",
+   "frac": 0.07497467071935157,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "CHUK",
+   "frac": 0.117,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "ETS1",
+   "frac": 0.1398176291793313,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "FOXC2",
+   "frac": 0.33470648815653964,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "FOXK1",
+   "frac": 0.052740434332988625,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "IKBKG",
+   "frac": 0.07433808553971487,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "IRAK4",
+   "frac": 0.1464393179538616,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "IRF1",
+   "frac": 0.04805725971370143,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "JUN",
+   "frac": 0.21169590643274855,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "MAP3K7",
+   "frac": 0.09384460141271443,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "NFKB1",
+   "frac": 0.17608695652173914,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "NFKB2",
+   "frac": 0.11651469098277609,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "NR3C1",
+   "frac": 0.125,
+   "is_empty": false,
+   "status": "ok",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "NRF1",
+   "frac": 0.05798575788402848,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "RELA",
+   "frac": 0.13588110403397027,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "RIPK1",
+   "frac": 0.027472527472527472,
+   "is_empty": false,
+   "status": "ok",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_ITC",
+   "target": "STAT3",
+   "frac": 0.07042253521126761,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "ABCE1",
+   "frac": 0.05396825396825397,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "ATF5",
+   "frac": 0.07856341189674523,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "ETS1",
+   "frac": 0.13782696177062373,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "FOXC2",
+   "frac": 0.12757201646090535,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "IRAK4",
+   "frac": 0.1358288770053476,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "JUN",
+   "frac": 0.0577319587628866,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "NR3C1",
+   "frac": 0.18014329580348004,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "NRF1",
+   "frac": 0.11379657603222558,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_astrocytes",
+   "cohort_id": "GSE182308_iAstrocytes_Veh",
+   "target": "STAT3",
+   "frac": 0.1833508956796628,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "AP2S1",
+   "frac": 0.043820224719101124,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "ATF4",
+   "frac": 0.08012486992715921,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "BLOC1S1",
+   "frac": 0.05834186284544524,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "ELAVL3",
+   "frac": 0.01675977653631285,
+   "is_empty": false,
+   "status": "ok",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "NSD1",
+   "frac": 0.22727272727272727,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "POGZ",
+   "frac": 0.03816793893129771,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "PTEN",
+   "frac": 0.0845225027442371,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "SETD5",
+   "frac": 0.0550755939524838,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "TARDBP",
+   "frac": 0.08077709611451943,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "TLK2",
+   "frac": 0.046875,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "TRIP12",
+   "frac": 0.12633832976445397,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "A_neurons",
+   "cohort_id": "GSE289235_iNeurons_CRISPRi",
+   "target": "VEZF1",
+   "frac": 0.08093716719914804,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": NaN
+  },
+  {
+   "split": "B_columbia",
+   "cohort_id": "GSE289721_iMGL_polyIC",
+   "target": "INPP5D",
+   "frac": 0.09214659685863874,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.13333333333333333
+  },
+  {
+   "split": "B_columbia",
+   "cohort_id": "GSE289721_iMGL_polyIC",
+   "target": "MS4A6A",
+   "frac": 0.041791044776119404,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.26666666666666666
+  },
+  {
+   "split": "B_columbia",
+   "cohort_id": "GSE289721_iMGL_polyIC",
+   "target": "RABEP1",
+   "frac": 0.07142857142857142,
+   "is_empty": false,
+   "status": "ok",
+   "homeostatic_hit_rate": 0.06666666666666667
+  },
+  {
+   "split": "B_columbia",
+   "cohort_id": "GSE289721_iMGL_vehicle",
+   "target": "INPP5D",
+   "frac": 0.17468619246861924,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.2
+  },
+  {
+   "split": "B_columbia",
+   "cohort_id": "GSE289721_iMGL_vehicle",
+   "target": "RABEP1",
+   "frac": 0.08811881188118811,
+   "is_empty": false,
+   "status": "truncated",
+   "homeostatic_hit_rate": 0.06666666666666667
+  }
+ ],
+ "ablation_fit_info": {
+  "outer_B_columbia": {
+   "n_updates": 96,
+   "n_unique_targets": 207,
+   "microglia_draws": 633
+  },
+  "arm4_B_microglia_only": {
+   "n_updates": 96,
+   "n_unique_targets": 40,
+   "microglia_draws": 1536
+  }
+ },
+ "fit_summary": {
+  "gate2_run_id": "81bfe3eaee3b657b105dcb4f9e652379f25d7600be07af1c78cc0ae5bcc5fca7",
+  "A_microglia": {
+   "decoder_frozen": {
+    "n_lists": 283,
+    "lists_by_class": {
+     "active": 16,
+     "below": 265,
+     "ntc": 2
+    },
+    "lists_by_lineage": {
+     "microglia": 0,
+     "astrocytes": 0,
+     "neurons": 283,
+     "neural_progenitors": 0
+    },
+    "sha256": "d23d15a974d4e6dae2e760f286500ffac7ccd592357663f8ee7a8ef6a9c83b18",
+    "sampled_class_counts": {
+     "active": 166233,
+     "ntc": 38419,
+     "below": 51348
+    },
+    "record_run_ids_sha256": "be7857380cd2c89f2038dfe2ed1ec223368a7848d6d0f03c5052536db6e73686",
+    "consumed_records_sha256": "6eb23790713933bf711c7dc1023613b403f55fbd94b3ede71dd65cc596768c31",
+    "generation_files_sha256": {
+     "generations/frozen/xfit_A_microglia_k0.jsonl": "405aa467b13c7f4d848245668cf7777c5c7833c4dce4be7b8387bf73a2e6ce9d"
+    },
+    "adapter_digests": {
+     "inner_A_microglia_k0": null
+    },
+    "final_huber": 0.0013330824440345168,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_A_microglia_k0",
+       "set_id": "xfit_A_microglia_k0",
+       "generator": "frozen",
+       "canonical_fit": null,
+       "adapter_sha256": null,
+       "n_prompts": 283,
+       "adapter_model_sha256": null,
+       "adapter_config_sha256": null,
+       "generation_file": "generations/frozen/xfit_A_microglia_k0.jsonl",
+       "generation_file_sha256": "405aa467b13c7f4d848245668cf7777c5c7833c4dce4be7b8387bf73a2e6ce9d",
+       "prompt_file_sha256": "1e70b51284554503de49d0fdb4e105bc6e3f4c385be2e20b08ecd708173e999f",
+       "n_consumed_records": 283,
+       "consumed_records_sha256": "6eb23790713933bf711c7dc1023613b403f55fbd94b3ede71dd65cc596768c31"
+      }
+     ],
+     "n_rows": 283,
+     "n_nonempty": 283,
+     "n_gene_records": 250327,
+     "status_counts": {
+      "truncated": 260,
+      "ok": 23
+     },
+     "consumed_records_sha256": "6eb23790713933bf711c7dc1023613b403f55fbd94b3ede71dd65cc596768c31"
+    },
+    "meta_sha256": "8c299dcb691713a84696582fc3fb161261a07c16b8c24081f93c85de9578bdfb"
+   },
+   "decoder_lora": {
+    "n_lists": 283,
+    "lists_by_class": {
+     "active": 16,
+     "below": 265,
+     "ntc": 2
+    },
+    "lists_by_lineage": {
+     "microglia": 0,
+     "astrocytes": 0,
+     "neurons": 283,
+     "neural_progenitors": 0
+    },
+    "sha256": "ad0987b674e96cf033b17bbacaf2a321bfe07a1f109910a344936e6f91108748",
+    "sampled_class_counts": {
+     "active": 166179,
+     "ntc": 38463,
+     "below": 51358
+    },
+    "record_run_ids_sha256": "be7857380cd2c89f2038dfe2ed1ec223368a7848d6d0f03c5052536db6e73686",
+    "consumed_records_sha256": "7fccd9cfab19cf72d8471ffae1902f07eb0ded53899254d13679baad06159ac2",
+    "generation_files_sha256": {
+     "generations/inner_A_microglia_k0/xfit_A_microglia_k0.jsonl": "a09a20bd776439463494b0582f1e3d512386a162301ffc82f71d74fa2015b02f"
+    },
+    "adapter_digests": {
+     "inner_A_microglia_k0": "a7e1a16b91502812f44cb3e778b79c710a88bed027a3b476866c860f6fa676f8"
+    },
+    "final_huber": 0.0015708424616605043,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_A_microglia_k0",
+       "set_id": "xfit_A_microglia_k0",
+       "generator": "inner_A_microglia_k0",
+       "canonical_fit": "inner_A_microglia_k0",
+       "adapter_sha256": "a7e1a16b91502812f44cb3e778b79c710a88bed027a3b476866c860f6fa676f8",
+       "n_prompts": 283,
+       "adapter_model_sha256": "c2cc1dc39ef8ea0577454c9d2b6a695a0b120140aa1a21d98b4c28c63459c453",
+       "adapter_config_sha256": "bf78557a87b196f319e06bc2d57e77fb6372d4177e4ec3591990635aba3ed5ac",
+       "generation_file": "generations/inner_A_microglia_k0/xfit_A_microglia_k0.jsonl",
+       "generation_file_sha256": "a09a20bd776439463494b0582f1e3d512386a162301ffc82f71d74fa2015b02f",
+       "prompt_file_sha256": "1e70b51284554503de49d0fdb4e105bc6e3f4c385be2e20b08ecd708173e999f",
+       "n_consumed_records": 283,
+       "consumed_records_sha256": "7fccd9cfab19cf72d8471ffae1902f07eb0ded53899254d13679baad06159ac2"
+      }
+     ],
+     "n_rows": 283,
+     "n_nonempty": 283,
+     "n_gene_records": 249074,
+     "status_counts": {
+      "truncated": 262,
+      "ok": 21
+     },
+     "consumed_records_sha256": "7fccd9cfab19cf72d8471ffae1902f07eb0ded53899254d13679baad06159ac2"
+    },
+    "meta_sha256": "82f111ba645c933c82f58dd7117410465de67b49bfbbfcc88f5b5148b6bb5441"
+   },
+   "ridge": {
+    "alpha": 10000.0,
+    "n_train_rows": 918,
+    "n_output_genes": 36591,
+    "n_genes_lt3_obs": 0,
+    "features": {
+     "n_tfidf": 2048,
+     "n_svd": 64
+    },
+    "corrections_sha256": "c6c9014a69fec1c4be0daa4f1787042dd7b47771f0f4627346d193cd720c4d23",
+    "model_sha256": "00189a6fefe4398c7233c00a2ffe99d00b665814e02c314457d391acb5ddb153"
+   }
+  },
+  "A_astrocytes": {
+   "decoder_frozen": {
+    "n_lists": 264,
+    "lists_by_class": {
+     "active": 141,
+     "below": 120,
+     "ntc": 3
+    },
+    "lists_by_lineage": {
+     "microglia": 0,
+     "astrocytes": 0,
+     "neurons": 0,
+     "neural_progenitors": 264
+    },
+    "sha256": "2f44d6b4d2d6fbc0d72b09eb67088b07b2086202148e8a36912c7d227bd38e92",
+    "sampled_class_counts": {
+     "active": 166233,
+     "ntc": 38419,
+     "below": 51348
+    },
+    "record_run_ids_sha256": "3fd1b5e2aebde2c49335efe5fa305354239f12d577755ae728fbabfea0adb724",
+    "consumed_records_sha256": "52d372e1918f6fba6b8aa20793b34b12d287fdbcc543f669342a89c882df6915",
+    "generation_files_sha256": {
+     "generations/frozen/xfit_A_astrocytes_k0.jsonl": "401a400a779357bcb9c87ab1e5b87b3b2a4b8f4b5e9f8e17b6eba8c192c8cece"
+    },
+    "adapter_digests": {
+     "inner_A_astrocytes_k0": null
+    },
+    "final_huber": 0.00036466444726102054,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_A_astrocytes_k0",
+       "set_id": "xfit_A_astrocytes_k0",
+       "generator": "frozen",
+       "canonical_fit": null,
+       "adapter_sha256": null,
+       "n_prompts": 264,
+       "adapter_model_sha256": null,
+       "adapter_config_sha256": null,
+       "generation_file": "generations/frozen/xfit_A_astrocytes_k0.jsonl",
+       "generation_file_sha256": "401a400a779357bcb9c87ab1e5b87b3b2a4b8f4b5e9f8e17b6eba8c192c8cece",
+       "prompt_file_sha256": "774b297726aa737523a61f06330e18a73a8864f9c1c25d8e169f8237ac71f8c1",
+       "n_consumed_records": 264,
+       "consumed_records_sha256": "52d372e1918f6fba6b8aa20793b34b12d287fdbcc543f669342a89c882df6915"
+      }
+     ],
+     "n_rows": 264,
+     "n_nonempty": 264,
+     "n_gene_records": 198865,
+     "status_counts": {
+      "truncated": 206,
+      "ok": 58
+     },
+     "consumed_records_sha256": "52d372e1918f6fba6b8aa20793b34b12d287fdbcc543f669342a89c882df6915"
+    },
+    "meta_sha256": "a639bd2b941f271dee924e62065e808bef97404e66866d0dba488352ef0fd3c8"
+   },
+   "decoder_lora": {
+    "n_lists": 264,
+    "lists_by_class": {
+     "active": 141,
+     "below": 120,
+     "ntc": 3
+    },
+    "lists_by_lineage": {
+     "microglia": 0,
+     "astrocytes": 0,
+     "neurons": 0,
+     "neural_progenitors": 264
+    },
+    "sha256": "c570ebdb5e4ab50e124db64943a984303a322cf95f59a3e8c0fa871e0aeeef8a",
+    "sampled_class_counts": {
+     "active": 166233,
+     "ntc": 38419,
+     "below": 51348
+    },
+    "record_run_ids_sha256": "3fd1b5e2aebde2c49335efe5fa305354239f12d577755ae728fbabfea0adb724",
+    "consumed_records_sha256": "834fbd5322f610e4d1d99070747131a9e0bee90445d497a9529e8877b72f5916",
+    "generation_files_sha256": {
+     "generations/inner_A_astrocytes_k0/xfit_A_astrocytes_k0.jsonl": "5a221b6afbf3e041716ddac927c5f80f71096d38f7b8fc657b06b2d81b2253b5"
+    },
+    "adapter_digests": {
+     "inner_A_astrocytes_k0": "1452aef255fa60199db853e44c2674d0826175d24f6cb7387be21b9af1ad5b83"
+    },
+    "final_huber": 0.000537813117261976,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_A_astrocytes_k0",
+       "set_id": "xfit_A_astrocytes_k0",
+       "generator": "inner_A_astrocytes_k0",
+       "canonical_fit": "inner_A_astrocytes_k0",
+       "adapter_sha256": "1452aef255fa60199db853e44c2674d0826175d24f6cb7387be21b9af1ad5b83",
+       "n_prompts": 264,
+       "adapter_model_sha256": "ea52d3b00b855ea357956cdef90c81039375283f685419e1b44107a418af66bc",
+       "adapter_config_sha256": "bf78557a87b196f319e06bc2d57e77fb6372d4177e4ec3591990635aba3ed5ac",
+       "generation_file": "generations/inner_A_astrocytes_k0/xfit_A_astrocytes_k0.jsonl",
+       "generation_file_sha256": "5a221b6afbf3e041716ddac927c5f80f71096d38f7b8fc657b06b2d81b2253b5",
+       "prompt_file_sha256": "774b297726aa737523a61f06330e18a73a8864f9c1c25d8e169f8237ac71f8c1",
+       "n_consumed_records": 264,
+       "consumed_records_sha256": "834fbd5322f610e4d1d99070747131a9e0bee90445d497a9529e8877b72f5916"
+      }
+     ],
+     "n_rows": 264,
+     "n_nonempty": 264,
+     "n_gene_records": 212563,
+     "status_counts": {
+      "truncated": 221,
+      "ok": 43
+     },
+     "consumed_records_sha256": "834fbd5322f610e4d1d99070747131a9e0bee90445d497a9529e8877b72f5916"
+    },
+    "meta_sha256": "5049941e80e43a0b8c4ff50695a586acbe53bb9ffdceab14be18bcfd590fd9c5"
+   },
+   "ridge": {
+    "alpha": 10000.0,
+    "n_train_rows": 859,
+    "n_output_genes": 33514,
+    "n_genes_lt3_obs": 0,
+    "features": {
+     "n_tfidf": 2048,
+     "n_svd": 64
+    },
+    "corrections_sha256": "f151b9d4fd3794c70e7e655ea45400d4dbffe08b43391e485449f011c3f8ec65",
+    "model_sha256": "7807ecc698c4c8b3c1c3a557e21af89a16ab2252e7cc27e116ce25e34a0e7e13"
+   }
+  },
+  "A_neurons": {
+   "decoder_frozen": {
+    "n_lists": 254,
+    "lists_by_class": {
+     "active": 111,
+     "below": 136,
+     "ntc": 7
+    },
+    "lists_by_lineage": {
+     "microglia": 11,
+     "astrocytes": 0,
+     "neurons": 36,
+     "neural_progenitors": 207
+    },
+    "sha256": "85178df730bb3cde9fee15e870eb778394ef6269c24f511b3236f6ac53a9e4a2",
+    "sampled_class_counts": {
+     "active": 166507,
+     "ntc": 38331,
+     "below": 51162
+    },
+    "record_run_ids_sha256": "7481baf8d3ab7d0432b5c1ae4a61afb26648af0aa8bf5643ca1ec9506061a184",
+    "consumed_records_sha256": "64169fcfd8a1b6d5182761fc379a541fb3d75c4d574c48ff8e978289a55a66aa",
+    "generation_files_sha256": {
+     "generations/frozen/xfit_A_neurons_k0.jsonl": "49da6ac3479a52328219021cae781b58acadec3ff4cfca04ab657e011efa5cfd"
+    },
+    "adapter_digests": {
+     "inner_A_neurons_k0": null
+    },
+    "final_huber": 0.0010839794995263219,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_A_neurons_k0",
+       "set_id": "xfit_A_neurons_k0",
+       "generator": "frozen",
+       "canonical_fit": null,
+       "adapter_sha256": null,
+       "n_prompts": 254,
+       "adapter_model_sha256": null,
+       "adapter_config_sha256": null,
+       "generation_file": "generations/frozen/xfit_A_neurons_k0.jsonl",
+       "generation_file_sha256": "49da6ac3479a52328219021cae781b58acadec3ff4cfca04ab657e011efa5cfd",
+       "prompt_file_sha256": "9aa2f9d9914fbce9c6574894ad8876ae25f9fb22caea1c3a59588c150c9c3db6",
+       "n_consumed_records": 254,
+       "consumed_records_sha256": "64169fcfd8a1b6d5182761fc379a541fb3d75c4d574c48ff8e978289a55a66aa"
+      }
+     ],
+     "n_rows": 254,
+     "n_nonempty": 254,
+     "n_gene_records": 184841,
+     "status_counts": {
+      "truncated": 188,
+      "ok": 66
+     },
+     "consumed_records_sha256": "64169fcfd8a1b6d5182761fc379a541fb3d75c4d574c48ff8e978289a55a66aa"
+    },
+    "meta_sha256": "e9a9ab87e2c0da5ef3337b982e4db7d9f10f2a4b84f3c297ca7b661d8f58ead7"
+   },
+   "decoder_lora": {
+    "n_lists": 254,
+    "lists_by_class": {
+     "active": 111,
+     "below": 136,
+     "ntc": 7
+    },
+    "lists_by_lineage": {
+     "microglia": 11,
+     "astrocytes": 0,
+     "neurons": 36,
+     "neural_progenitors": 207
+    },
+    "sha256": "b53af45fde24df7d16ac7fafffcd279987791f106a9feb5b7948938d60b40fca",
+    "sampled_class_counts": {
+     "active": 166507,
+     "ntc": 38331,
+     "below": 51162
+    },
+    "record_run_ids_sha256": "7481baf8d3ab7d0432b5c1ae4a61afb26648af0aa8bf5643ca1ec9506061a184",
+    "consumed_records_sha256": "fc0b812c596d26ab9cd7a6da10a466a707fad8e3f6ff17dabce566d477308707",
+    "generation_files_sha256": {
+     "generations/inner_A_neurons_k0/xfit_A_neurons_k0.jsonl": "5d63c294961c18fe3e8c438380cc6e305ceeaf58a1f1fd9b7e584e2185030716"
+    },
+    "adapter_digests": {
+     "inner_A_neurons_k0": "988fdb878cd0afbe065dd37595450978c291352264457e887bd9101f7300606b"
+    },
+    "final_huber": 0.0010210758773609996,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_A_neurons_k0",
+       "set_id": "xfit_A_neurons_k0",
+       "generator": "inner_A_neurons_k0",
+       "canonical_fit": "inner_A_neurons_k0",
+       "adapter_sha256": "988fdb878cd0afbe065dd37595450978c291352264457e887bd9101f7300606b",
+       "n_prompts": 254,
+       "adapter_model_sha256": "711d1be811bb293d079d23bc919b09d6a10d04ac2f805b679c7b1c93627609df",
+       "adapter_config_sha256": "bf78557a87b196f319e06bc2d57e77fb6372d4177e4ec3591990635aba3ed5ac",
+       "generation_file": "generations/inner_A_neurons_k0/xfit_A_neurons_k0.jsonl",
+       "generation_file_sha256": "5d63c294961c18fe3e8c438380cc6e305ceeaf58a1f1fd9b7e584e2185030716",
+       "prompt_file_sha256": "9aa2f9d9914fbce9c6574894ad8876ae25f9fb22caea1c3a59588c150c9c3db6",
+       "n_consumed_records": 254,
+       "consumed_records_sha256": "fc0b812c596d26ab9cd7a6da10a466a707fad8e3f6ff17dabce566d477308707"
+      }
+     ],
+     "n_rows": 254,
+     "n_nonempty": 254,
+     "n_gene_records": 212001,
+     "status_counts": {
+      "truncated": 221,
+      "ok": 33
+     },
+     "consumed_records_sha256": "fc0b812c596d26ab9cd7a6da10a466a707fad8e3f6ff17dabce566d477308707"
+    },
+    "meta_sha256": "102abb3243faeaa2cf512f9552b6df504521839cce93e8134cd4e1bfd316c3bf"
+   },
+   "ridge": {
+    "alpha": 10000.0,
+    "n_train_rows": 821,
+    "n_output_genes": 30219,
+    "n_genes_lt3_obs": 905,
+    "features": {
+     "n_tfidf": 2048,
+     "n_svd": 64
+    },
+    "corrections_sha256": "06655482d3668619cc32417a6d3e9e726dc336478e391bbabacbeab65c9ab0ee",
+    "model_sha256": "6ac0cfd2d8ce26b4cf52552f5ed1906510b6c3b1b91f4a6adc34cea5b32a73d9"
+   }
+  },
+  "B_columbia": {
+   "decoder_frozen": {
+    "n_lists": 286,
+    "lists_by_class": {
+     "active": 123,
+     "below": 153,
+     "ntc": 10
+    },
+    "lists_by_lineage": {
+     "microglia": 11,
+     "astrocytes": 62,
+     "neurons": 145,
+     "neural_progenitors": 68
+    },
+    "sha256": "77991e3139c2e2a53666c52e6c9431eccb2d5c8faaa210c1d9b4d880e9c01781",
+    "sampled_class_counts": {
+     "active": 166888,
+     "ntc": 38307,
+     "below": 50805
+    },
+    "record_run_ids_sha256": "b51c401731ab46488b318fd8534a2723192437402ba91eb6a41259ae884d4c6b",
+    "consumed_records_sha256": "ecf2b24cbb34b8be391788f7503d4477a9be0d5dd1f49ae2e9795f73b7e63bf7",
+    "generation_files_sha256": {
+     "generations/frozen/xfit_B_columbia_k0.jsonl": "371ada22533e2d0ce7cbeffe7b486977aa69532dbdbb4dcb8bda953f63ce8d6d"
+    },
+    "adapter_digests": {
+     "inner_B_columbia_k0": null
+    },
+    "final_huber": 0.0013704379089176655,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_B_columbia_k0",
+       "set_id": "xfit_B_columbia_k0",
+       "generator": "frozen",
+       "canonical_fit": null,
+       "adapter_sha256": null,
+       "n_prompts": 286,
+       "adapter_model_sha256": null,
+       "adapter_config_sha256": null,
+       "generation_file": "generations/frozen/xfit_B_columbia_k0.jsonl",
+       "generation_file_sha256": "371ada22533e2d0ce7cbeffe7b486977aa69532dbdbb4dcb8bda953f63ce8d6d",
+       "prompt_file_sha256": "7d984fe49809bcc603bc9765379b8c94685f75f511555f84fe57d5124e9aeb06",
+       "n_consumed_records": 286,
+       "consumed_records_sha256": "ecf2b24cbb34b8be391788f7503d4477a9be0d5dd1f49ae2e9795f73b7e63bf7"
+      }
+     ],
+     "n_rows": 286,
+     "n_nonempty": 286,
+     "n_gene_records": 250980,
+     "status_counts": {
+      "ok": 30,
+      "truncated": 256
+     },
+     "consumed_records_sha256": "ecf2b24cbb34b8be391788f7503d4477a9be0d5dd1f49ae2e9795f73b7e63bf7"
+    },
+    "meta_sha256": "dbd6325a2171e56b102e46dff772046d0a29489c6cd9f660621d81dbe3ba32f8"
+   },
+   "decoder_lora": {
+    "n_lists": 286,
+    "lists_by_class": {
+     "active": 123,
+     "below": 153,
+     "ntc": 10
+    },
+    "lists_by_lineage": {
+     "microglia": 11,
+     "astrocytes": 62,
+     "neurons": 145,
+     "neural_progenitors": 68
+    },
+    "sha256": "35e17343e1886e9338cf175c9178371794e220cccfbeb19e74bbd0f85be3fc42",
+    "sampled_class_counts": {
+     "active": 166888,
+     "ntc": 38307,
+     "below": 50805
+    },
+    "record_run_ids_sha256": "b51c401731ab46488b318fd8534a2723192437402ba91eb6a41259ae884d4c6b",
+    "consumed_records_sha256": "afda71e7e6c6f1b5452ee99fb6e9234e8e388abcc7dd4a7e70f248ce4a0bd7bc",
+    "generation_files_sha256": {
+     "generations/inner_B_columbia_k0/xfit_B_columbia_k0.jsonl": "b69f5c9454fc46c9423f0f13c4664637d3c869f05c23fcc9a0790aa28956b678"
+    },
+    "adapter_digests": {
+     "inner_B_columbia_k0": "60f357e798a9788a4dce4aac5775a5bec40a909249ab2df5cad36bc8d2561dc8"
+    },
+    "final_huber": 0.0014266299549490213,
+    "ancestry": {
+     "inner_fits": [
+      {
+       "fit_id": "inner_B_columbia_k0",
+       "set_id": "xfit_B_columbia_k0",
+       "generator": "inner_B_columbia_k0",
+       "canonical_fit": "inner_B_columbia_k0",
+       "adapter_sha256": "60f357e798a9788a4dce4aac5775a5bec40a909249ab2df5cad36bc8d2561dc8",
+       "n_prompts": 286,
+       "adapter_model_sha256": "92df9617b2e807e75c2d08a9c61179a4870136b06ec76f614d974243b64e67b6",
+       "adapter_config_sha256": "bf78557a87b196f319e06bc2d57e77fb6372d4177e4ec3591990635aba3ed5ac",
+       "generation_file": "generations/inner_B_columbia_k0/xfit_B_columbia_k0.jsonl",
+       "generation_file_sha256": "b69f5c9454fc46c9423f0f13c4664637d3c869f05c23fcc9a0790aa28956b678",
+       "prompt_file_sha256": "7d984fe49809bcc603bc9765379b8c94685f75f511555f84fe57d5124e9aeb06",
+       "n_consumed_records": 286,
+       "consumed_records_sha256": "afda71e7e6c6f1b5452ee99fb6e9234e8e388abcc7dd4a7e70f248ce4a0bd7bc"
+      }
+     ],
+     "n_rows": 286,
+     "n_nonempty": 286,
+     "n_gene_records": 264552,
+     "status_counts": {
+      "ok": 13,
+      "truncated": 273
+     },
+     "consumed_records_sha256": "afda71e7e6c6f1b5452ee99fb6e9234e8e388abcc7dd4a7e70f248ce4a0bd7bc"
+    },
+    "meta_sha256": "c76caed6d1c84c8f31592817daf1b60c8f4dd17719ac0cfa35761d092fb096e9"
+   },
+   "ridge": {
+    "alpha": 10000.0,
+    "n_train_rows": 933,
+    "n_output_genes": 36591,
+    "n_genes_lt3_obs": 0,
+    "features": {
+     "n_tfidf": 2048,
+     "n_svd": 64
+    },
+    "corrections_sha256": "dd3947341ddeb57f993066a60c176a42381e2c2667d926a9697eb5e9a36d667e",
+    "model_sha256": "510f3cb499e6eb7329b8afc8d46802cbfd9cf76c8d3075caeec16e8cdf3a8a76"
+   }
+  },
+  "isolation_audit": {
+   "opened": [
+    "bundles/GSE182308_iAstrocytes_ITC",
+    "bundles/GSE182308_iAstrocytes_Veh",
+    "bundles/GSE289235_iNeurons_CRISPRi",
+    "bundles/GSE289721_iMGL_polyIC",
+    "bundles/GSE289721_iMGL_vehicle",
+    "bundles/GSE311359_iMGL_CRISPRi_TSS",
+    "train_store/GSE182308_iAstrocytes_ITC",
+    "train_store/GSE182308_iAstrocytes_Veh",
+    "train_store/GSE200774_iGLUT_CRISPRa_D21",
+    "train_store/GSE200774_iGLUT_CRISPRa_D7",
+    "train_store/GSE250378_NPC_neurogenesis_D0",
+    "train_store/GSE250378_NPC_neurogenesis_D2",
+    "train_store/GSE250378_NPC_neurogenesis_D4",
+    "train_store/GSE284197_fetalCortex_CRISPRi_D0_RadialGlia",
+    "train_store/GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons",
+    "train_store/GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons",
+    "train_store/GSE284197_fetalCortex_CRISPRi_D7_RadialGlia",
+    "train_store/GSE289235_iNeurons_CRISPRi",
+    "train_store/GSE311359_iMGL_CRISPRi_TSS",
+    "train_store/GSE319096_iGLUT_D21_CRISPRko",
+    "train_store/GSE335887_iMG_cite_crop",
+    "train_store/GSE335887_iTF_cite_crop",
+    "train_store/GSE335887_iTF_crop",
+    "train_store/Tian2021_iNeurons_CRISPRa",
+    "train_store/Tian2021_iNeurons_CRISPRi"
+   ]
+  }
+ },
+ "draw_counts": {
+  "perm_z_per_row_view": 1000,
+  "n_score_rows": 5196,
+  "shuffle_A_per_accession": 1000,
+  "shuffle_B": 720,
+  "bootstrap": 10000
+ },
+ "elapsed_s": 962.0
+}

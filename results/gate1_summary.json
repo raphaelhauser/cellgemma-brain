@@ -1,0 +1,301 @@
+{
+  "residual_reference": "ref = max(0, ntc_expr + oof_mean) - ntc_expr; oof_mean excludes the scored target",
+  "active_definition": "n_sig_fdr05 >= 100",
+  "n_targets_all": 101,
+  "n_targets_active": 29,
+  "oof_reference_clipping": [
+    {
+      "cohort_id": "GSE335887_iTF_crop",
+      "mean_genes_clipped_per_target": 63.26,
+      "n_genes": 16398
+    },
+    {
+      "cohort_id": "GSE335887_iMG_cite_crop",
+      "mean_genes_clipped_per_target": 139.67,
+      "n_genes": 13939
+    },
+    {
+      "cohort_id": "GSE335887_iTF_cite_crop",
+      "mean_genes_clipped_per_target": 155.26,
+      "n_genes": 16398
+    },
+    {
+      "cohort_id": "GSE289721_iMGL_vehicle",
+      "mean_genes_clipped_per_target": 1528.33,
+      "n_genes": 36591
+    },
+    {
+      "cohort_id": "GSE289721_iMGL_polyIC",
+      "mean_genes_clipped_per_target": 1455.17,
+      "n_genes": 36591
+    }
+  ],
+  "ntc_hallucination_audit": [
+    {
+      "cohort_id": "GSE335887_iTF_crop",
+      "baseline_mode": "k562_baseline",
+      "ntc_n_deg": 2,
+      "ntc_zero_expr_leakage": 0.0,
+      "ntc_homeostatic_hit_rate": 0.0
+    },
+    {
+      "cohort_id": "GSE335887_iTF_crop",
+      "baseline_mode": "oof_cohort_baseline",
+      "ntc_n_deg": 6,
+      "ntc_zero_expr_leakage": 0.0,
+      "ntc_homeostatic_hit_rate": 0.0
+    },
+    {
+      "cohort_id": "GSE335887_iMG_cite_crop",
+      "baseline_mode": "k562_baseline",
+      "ntc_n_deg": 895,
+      "ntc_zero_expr_leakage": 0.0156,
+      "ntc_homeostatic_hit_rate": 0.2
+    },
+    {
+      "cohort_id": "GSE335887_iMG_cite_crop",
+      "baseline_mode": "oof_cohort_baseline",
+      "ntc_n_deg": 909,
+      "ntc_zero_expr_leakage": 0.0187,
+      "ntc_homeostatic_hit_rate": 0.2667
+    },
+    {
+      "cohort_id": "GSE335887_iTF_cite_crop",
+      "baseline_mode": "k562_baseline",
+      "ntc_n_deg": 86,
+      "ntc_zero_expr_leakage": 0.0233,
+      "ntc_homeostatic_hit_rate": 0.0
+    },
+    {
+      "cohort_id": "GSE335887_iTF_cite_crop",
+      "baseline_mode": "oof_cohort_baseline",
+      "ntc_n_deg": 883,
+      "ntc_zero_expr_leakage": 0.0147,
+      "ntc_homeostatic_hit_rate": 0.2
+    },
+    {
+      "cohort_id": "GSE289721_iMGL_vehicle",
+      "baseline_mode": "k562_baseline",
+      "ntc_n_deg": 207,
+      "ntc_zero_expr_leakage": 0.1932,
+      "ntc_homeostatic_hit_rate": 0.0
+    },
+    {
+      "cohort_id": "GSE289721_iMGL_vehicle",
+      "baseline_mode": "oof_cohort_baseline",
+      "ntc_n_deg": 925,
+      "ntc_zero_expr_leakage": 0.1578,
+      "ntc_homeostatic_hit_rate": 0.0667
+    },
+    {
+      "cohort_id": "GSE289721_iMGL_polyIC",
+      "baseline_mode": "k562_baseline",
+      "ntc_n_deg": 51,
+      "ntc_zero_expr_leakage": 0.0784,
+      "ntc_homeostatic_hit_rate": 0.0
+    },
+    {
+      "cohort_id": "GSE289721_iMGL_polyIC",
+      "baseline_mode": "oof_cohort_baseline",
+      "ntc_n_deg": 64,
+      "ntc_zero_expr_leakage": 0.0781,
+      "ntc_homeostatic_hit_rate": 0.0
+    }
+  ],
+  "overall_by_model_all": [
+    {
+      "model": "Mean-Shift Baseline",
+      "n_targets": 101,
+      "mean_n_sig_fdr05": 196.2079,
+      "n_deg": 300.0,
+      "total_concordance_z": 27.1125,
+      "total_sign_accuracy": 0.8237,
+      "stage2_spearman": 0.4101,
+      "stage2_pearson": 0.4335,
+      "residual_concordance_z": 0.0,
+      "residual_sign_accuracy": null,
+      "residual_spearman": 0.0,
+      "residual_pearson": 0.0,
+      "zero_expr_leakage": 0.0,
+      "homeostatic_hit_rate": 0.0614
+    },
+    {
+      "model": "Ridge/Linear (Perturb-CV)",
+      "n_targets": 101,
+      "mean_n_sig_fdr05": 196.2079,
+      "n_deg": 300.0,
+      "total_concordance_z": 25.3267,
+      "total_sign_accuracy": 0.8056,
+      "stage2_spearman": 0.3982,
+      "stage2_pearson": 0.4158,
+      "residual_concordance_z": 0.8595,
+      "residual_sign_accuracy": 0.5085,
+      "residual_spearman": -0.0001,
+      "residual_pearson": 0.0091,
+      "zero_expr_leakage": 0.0,
+      "homeostatic_hit_rate": 0.0667
+    },
+    {
+      "model": "CellGemma Zero-Shot (k562_baseline)",
+      "n_targets": 101,
+      "mean_n_sig_fdr05": 196.2079,
+      "n_deg": 526.3168,
+      "total_concordance_z": -0.6609,
+      "total_sign_accuracy": 0.4963,
+      "stage2_spearman": -0.0173,
+      "stage2_pearson": -0.0179,
+      "residual_concordance_z": -0.4579,
+      "residual_sign_accuracy": 0.475,
+      "residual_spearman": 0.0552,
+      "residual_pearson": 0.0525,
+      "zero_expr_leakage": 0.0242,
+      "homeostatic_hit_rate": 0.1175
+    },
+    {
+      "model": "CellGemma Calibrated (k562_baseline)",
+      "n_targets": 101,
+      "mean_n_sig_fdr05": 196.2079,
+      "n_deg": 502.198,
+      "total_concordance_z": -0.6165,
+      "total_sign_accuracy": 0.4976,
+      "stage2_spearman": -0.0177,
+      "stage2_pearson": -0.0173,
+      "residual_concordance_z": -0.4916,
+      "residual_sign_accuracy": 0.4774,
+      "residual_spearman": 0.0538,
+      "residual_pearson": 0.048,
+      "zero_expr_leakage": 0.0225,
+      "homeostatic_hit_rate": 0.1017
+    },
+    {
+      "model": "CellGemma Zero-Shot (oof_cohort_baseline)",
+      "n_targets": 101,
+      "mean_n_sig_fdr05": 196.2079,
+      "n_deg": 513.0693,
+      "total_concordance_z": -0.5473,
+      "total_sign_accuracy": 0.484,
+      "stage2_spearman": 0.3951,
+      "stage2_pearson": 0.2909,
+      "residual_concordance_z": 0.128,
+      "residual_sign_accuracy": 0.4871,
+      "residual_spearman": -0.0002,
+      "residual_pearson": -0.0015,
+      "zero_expr_leakage": 0.0256,
+      "homeostatic_hit_rate": 0.1182
+    },
+    {
+      "model": "CellGemma Calibrated (oof_cohort_baseline)",
+      "n_targets": 101,
+      "mean_n_sig_fdr05": 196.2079,
+      "n_deg": 456.495,
+      "total_concordance_z": -0.5323,
+      "total_sign_accuracy": 0.4857,
+      "stage2_spearman": 0.3806,
+      "stage2_pearson": 0.2223,
+      "residual_concordance_z": 0.0015,
+      "residual_sign_accuracy": 0.4803,
+      "residual_spearman": 0.0011,
+      "residual_pearson": -0.0001,
+      "zero_expr_leakage": 0.0261,
+      "homeostatic_hit_rate": 0.0964
+    }
+  ],
+  "overall_by_model_active": [
+    {
+      "model": "Mean-Shift Baseline",
+      "n_targets": 29,
+      "mean_n_sig_fdr05": 653.5862,
+      "n_deg": 300.0,
+      "total_concordance_z": 26.9985,
+      "total_sign_accuracy": 0.7783,
+      "stage2_spearman": 0.3583,
+      "stage2_pearson": 0.3687,
+      "residual_concordance_z": 0.0,
+      "residual_sign_accuracy": null,
+      "residual_spearman": 0.0,
+      "residual_pearson": 0.0,
+      "zero_expr_leakage": 0.0,
+      "homeostatic_hit_rate": 0.0897
+    },
+    {
+      "model": "Ridge/Linear (Perturb-CV)",
+      "n_targets": 29,
+      "mean_n_sig_fdr05": 653.5862,
+      "n_deg": 300.0,
+      "total_concordance_z": 27.1107,
+      "total_sign_accuracy": 0.7697,
+      "stage2_spearman": 0.3529,
+      "stage2_pearson": 0.3634,
+      "residual_concordance_z": 0.6788,
+      "residual_sign_accuracy": 0.5039,
+      "residual_spearman": 0.003,
+      "residual_pearson": 0.0141,
+      "zero_expr_leakage": 0.0,
+      "homeostatic_hit_rate": 0.0874
+    },
+    {
+      "model": "CellGemma Zero-Shot (k562_baseline)",
+      "n_targets": 29,
+      "mean_n_sig_fdr05": 653.5862,
+      "n_deg": 542.3103,
+      "total_concordance_z": -1.647,
+      "total_sign_accuracy": 0.4475,
+      "stage2_spearman": -0.0319,
+      "stage2_pearson": -0.0249,
+      "residual_concordance_z": -0.7461,
+      "residual_sign_accuracy": 0.4325,
+      "residual_spearman": 0.0159,
+      "residual_pearson": -0.0064,
+      "zero_expr_leakage": 0.0334,
+      "homeostatic_hit_rate": 0.1126
+    },
+    {
+      "model": "CellGemma Calibrated (k562_baseline)",
+      "n_targets": 29,
+      "mean_n_sig_fdr05": 653.5862,
+      "n_deg": 515.5862,
+      "total_concordance_z": -1.3964,
+      "total_sign_accuracy": 0.445,
+      "stage2_spearman": -0.0327,
+      "stage2_pearson": -0.0231,
+      "residual_concordance_z": -0.5797,
+      "residual_sign_accuracy": 0.4315,
+      "residual_spearman": 0.0141,
+      "residual_pearson": -0.0107,
+      "zero_expr_leakage": 0.0334,
+      "homeostatic_hit_rate": 0.0966
+    },
+    {
+      "model": "CellGemma Zero-Shot (oof_cohort_baseline)",
+      "n_targets": 29,
+      "mean_n_sig_fdr05": 653.5862,
+      "n_deg": 554.2759,
+      "total_concordance_z": -1.1749,
+      "total_sign_accuracy": 0.4366,
+      "stage2_spearman": 0.3443,
+      "stage2_pearson": 0.225,
+      "residual_concordance_z": -0.4495,
+      "residual_sign_accuracy": 0.4323,
+      "residual_spearman": 0.0,
+      "residual_pearson": 0.0034,
+      "zero_expr_leakage": 0.0283,
+      "homeostatic_hit_rate": 0.1195
+    },
+    {
+      "model": "CellGemma Calibrated (oof_cohort_baseline)",
+      "n_targets": 29,
+      "mean_n_sig_fdr05": 653.5862,
+      "n_deg": 492.9655,
+      "total_concordance_z": -1.4713,
+      "total_sign_accuracy": 0.4304,
+      "stage2_spearman": 0.3301,
+      "stage2_pearson": 0.1636,
+      "residual_concordance_z": -0.9399,
+      "residual_sign_accuracy": 0.4253,
+      "residual_spearman": 0.0015,
+      "residual_pearson": -0.0004,
+      "zero_expr_leakage": 0.0281,
+      "homeostatic_hit_rate": 0.0966
+    }
+  ]
+}

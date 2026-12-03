@@ -1,0 +1,883 @@
+{
+ "verdict": "FAIL",
+ "valid_run": true,
+ "invalidation_reasons": [],
+ "all_scientific_checks_pass": false,
+ "n_checks": 64,
+ "n_expected_checks": 64,
+ "n_failed": 30,
+ "checks": [
+  {
+   "check": "active_heldout_residual_Z",
+   "split": "A",
+   "value": 4.225977416691122,
+   "op": ">=",
+   "threshold": 2.0,
+   "pass": true
+  },
+  {
+   "check": "active_heldout_residual_sign_acc",
+   "split": "A",
+   "value": 0.5589074074074075,
+   "op": ">=",
+   "threshold": 0.55,
+   "pass": true
+  },
+  {
+   "check": "active_heldout_residual_spearman",
+   "split": "A",
+   "value": 0.06864889350831449,
+   "op": ">=",
+   "threshold": 0.05,
+   "pass": true
+  },
+  {
+   "check": "arm3_minus_ridge_spearman",
+   "split": "A",
+   "value": 0.00038350146064121404,
+   "op": ">=",
+   "threshold": 0.02,
+   "pass": false
+  },
+  {
+   "check": "arm3_minus_ridge_sign_acc",
+   "split": "A",
+   "value": 0.0025462962962963243,
+   "op": ">=",
+   "threshold": 0.02,
+   "pass": false
+  },
+  {
+   "check": "arm3_minus_ridge_Z",
+   "split": "A",
+   "value": -0.8159551747707727,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": false
+  },
+  {
+   "check": "spearman_gt_mean_shift",
+   "split": "A",
+   "value": -0.00048592171458837485,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.06864889350831449,
+   "control": 0.06913481522290287
+  },
+  {
+   "check": "raw_sign_acc_gt_mean_shift",
+   "split": "A",
+   "value": -0.013456607198606474,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.47550063863783393,
+   "control": 0.4889572458364404
+  },
+  {
+   "check": "spearman_gt_zero_shot",
+   "split": "A",
+   "value": 0.0001512551769902032,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true,
+   "arm3": 0.06864889350831449,
+   "control": 0.06849763833132429
+  },
+  {
+   "check": "raw_sign_acc_gt_zero_shot",
+   "split": "A",
+   "value": 0.01250785420334255,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true,
+   "arm3": 0.47550063863783393,
+   "control": 0.4629927844344914
+  },
+  {
+   "check": "spearman_gt_vehicle_cal",
+   "split": "A",
+   "value": 0.00230261453052559,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true,
+   "arm3": 0.06864889350831449,
+   "control": 0.0663462789777889
+  },
+  {
+   "check": "raw_sign_acc_gt_vehicle_cal",
+   "split": "A",
+   "value": 0.007189201244638843,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true,
+   "arm3": 0.47550063863783393,
+   "control": 0.4683114373931951
+  },
+  {
+   "check": "transfer_residual_spearman_positive",
+   "split": "A",
+   "value": 0.002638433929759159,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true
+  },
+  {
+   "check": "transfer_residual_spearman_gt_ridge",
+   "split": "A",
+   "value": -0.012912187135733404,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.002638433929759159,
+   "ridge": 0.015550621065492563
+  },
+  {
+   "check": "active_heldout_residual_Z",
+   "split": "B_columbia",
+   "value": -22.65421461713861,
+   "op": ">=",
+   "threshold": 2.0,
+   "pass": false
+  },
+  {
+   "check": "active_heldout_residual_sign_acc",
+   "split": "B_columbia",
+   "value": 0.34944444444444445,
+   "op": ">=",
+   "threshold": 0.55,
+   "pass": false
+  },
+  {
+   "check": "active_heldout_residual_spearman",
+   "split": "B_columbia",
+   "value": 0.035863056011389144,
+   "op": ">=",
+   "threshold": 0.05,
+   "pass": false
+  },
+  {
+   "check": "arm3_minus_ridge_spearman",
+   "split": "B_columbia",
+   "value": 0.0022238539427208576,
+   "op": ">=",
+   "threshold": 0.02,
+   "pass": false
+  },
+  {
+   "check": "arm3_minus_ridge_sign_acc",
+   "split": "B_columbia",
+   "value": -0.02333333333333326,
+   "op": ">=",
+   "threshold": 0.02,
+   "pass": false
+  },
+  {
+   "check": "arm3_minus_ridge_Z",
+   "split": "B_columbia",
+   "value": -1.796523961781677,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": false
+  },
+  {
+   "check": "spearman_gt_mean_shift",
+   "split": "B_columbia",
+   "value": -0.00018437672743490396,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.035863056011389144,
+   "control": 0.03604743273882405
+  },
+  {
+   "check": "raw_sign_acc_gt_mean_shift",
+   "split": "B_columbia",
+   "value": -0.08017116683126152,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.4639131410406156,
+   "control": 0.5440843078718771
+  },
+  {
+   "check": "spearman_gt_zero_shot",
+   "split": "B_columbia",
+   "value": -0.0019504016913698616,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.035863056011389144,
+   "control": 0.037813457702759005
+  },
+  {
+   "check": "raw_sign_acc_gt_zero_shot",
+   "split": "B_columbia",
+   "value": -0.03018866185637814,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.4639131410406156,
+   "control": 0.49410180289699374
+  },
+  {
+   "check": "spearman_gt_vehicle_cal",
+   "split": "B_columbia",
+   "value": -0.0016848880689528598,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.035863056011389144,
+   "control": 0.037547944080342004
+  },
+  {
+   "check": "raw_sign_acc_gt_vehicle_cal",
+   "split": "B_columbia",
+   "value": -0.030119212488595726,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": 0.4639131410406156,
+   "control": 0.4940323535292113
+  },
+  {
+   "check": "transfer_residual_spearman_positive",
+   "split": "B_columbia",
+   "value": -0.0060092481246259944,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false
+  },
+  {
+   "check": "transfer_residual_spearman_gt_ridge",
+   "split": "B_columbia",
+   "value": -0.08777706493210691,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "arm3": -0.0060092481246259944,
+   "ridge": 0.08176781680748091
+  },
+  {
+   "check": "A_accession_heldout_spearman_positive",
+   "split": "A_microglia",
+   "value": 0.11391789953785718,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true
+  },
+  {
+   "check": "A_accession_heldout_spearman_positive",
+   "split": "A_astrocytes",
+   "value": 0.04066029454720612,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true
+  },
+  {
+   "check": "A_accession_heldout_spearman_positive",
+   "split": "A_neurons",
+   "value": 0.05136848643988018,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": true
+  },
+  {
+   "check": "B_genes_positive_spearman_gain_count",
+   "split": "B_columbia",
+   "value": 2.0,
+   "op": ">=",
+   "threshold": 2.0,
+   "pass": true,
+   "per_gene_diff": {
+    "INPP5D": 0.0044933746024371155,
+    "MS4A6A": -0.0016977232693619546,
+    "RABEP1": 0.00387591049508741
+   },
+   "expected_genes": [
+    "INPP5D",
+    "MS4A6A",
+    "RABEP1"
+   ]
+  },
+  {
+   "check": "target_shuffle_obs_gt_p95",
+   "split": "A",
+   "value": -0.00044583681486579096,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "observed": 0.06864889350831449,
+   "n_perm": 1000,
+   "p95": 0.06909473032318028,
+   "frac_ge_obs": 0.487
+  },
+  {
+   "check": "target_shuffle_obs_gt_p95",
+   "split": "B_columbia",
+   "value": -0.00033996919587937074,
+   "op": ">",
+   "threshold": 0.0,
+   "pass": false,
+   "observed": 0.035863056011389144,
+   "n_perm": 720,
+   "p95": 0.036203025207268515,
+   "frac_ge_obs": 0.23333333333333334,
+   "n_active_recipients": 5,
+   "n_conditions": 2
+  },
+  {
+   "check": "active_pairs_with_ge10_valid_genes_frac",
+   "split": "A",
+   "value": 0.9777777777777777,
+   "op": ">=",
+   "threshold": 0.8,
+   "pass": true,
+   "n_active_pairs": 45
+  },
+  {
+   "check": "active_pairs_with_ge10_valid_genes_frac",
+   "split": "B_columbia",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.8,
+   "pass": true,
+   "n_active_pairs": 5
+  },
+  {
+   "check": "ntc_median_valid_count",
+   "split": "A",
+   "value": 893.0,
+   "op": "<",
+   "threshold": 50.0,
+   "pass": false
+  },
+  {
+   "check": "ntc_max_cohort_valid_count",
+   "split": "A",
+   "value": 956.0,
+   "op": "<=",
+   "threshold": 100.0,
+   "pass": false
+  },
+  {
+   "check": "ntc_count_le_20pct_of_median_active_all_cohorts",
+   "split": "A",
+   "value": 763.2,
+   "op": "<=",
+   "threshold": 0.0,
+   "pass": false,
+   "rule": "NTC_count <= 0.20 * median_active_count in every cohort (value = max excess)",
+   "per_cohort_excess": {
+    "GSE311359_iMGL_CRISPRi_TSS": 763.2,
+    "GSE182308_iAstrocytes_ITC": -133.9,
+    "GSE182308_iAstrocytes_Veh": 708.0,
+    "GSE289235_iNeurons_CRISPRi": 696.7
+   },
+   "per_cohort_ratio": {
+    "GSE311359_iMGL_CRISPRi_TSS": 0.991701244813278,
+    "GSE182308_iAstrocytes_ITC": 0.06259620318111853,
+    "GSE182308_iAstrocytes_Veh": 0.9298969072164949,
+    "GSE289235_iNeurons_CRISPRi": 0.9439402028830752
+   }
+  },
+  {
+   "check": "ntc_M_total_le_0.50_median_active",
+   "split": "A",
+   "value": 1.01557236336495,
+   "op": "<=",
+   "threshold": 0.5,
+   "pass": false,
+   "denominator": "predicted (primary, Section 6.4)",
+   "per_cohort_predicted": {
+    "GSE311359_iMGL_CRISPRi_TSS": 0.9586069246574405,
+    "GSE182308_iAstrocytes_ITC": 0.984207418784254,
+    "GSE182308_iAstrocytes_Veh": 1.0069729243388785,
+    "GSE289235_iNeurons_CRISPRi": 1.01557236336495
+   },
+   "per_cohort_observed_descriptive": {
+    "GSE311359_iMGL_CRISPRi_TSS": 0.22295807688584354,
+    "GSE182308_iAstrocytes_ITC": 0.12394917690358266,
+    "GSE182308_iAstrocytes_Veh": 0.15502852832500286,
+    "GSE289235_iNeurons_CRISPRi": 0.1593852947127262
+   },
+   "observed_denominator_decision_descriptive": true
+  },
+  {
+   "check": "ntc_M_correction_le_0.25_median_active",
+   "split": "A",
+   "value": 1.1796051716414357,
+   "op": "<=",
+   "threshold": 0.25,
+   "pass": false,
+   "denominator": "predicted (primary, Sections 3.2 and 6.4)",
+   "per_cohort_predicted": {
+    "GSE311359_iMGL_CRISPRi_TSS": 0.7282575415420778,
+    "GSE182308_iAstrocytes_ITC": 0.47783796279505025,
+    "GSE182308_iAstrocytes_Veh": 1.0245804265413079,
+    "GSE289235_iNeurons_CRISPRi": 1.1796051716414357
+   },
+   "per_cohort_observed_descriptive": {
+    "GSE311359_iMGL_CRISPRi_TSS": 0.07063806375458583,
+    "GSE182308_iAstrocytes_ITC": 0.012326953536370644,
+    "GSE182308_iAstrocytes_Veh": 0.03108146171305973,
+    "GSE289235_iNeurons_CRISPRi": 0.03916760541556503
+   },
+   "observed_denominator_decision_descriptive": true
+  },
+  {
+   "check": "ntc_median_valid_count",
+   "split": "B_columbia",
+   "value": 5.0,
+   "op": "<",
+   "threshold": 50.0,
+   "pass": true
+  },
+  {
+   "check": "ntc_max_cohort_valid_count",
+   "split": "B_columbia",
+   "value": 5.0,
+   "op": "<=",
+   "threshold": 100.0,
+   "pass": true
+  },
+  {
+   "check": "ntc_count_le_20pct_of_median_active_all_cohorts",
+   "split": "B_columbia",
+   "value": -186.0,
+   "op": "<=",
+   "threshold": 0.0,
+   "pass": true,
+   "rule": "NTC_count <= 0.20 * median_active_count in every cohort (value = max excess)",
+   "per_cohort_excess": {
+    "GSE289721_iMGL_polyIC": -186.0,
+    "GSE289721_iMGL_vehicle": -191.60000000000002
+   },
+   "per_cohort_ratio": {
+    "GSE289721_iMGL_polyIC": 0.005235602094240838,
+    "GSE289721_iMGL_vehicle": 0.00508646998982706
+   }
+  },
+  {
+   "check": "ntc_M_total_le_0.50_median_active",
+   "split": "B_columbia",
+   "value": 0.9873483229695236,
+   "op": "<=",
+   "threshold": 0.5,
+   "pass": false,
+   "denominator": "predicted (primary, Section 6.4)",
+   "per_cohort_predicted": {
+    "GSE289721_iMGL_polyIC": 0.9873483229695236,
+    "GSE289721_iMGL_vehicle": 0.9567574102067432
+   },
+   "per_cohort_observed_descriptive": {
+    "GSE289721_iMGL_polyIC": 0.3111257277572612,
+    "GSE289721_iMGL_vehicle": 0.2988550507417451
+   },
+   "observed_denominator_decision_descriptive": true
+  },
+  {
+   "check": "ntc_M_correction_le_0.25_median_active",
+   "split": "B_columbia",
+   "value": 0.026199019017960245,
+   "op": "<=",
+   "threshold": 0.25,
+   "pass": true,
+   "denominator": "predicted (primary, Sections 3.2 and 6.4)",
+   "per_cohort_predicted": {
+    "GSE289721_iMGL_polyIC": 0.026199019017960245,
+    "GSE289721_iMGL_vehicle": 0.016814023757398086
+   },
+   "per_cohort_observed_descriptive": {
+    "GSE289721_iMGL_polyIC": 0.001423702931455088,
+    "GSE289721_iMGL_vehicle": 0.0014849919969557631
+   },
+   "observed_denominator_decision_descriptive": true
+  },
+  {
+   "check": "lineage_leakage_zero_ntc_frac",
+   "split": "A",
+   "value": 0.08457082028821868,
+   "op": "<",
+   "threshold": 0.02,
+   "pass": false,
+   "n_empty_lists": 0
+  },
+  {
+   "check": "lineage_leakage_zero_ntc_frac",
+   "split": "B_columbia",
+   "value": 0.08499371036487606,
+   "op": "<",
+   "threshold": 0.02,
+   "pass": false,
+   "n_empty_lists": 0
+  },
+  {
+   "check": "C_IFNG_Z",
+   "split": "outer_A_microglia",
+   "value": 27.62642688127079,
+   "op": ">=",
+   "threshold": 22.064,
+   "pass": true
+  },
+  {
+   "check": "C_IFNG_sign_acc",
+   "split": "outer_A_microglia",
+   "value": 0.8566912539515279,
+   "op": ">=",
+   "threshold": 0.8,
+   "pass": true
+  },
+  {
+   "check": "C_integrity_smoke__k562_MYC_KD",
+   "split": "outer_A_microglia",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 898,
+   "n_invalid_tokens": 0,
+   "n_up": 400,
+   "n_down": 498,
+   "status": "ok",
+   "valid_token_ratio_descriptive": 1.0,
+   "marker_hits_up_in_up": [
+    "ALAS2",
+    "BLVRB",
+    "FAM210B",
+    "GYPA",
+    "GYPB",
+    "HBG1",
+    "HBG2",
+    "HBZ",
+    "SLC25A37"
+   ],
+   "marker_hits_down_in_down": [
+    "ENO1",
+    "GAPDH",
+    "HMGA1",
+    "HSP90AA1",
+    "HSPD1",
+    "MYC",
+    "NCL",
+    "NME1",
+    "NOP56",
+    "NPM1",
+    "PPP1R14B",
+    "SRM",
+    "TOMM40"
+   ],
+   "marker_wrong_sign": [
+    "TFRC"
+   ]
+  },
+  {
+   "check": "C_integrity_smoke__tahoe_Panobinostat_0.5uM",
+   "split": "outer_A_microglia",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 988,
+   "n_invalid_tokens": 0,
+   "n_up": 497,
+   "n_down": 491,
+   "status": "truncated",
+   "valid_token_ratio_descriptive": 1.0,
+   "marker_hits_up_in_up": [
+    "AREG",
+    "H1-0",
+    "H1-2",
+    "H3-3B",
+    "HSP90AA1",
+    "STMN1"
+   ],
+   "marker_hits_down_in_down": [
+    "CA12",
+    "MDM2",
+    "SMAD3"
+   ],
+   "marker_wrong_sign": []
+  },
+  {
+   "check": "C_IFNG_Z",
+   "split": "outer_A_astrocytes",
+   "value": 26.40586284127253,
+   "op": ">=",
+   "threshold": 22.064,
+   "pass": true
+  },
+  {
+   "check": "C_IFNG_sign_acc",
+   "split": "outer_A_astrocytes",
+   "value": 0.8548728813559322,
+   "op": ">=",
+   "threshold": 0.8,
+   "pass": true
+  },
+  {
+   "check": "C_integrity_smoke__k562_MYC_KD",
+   "split": "outer_A_astrocytes",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 804,
+   "n_invalid_tokens": 0,
+   "n_up": 399,
+   "n_down": 405,
+   "status": "ok",
+   "valid_token_ratio_descriptive": 1.0,
+   "marker_hits_up_in_up": [
+    "ALAS2",
+    "BLVRB",
+    "FAM210B",
+    "GYPA",
+    "GYPB",
+    "HBG2",
+    "HBZ",
+    "SLC25A37"
+   ],
+   "marker_hits_down_in_down": [
+    "ENO1",
+    "GAPDH",
+    "HMGA1",
+    "HSP90AA1",
+    "HSPD1",
+    "MYC",
+    "NCL",
+    "NME1",
+    "NOP56",
+    "NPM1",
+    "PPP1R14B",
+    "SRM",
+    "TOMM40"
+   ],
+   "marker_wrong_sign": [
+    "TFRC"
+   ]
+  },
+  {
+   "check": "C_integrity_smoke__tahoe_Panobinostat_0.5uM",
+   "split": "outer_A_astrocytes",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 983,
+   "n_invalid_tokens": 0,
+   "n_up": 500,
+   "n_down": 483,
+   "status": "truncated",
+   "valid_token_ratio_descriptive": 1.0,
+   "marker_hits_up_in_up": [
+    "AREG",
+    "H1-0",
+    "H1-2",
+    "H3-3B",
+    "HSP90AA1",
+    "STMN1"
+   ],
+   "marker_hits_down_in_down": [
+    "CA12",
+    "MDM2",
+    "SMAD3"
+   ],
+   "marker_wrong_sign": []
+  },
+  {
+   "check": "C_IFNG_Z",
+   "split": "outer_A_neurons",
+   "value": 25.511223418105654,
+   "op": ">=",
+   "threshold": 22.064,
+   "pass": true
+  },
+  {
+   "check": "C_IFNG_sign_acc",
+   "split": "outer_A_neurons",
+   "value": 0.8446808510638298,
+   "op": ">=",
+   "threshold": 0.8,
+   "pass": true
+  },
+  {
+   "check": "C_integrity_smoke__k562_MYC_KD",
+   "split": "outer_A_neurons",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 854,
+   "n_invalid_tokens": 2,
+   "n_up": 391,
+   "n_down": 463,
+   "status": "ok",
+   "valid_token_ratio_descriptive": 0.9976635514018691,
+   "marker_hits_up_in_up": [
+    "ALAS2",
+    "BLVRB",
+    "FAM210B",
+    "GYPA",
+    "GYPB",
+    "HBA1",
+    "HBA2",
+    "HBG2",
+    "HBZ",
+    "SLC25A37"
+   ],
+   "marker_hits_down_in_down": [
+    "ENO1",
+    "GAPDH",
+    "HMGA1",
+    "HSP90AA1",
+    "HSPD1",
+    "MYC",
+    "NCL",
+    "NME1",
+    "NOP56",
+    "NPM1",
+    "PPP1R14B",
+    "SRM",
+    "TOMM40"
+   ],
+   "marker_wrong_sign": [
+    "TFRC"
+   ]
+  },
+  {
+   "check": "C_integrity_smoke__tahoe_Panobinostat_0.5uM",
+   "split": "outer_A_neurons",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 997,
+   "n_invalid_tokens": 0,
+   "n_up": 499,
+   "n_down": 498,
+   "status": "truncated",
+   "valid_token_ratio_descriptive": 1.0,
+   "marker_hits_up_in_up": [
+    "AREG",
+    "H1-0",
+    "H1-2",
+    "H3-3B",
+    "HSP90AA1",
+    "STMN1"
+   ],
+   "marker_hits_down_in_down": [
+    "CA12",
+    "MDM2",
+    "SMAD3"
+   ],
+   "marker_wrong_sign": [
+    "E2F1"
+   ]
+  },
+  {
+   "check": "C_IFNG_Z",
+   "split": "outer_B_columbia",
+   "value": 28.122379037559252,
+   "op": ">=",
+   "threshold": 22.064,
+   "pass": true
+  },
+  {
+   "check": "C_IFNG_sign_acc",
+   "split": "outer_B_columbia",
+   "value": 0.8674443266171792,
+   "op": ">=",
+   "threshold": 0.8,
+   "pass": true
+  },
+  {
+   "check": "C_integrity_smoke__k562_MYC_KD",
+   "split": "outer_B_columbia",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 778,
+   "n_invalid_tokens": 0,
+   "n_up": 356,
+   "n_down": 422,
+   "status": "ok",
+   "valid_token_ratio_descriptive": 1.0,
+   "marker_hits_up_in_up": [
+    "ALAS2",
+    "BLVRB",
+    "FAM210B",
+    "GYPA",
+    "GYPB",
+    "HBA2",
+    "HBZ",
+    "KEL",
+    "SLC25A37"
+   ],
+   "marker_hits_down_in_down": [
+    "ENO1",
+    "GAPDH",
+    "HMGA1",
+    "HSP90AA1",
+    "HSPD1",
+    "MYC",
+    "NCL",
+    "NME1",
+    "NOP56",
+    "NPM1",
+    "PPP1R14B",
+    "SRM",
+    "TOMM40"
+   ],
+   "marker_wrong_sign": [
+    "TFRC"
+   ]
+  },
+  {
+   "check": "C_integrity_smoke__tahoe_Panobinostat_0.5uM",
+   "split": "outer_B_columbia",
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 1.0,
+   "pass": true,
+   "n_valid": 991,
+   "n_invalid_tokens": 0,
+   "n_up": 503,
+   "n_down": 488,
+   "status": "truncated",
+   "valid_token_ratio_descriptive": 1.0,
+   "marker_hits_up_in_up": [
+    "AREG",
+    "H1-0",
+    "H1-2",
+    "H3-3B",
+    "HSP90AA1",
+    "STMN1"
+   ],
+   "marker_hits_down_in_down": [
+    "CA12",
+    "MDM2",
+    "SMAD3"
+   ],
+   "marker_wrong_sign": [
+    "MCM3"
+   ]
+  }
+ ],
+ "budgets": {
+  "n_perm": 1000,
+  "n_boot": 10000,
+  "n_shuffle_A": 1000,
+  "n_perm_B": 720,
+  "split_c": true
+ },
+ "primary_arm": "arm3 (multi-lineage LoRA + cross-fitted brain decoder)",
+ "decision_rule": "conjunctive; any failed check stops Gate 3 (docs/gate2_design.md Section 3.2)",
+ "gate3_started": false,
+ "gate2_run_id": "81bfe3eaee3b657b105dcb4f9e652379f25d7600be07af1c78cc0ae5bcc5fca7",
+ "mode": "7030",
+ "prediction_seal_sha256": "50a18238c9d4646499fa30e1b8642579f6aca5d743b97fd9f24a273103f6272c",
+ "outcomes_opened": true
+}

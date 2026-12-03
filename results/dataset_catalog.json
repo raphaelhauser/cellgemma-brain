@@ -1,0 +1,598 @@
+{
+  "generated": "2026-12-02",
+  "inclusion_criteria": [
+    "human only (HGNC symbols); no mouse, no non-brain cancer lines",
+    "public direct download (no login)",
+    "per-cell perturbation labels + >=30 NTC/vehicle cells and >=30 cells/perturbation",
+    "raw UMI counts verified (integer X or counts layer) before log1p-CP10k"
+  ],
+  "datasets": [
+    {
+      "id": "GSE335887",
+      "source": "GEO",
+      "citation": "McQuade & Kampmann, Neuron 2026",
+      "lineage": "microglia",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE335nnn/GSE335887/suppl/"
+      ],
+      "reason": "Gate 1 microglia (iTF/iMG CROP-seq)",
+      "status": "ingested",
+      "cohorts": [
+        "GSE335887_iTF_crop",
+        "GSE335887_iMG_cite_crop",
+        "GSE335887_iTF_cite_crop"
+      ],
+      "lineages": [
+        "microglia"
+      ],
+      "cells": 32700,
+      "ntc_cells": 2219,
+      "targets": 31,
+      "cohort_target_pairs": 89,
+      "active_targets_fdr05_ge100": 16
+    },
+    {
+      "id": "GSE289721",
+      "source": "GEO",
+      "citation": "Cardona et al. 2025",
+      "lineage": "microglia",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE289nnn/GSE289721/suppl/"
+      ],
+      "reason": "Gate 1 microglia (iMGL vehicle/polyIC)",
+      "status": "ingested",
+      "cohorts": [
+        "GSE289721_iMGL_vehicle",
+        "GSE289721_iMGL_polyIC"
+      ],
+      "lineages": [
+        "microglia"
+      ],
+      "cells": 11678,
+      "ntc_cells": 2753,
+      "targets": 6,
+      "cohort_target_pairs": 12,
+      "active_targets_fdr05_ge100": 3
+    },
+    {
+      "id": "GSE178317",
+      "source": "GEO",
+      "citation": "Drager et al., Nat Neurosci 2022 (DragerKampmann2022)",
+      "lineage": "microglia",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE178nnn/GSE178317/suppl/GSE178317_RAW.tar"
+      ],
+      "reason": "sgRNAenrichment h5 files hold only 33,538 Gene Expression features (no guide features); not in scPerturb v1.4; no per-cell sgRNA table on CRISPRbrain/Figshare/Zenodo. Needs re-processing of SRA guide FASTQs.",
+      "status": "unavailable"
+    },
+    {
+      "id": "GSE182308",
+      "source": "GEO",
+      "citation": "Leng et al., Nat Neurosci 2022",
+      "lineage": "astrocytes",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182308/suppl/GSE182308_RAW.tar"
+      ],
+      "reason": "iAstrocyte CROP-seq Veh/ITC",
+      "status": "ingested",
+      "cohorts": [
+        "GSE182308_iAstrocytes_Veh",
+        "GSE182308_iAstrocytes_ITC"
+      ],
+      "lineages": [
+        "astrocytes"
+      ],
+      "cells": 48450,
+      "ntc_cells": 1783,
+      "targets": 30,
+      "cohort_target_pairs": 60,
+      "active_targets_fdr05_ge100": 20
+    },
+    {
+      "id": "GSE152988_GEO",
+      "source": "GEO",
+      "citation": "Tian et al., Nat Neurosci 2021",
+      "lineage": "neurons",
+      "modality": "CRISPRi/CRISPRa",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152988/suppl/GSE152988_RAW.tar"
+      ],
+      "reason": "GEO h5 files are Gene Expression only; superseded by the scPerturb TianKampmann2021 h5ad files (per-cell labels)",
+      "status": "excluded"
+    },
+    {
+      "id": "scPerturb_TianKampmann2021_CRISPRi",
+      "source": "scPerturb v1.4 (Zenodo 13350497)",
+      "geo": "GSE152988",
+      "citation": "Tian et al., Nat Neurosci 2021",
+      "lineage": "neurons",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://zenodo.org/records/13350497/files/TianKampmann2021_CRISPRi.h5ad"
+      ],
+      "reason": "raw integer counts in X; single-guide labels; 437 controls",
+      "status": "ingested",
+      "cohorts": [
+        "Tian2021_iNeurons_CRISPRi"
+      ],
+      "lineages": [
+        "neurons"
+      ],
+      "cells": 32300,
+      "ntc_cells": 437,
+      "targets": 184,
+      "cohort_target_pairs": 184,
+      "active_targets_fdr05_ge100": 2
+    },
+    {
+      "id": "scPerturb_TianKampmann2021_CRISPRa",
+      "source": "scPerturb v1.4 (Zenodo 13350497)",
+      "geo": "GSE152988",
+      "citation": "Tian et al., Nat Neurosci 2021",
+      "lineage": "neurons",
+      "modality": "CRISPRa",
+      "urls": [
+        "https://zenodo.org/records/13350497/files/TianKampmann2021_CRISPRa.h5ad"
+      ],
+      "reason": "raw integer counts in X; single-guide labels; 434 controls",
+      "status": "ingested",
+      "cohorts": [
+        "Tian2021_iNeurons_CRISPRa"
+      ],
+      "lineages": [
+        "neurons"
+      ],
+      "cells": 21193,
+      "ntc_cells": 434,
+      "targets": 100,
+      "cohort_target_pairs": 100,
+      "active_targets_fdr05_ge100": 14
+    },
+    {
+      "id": "scPerturb_TianKampmann2019_day7neuron",
+      "source": "scPerturb v1.4 (Zenodo 13350497)",
+      "geo": "GSE124703",
+      "citation": "Tian et al., Neuron 2019",
+      "lineage": "neurons",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://zenodo.org/records/13350497/files/TianKampmann2019_day7neuron.h5ad"
+      ],
+      "reason": "raw counts, but scPerturb keeps every guide-called barcode (median ~100 UMI) with mostly 1-UMI guide calls. Lenient filter (>=1000 UMI, >=500 genes, >=2 guide UMI, nperts==1; 1,270 cells, 110 NTC): only 36% of 11 targets knocked down (median target log2FC +0.07) -> ambient guide calls, fails on-target gate. Strict filter (>=2000 UMI, >=800 genes, >=3 guide UMI): 15 NTC cells < 30. | build produced 0 cohorts: RuntimeError: [Tian2019_iNeurons_day7_CRISPRi] Insufficient NTC cells: 15 < 30; 0 cohorts built (see parse_gaps / build log)",
+      "excluded_subcohorts": [
+        {
+          "cohort_id": "Tian2019_iNeurons_day7_CRISPRi",
+          "reason": "RuntimeError: [Tian2019_iNeurons_day7_CRISPRi] Insufficient NTC cells: 15 < 30"
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "id": "scPerturb_TianKampmann2019_iPSC",
+      "source": "scPerturb v1.4 (Zenodo 13350497)",
+      "geo": "GSE124703",
+      "citation": "Tian et al., Neuron 2019",
+      "lineage": "iPSC (pluripotent)",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://zenodo.org/records/13350497/files/TianKampmann2019_iPSC.h5ad"
+      ],
+      "reason": "undifferentiated iPSCs are pluripotent, not a brain/neural lineage; downloaded and inspected only (275,708 barcodes, 10,687 controls)",
+      "status": "excluded"
+    },
+    {
+      "id": "scPerturb_SantinhaPlatt2023",
+      "source": "scPerturb v1.4 (Zenodo 13350497)",
+      "citation": "Santinha et al. 2023",
+      "lineage": "brain (mouse)",
+      "modality": "CRISPR-KO in vivo",
+      "urls": [
+        "https://zenodo.org/records/13350497/files/SantinhaPlatt2023.h5ad"
+      ],
+      "reason": "mouse",
+      "status": "excluded"
+    },
+    {
+      "id": "scPerturb_other_49_files",
+      "source": "scPerturb v1.4 (Zenodo 13350497)",
+      "citation": "various",
+      "lineage": "non-neural",
+      "modality": "various",
+      "urls": [
+        "https://zenodo.org/records/13350497"
+      ],
+      "reason": "K562/RPE1/Jurkat/HepG2/A549/MCF7/T cells/monocytes/hESC TF atlas etc.: non-brain lines",
+      "status": "excluded"
+    },
+    {
+      "id": "DragerKampmann2022_scPerturb",
+      "source": "scPerturb",
+      "citation": "Drager 2022",
+      "lineage": "microglia",
+      "modality": "CRISPRi",
+      "urls": [],
+      "reason": "not present in scPerturb v1.4 RNA (or ATAC) records",
+      "status": "unavailable"
+    },
+    {
+      "id": "Lalli2020_scPerturb",
+      "source": "scPerturb",
+      "citation": "Lalli 2020",
+      "lineage": "neurons",
+      "modality": "CRISPR",
+      "urls": [],
+      "reason": "not present in scPerturb v1.4; ingested from GEO GSE142078 instead",
+      "status": "unavailable"
+    },
+    {
+      "id": "GSE142078",
+      "source": "GEO",
+      "citation": "Lalli et al., Genome Res 2020",
+      "lineage": "neurons",
+      "modality": "CRISPR (LUHMES)",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE142nnn/GSE142078/suppl/GSE142078_RAW.tar"
+      ],
+      "reason": "LUHMES day-8 neurons; per-run mtx + Cell_Guide_Lookup (one guide per cell; Nontargeting controls)",
+      "status": "ingested",
+      "cohorts": [
+        "GSE142078_LUHMES_neurons"
+      ],
+      "lineages": [
+        "neurons"
+      ],
+      "cells": 8843,
+      "ntc_cells": 942,
+      "targets": 14,
+      "cohort_target_pairs": 14,
+      "active_targets_fdr05_ge100": 1
+    },
+    {
+      "id": "GSE284197",
+      "source": "GEO",
+      "citation": "Cortical cell-fate TF CRISPRi screen, Nature 2025 (PMID 41565813)",
+      "lineage": "neural_progenitors",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284197/suppl/GSE284197_screen.h5ad"
+      ],
+      "reason": "primary human fetal cortical radial glia culture; per-cell Gene_target_single; NT controls",
+      "status": "ingested",
+      "cohorts": [
+        "GSE284197_fetalCortex_CRISPRi_D0_RadialGlia",
+        "GSE284197_fetalCortex_CRISPRi_D7_ExcitatoryNeurons",
+        "GSE284197_fetalCortex_CRISPRi_D7_InhibitoryNeurons",
+        "GSE284197_fetalCortex_CRISPRi_D7_RadialGlia"
+      ],
+      "lineages": [
+        "neural_progenitors",
+        "neurons"
+      ],
+      "cells": 31766,
+      "ntc_cells": 3286,
+      "targets": 44,
+      "cohort_target_pairs": 154,
+      "active_targets_fdr05_ge100": 30
+    },
+    {
+      "id": "GSE289235",
+      "source": "GEO",
+      "citation": "CRISPRi screen for modifiers of neuronal activity (PMID 42669708)",
+      "lineage": "neurons",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8787nnn/GSM8787485/suppl/GSM8787485_EXP224.h5ad"
+      ],
+      "reason": "iPSC-NGN2 neurons day 21; obs guide labels",
+      "status": "ingested",
+      "cohorts": [
+        "GSE289235_iNeurons_CRISPRi"
+      ],
+      "lineages": [
+        "neurons"
+      ],
+      "cells": 10618,
+      "ntc_cells": 522,
+      "targets": 40,
+      "cohort_target_pairs": 40,
+      "active_targets_fdr05_ge100": 12
+    },
+    {
+      "id": "GSE250378",
+      "source": "GEO",
+      "citation": "Sun et al. 2024 (Kampmann/Willsey), hcASD CROP-seq",
+      "lineage": "neural_progenitors",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE250nnn/GSE250378/suppl/GSE250378_RAW.tar"
+      ],
+      "reason": "NPC differentiation D0/D2/D4; 10X h5ad + guide-PCR h5ad per library",
+      "status": "ingested",
+      "cohorts": [
+        "GSE250378_NPC_neurogenesis_D0",
+        "GSE250378_NPC_neurogenesis_D2",
+        "GSE250378_NPC_neurogenesis_D4"
+      ],
+      "lineages": [
+        "neural_progenitors"
+      ],
+      "cells": 60494,
+      "ntc_cells": 4577,
+      "targets": 87,
+      "cohort_target_pairs": 261,
+      "active_targets_fdr05_ge100": 57
+    },
+    {
+      "id": "GSE272093",
+      "source": "GEO",
+      "citation": "Leng et al., Neuron 2024 (iAssembloids)",
+      "lineage": "neurons",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE272nnn/GSE272093/suppl/GSE272093_RAW.tar",
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE272nnn/GSE272093/suppl/GSE272093_sgRNA_assignments.txt.gz"
+      ],
+      "reason": "iNeurons in 2D monoculture vs iAssembloid (neuron+astrocyte+microglia); neuron-enriched libraries",
+      "excluded_subcohorts": [
+        {
+          "cohort_id": "GSE272093_iNeurons_Monoculture_EL1",
+          "reason": "ValueError: guide signal diffuse/ambient in GSE272093_iNeurons_Monoculture_EL1 GSM8392917_EL1_Day14_: median top-guide fraction 0.214 (< 0.3) over 1533 cells with >= 10 guide UMI; no single-guide identity"
+        }
+      ],
+      "status": "ingested",
+      "cohorts": [
+        "GSE272093_iNeurons_iAssembloid",
+        "GSE272093_iNeurons_Monoculture_2DCROP"
+      ],
+      "lineages": [
+        "neurons",
+        "organoids"
+      ],
+      "cells": 76226,
+      "ntc_cells": 1935,
+      "targets": 35,
+      "cohort_target_pairs": 68,
+      "active_targets_fdr05_ge100": 2
+    },
+    {
+      "id": "GSE311359",
+      "source": "GEO",
+      "citation": "MS risk loci Perturb-seq in iPSC microglia (2025)",
+      "lineage": "microglia",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE311nnn/GSE311359/suppl/GSE311359_RAW.tar"
+      ],
+      "reason": "iMGL; CRISPR Guide Capture features in mtx; TSS-targeting guides only (enhancer guides excluded)",
+      "status": "ingested",
+      "cohorts": [
+        "GSE311359_iMGL_CRISPRi_TSS"
+      ],
+      "lineages": [
+        "microglia"
+      ],
+      "cells": 2773,
+      "ntc_cells": 1046,
+      "targets": 10,
+      "cohort_target_pairs": 10,
+      "active_targets_fdr05_ge100": 4
+    },
+    {
+      "id": "GSE200774",
+      "source": "GEO",
+      "citation": "Townsley/Deans et al. (Brennand lab), Nat Commun 2025",
+      "lineage": "neurons",
+      "modality": "CRISPRa",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200774/suppl/GSE200774_RAW.tar"
+      ],
+      "reason": "iGLUT D7/D21 ECCITE-seq; GDO guide matrices called in-house",
+      "status": "ingested",
+      "cohorts": [
+        "GSE200774_iGLUT_CRISPRa_D7",
+        "GSE200774_iGLUT_CRISPRa_D21"
+      ],
+      "lineages": [
+        "neurons"
+      ],
+      "cells": 4143,
+      "ntc_cells": 299,
+      "targets": 11,
+      "cohort_target_pairs": 12,
+      "active_targets_fdr05_ge100": 3
+    },
+    {
+      "id": "GSE319096",
+      "source": "GEO",
+      "citation": "Brennand lab NDD-gene CRISPR screen (2026)",
+      "lineage": "neurons/neural_progenitors",
+      "modality": "CRISPR-KO",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE319nnn/GSE319096/suppl/GSE319096_RAW.tar"
+      ],
+      "reason": "NPC, iGLUT D7, iGLUT D21, iGABA D36; GDO guide matrices called in-house",
+      "excluded_subcohorts": [
+        {
+          "cohort_id": "GSE319096_NPC_CRISPRko",
+          "reason": "ValueError: guide signal diffuse/ambient in GSE319096_NPC_CRISPRko MG1: median top-guide fraction 0.076 (< 0.3) over 27730 cells with >= 10 guide UMI; no single-guide identity"
+        },
+        {
+          "cohort_id": "GSE319096_iGLUT_D7_CRISPRko",
+          "reason": "ValueError: guide signal diffuse/ambient in GSE319096_iGLUT_D7_CRISPRko MG5: median top-guide fraction 0.252 (< 0.3) over 24511 cells with >= 10 guide UMI; no single-guide identity"
+        },
+        {
+          "cohort_id": "GSE319096_iGABA_D36_CRISPRko",
+          "reason": "ValueError: guide signal diffuse/ambient in GSE319096_iGABA_D36_CRISPRko MG12: median top-guide fraction 0.235 (< 0.3) over 1021 cells with >= 10 guide UMI; no single-guide identity"
+        }
+      ],
+      "status": "ingested",
+      "cohorts": [
+        "GSE319096_iGLUT_D21_CRISPRko"
+      ],
+      "lineages": [
+        "neurons"
+      ],
+      "cells": 10818,
+      "ntc_cells": 663,
+      "targets": 24,
+      "cohort_target_pairs": 24,
+      "active_targets_fdr05_ge100": 4
+    },
+    {
+      "id": "CHOOSE_Li2023",
+      "source": "Zenodo 8074791",
+      "citation": "Li et al., Nature 2023 (CHOOSE)",
+      "lineage": "organoids",
+      "modality": "CRISPR-KO",
+      "urls": [
+        "https://zenodo.org/records/8074791"
+      ],
+      "reason": "counts only inside a 7.4 GB Seurat .rds (CHOOSE_full_dataset_srt.rds); no h5ad/mtx; needs an R/Seurat conversion step not available in the cellgemma-brain container (metadata.tsv has per-cell gRNA)",
+      "status": "unavailable"
+    },
+    {
+      "id": "Fleck2023_Pando",
+      "source": "Zenodo 7687749",
+      "citation": "Fleck et al., Nature 2023",
+      "lineage": "organoids",
+      "modality": "CRISPR-KO",
+      "urls": [
+        "https://zenodo.org/records/7687749"
+      ],
+      "reason": "CROP-seq object only as Seurat .rds inside an 18 GB tar.gz; RNA_data.h5ad is the unperturbed timecourse",
+      "status": "unavailable"
+    },
+    {
+      "id": "GSE271853",
+      "source": "GEO",
+      "citation": "Geschwind lab ASD TF CRISPRi in NPCs (PMID 41611887)",
+      "lineage": "neural_progenitors",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271853/suppl/"
+      ],
+      "reason": "counts only in a 10 GB Seurat v5 .rds; needs R conversion",
+      "status": "unavailable"
+    },
+    {
+      "id": "GSE236057",
+      "source": "GEO",
+      "citation": "Green et al. 2025, NHA enhancer CRISPRi",
+      "lineage": "astrocytes",
+      "modality": "CRISPRi",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236057/suppl/"
+      ],
+      "reason": "high-MOI enhancer screen (up to ~17 guides/cell): no clean single-perturbation cells or guide-free NTC baseline",
+      "status": "excluded"
+    },
+    {
+      "id": "GSE225814",
+      "source": "GEO",
+      "citation": "Rummel et al. 2023",
+      "lineage": "neurons",
+      "modality": "CRISPRi (enhancers)",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225814/suppl/"
+      ],
+      "reason": "non-coding regulatory-element targets, not genes",
+      "status": "excluded"
+    },
+    {
+      "id": "GSE292632/GSE270828",
+      "source": "GEO",
+      "citation": "NPC non-coding CRISPRi (HARs)",
+      "lineage": "neural_progenitors",
+      "modality": "CRISPRi (non-coding)",
+      "urls": [],
+      "reason": "non-coding targets, not genes",
+      "status": "excluded"
+    },
+    {
+      "id": "GSE354698",
+      "source": "GEO",
+      "citation": "arrayed TF-iMG screen",
+      "lineage": "microglia",
+      "modality": "arrayed CRISPR",
+      "urls": [],
+      "reason": "Seurat .rds only; most target labels masked",
+      "status": "excluded"
+    },
+    {
+      "id": "GSE207099",
+      "source": "GEO",
+      "citation": "AD/PSP regulatory regions CROP-seq",
+      "lineage": "neurons/microglia",
+      "modality": "CRISPRi",
+      "urls": [],
+      "reason": "guide assignments only, no count matrices",
+      "status": "unavailable"
+    },
+    {
+      "id": "GSE175721",
+      "source": "GEO",
+      "citation": "Cakir et al. 2022",
+      "lineage": "organoids",
+      "modality": "CRISPRi",
+      "urls": [],
+      "reason": "GEX-only matrices; no guide features",
+      "status": "unavailable"
+    },
+    {
+      "id": "GSE272094",
+      "source": "GEO",
+      "citation": "Leng 2024 sister series",
+      "lineage": "neurons",
+      "modality": "CRISPRi",
+      "urls": [],
+      "reason": "no guide data",
+      "status": "unavailable"
+    },
+    {
+      "id": "Jin2020_GSE157977",
+      "source": "GEO",
+      "citation": "Jin et al., Science 2020",
+      "lineage": "brain (mouse)",
+      "modality": "in vivo Perturb-seq",
+      "urls": [],
+      "reason": "mouse",
+      "status": "excluded"
+    },
+    {
+      "id": "GSE249416/GSE274058/GSE218732",
+      "source": "GEO",
+      "citation": "in vivo Perturb-seq / SPEAC-seq",
+      "lineage": "brain (mouse)",
+      "modality": "various",
+      "urls": [],
+      "reason": "mouse",
+      "status": "excluded"
+    },
+    {
+      "id": "GSE253842",
+      "source": "GEO",
+      "citation": "SH-SY5Y screen",
+      "lineage": "neuroblastoma",
+      "modality": "CRISPR",
+      "urls": [],
+      "reason": "cancer cell line",
+      "status": "excluded"
+    },
+    {
+      "id": "PerturBase",
+      "source": "http://www.perturbase.cn",
+      "citation": "PerturBase",
+      "lineage": "-",
+      "modality": "-",
+      "urls": [
+        "http://www.perturbase.cn"
+      ],
+      "reason": "human neural entries (Tian 2019/2021, Lalli 2020, teratoma) link back to GEO/scPerturb; nothing new",
+      "status": "excluded"
+    }
+  ]
+}

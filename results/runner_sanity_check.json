@@ -1,0 +1,469 @@
+{
+  "runner": "scripts/02_run_gate1_vllm.py (unmodified) --backend hf, bf16, SDPA, max_tokens=2048",
+  "scoring": "microglia-rejuvenation-screener/scripts/06_analyze_phase2.py PART 3 (replicated); fresh rng(123) 1,000-perm null + a 10,000-perm null for precision",
+  "colab_reference": "vLLM bf16 on Colab GPU, max_tokens=2048",
+  "GSE255658_iMGL_IFNG": {
+    "Greedy_T0": {
+      "colab_reported": {
+        "wetlab_concordance_z": 28.32,
+        "sign_accuracy": 0.8532,
+        "stage2_spearman": 0.114,
+        "n_deg": 1012,
+        "top5_up": [
+          "CXCL9",
+          "CXCL10",
+          "IDO1",
+          "GBP1",
+          "GBP5"
+        ],
+        "top5_down": [
+          "SPP1",
+          "MT-ND2",
+          "APLP2",
+          "MT-ND3",
+          "SELENOP"
+        ]
+      },
+      "colab_rescored_here": {
+        "n_up": 506,
+        "n_down": 506,
+        "n_deg": 1012,
+        "signed_score": 0.09334,
+        "wetlab_concordance_z": 27.491,
+        "wetlab_p": 0.001,
+        "wetlab_concordance_z_10k_perm": 27.602,
+        "sign_accuracy": 0.8532,
+        "n_sign_evaluated": 954,
+        "stage2_spearman": 0.114,
+        "stage2_pearson": 0.3588,
+        "residual_only_spearman": 0.128,
+        "mean_shift_only_spearman": 0.1098,
+        "top10_up": [
+          "CXCL9",
+          "CXCL10",
+          "IDO1",
+          "GBP1",
+          "GBP5",
+          "CD74",
+          "LYZ",
+          "HLA-DPA1",
+          "TMSB10",
+          "HLA-DPB1"
+        ],
+        "top10_down": [
+          "SPP1",
+          "MT-ND2",
+          "APLP2",
+          "MT-ND3",
+          "SELENOP",
+          "DAB2",
+          "CD84",
+          "ATP6AP2",
+          "MT-ND4",
+          "MT-CYB"
+        ]
+      },
+      "colab_gen_tokens": 2048,
+      "sherlock": {
+        "backend": "hf",
+        "temperature": 0.0,
+        "valid_token_ratio": 1.0,
+        "n_invalid_tokens": 0,
+        "n_up": 510,
+        "n_down": 505,
+        "raw_output_chars": 7403,
+        "raw_output_head": "+CXCL9 -SPP1 +CXCL10 -MT-ND2 +IDO1 -APLP2 +GBP5 -SELENOP +GBP1 -DAB2 +CD74 -MT-ND3 +HLA-DPA1 -APOC1 +LYZ -GPNMB +HLA-DPB1 -CD84 +TMSB10 -VSIG4 +HLA-A -MT-CYB +M",
+        "n_deg": 1015,
+        "signed_score": 0.09439,
+        "wetlab_concordance_z": 27.58,
+        "wetlab_p": 0.001,
+        "wetlab_concordance_z_10k_perm": 27.772,
+        "sign_accuracy": 0.8484,
+        "n_sign_evaluated": 950,
+        "stage2_spearman": 0.1149,
+        "stage2_pearson": 0.3642,
+        "residual_only_spearman": 0.1247,
+        "mean_shift_only_spearman": 0.1098,
+        "top10_up": [
+          "CXCL9",
+          "CXCL10",
+          "IDO1",
+          "GBP5",
+          "GBP1",
+          "CD74",
+          "HLA-DPA1",
+          "LYZ",
+          "HLA-DPB1",
+          "TMSB10"
+        ],
+        "top10_down": [
+          "SPP1",
+          "MT-ND2",
+          "APLP2",
+          "SELENOP",
+          "DAB2",
+          "MT-ND3",
+          "APOC1",
+          "GPNMB",
+          "CD84",
+          "VSIG4"
+        ]
+      },
+      "sherlock_vs_colab_lists": {
+        "up": {
+          "jaccard": 0.5074,
+          "top50_overlap": 44,
+          "identical_prefix_len": 3,
+          "identical": false
+        },
+        "down": {
+          "jaccard": 0.6711,
+          "top50_overlap": 37,
+          "identical_prefix_len": 3,
+          "identical": false
+        }
+      }
+    },
+    "Stochastic_T0.7_rep0": {
+      "colab_reported": {
+        "wetlab_concordance_z": 27.071,
+        "sign_accuracy": 0.8482,
+        "stage2_spearman": 0.123,
+        "n_deg": 1018
+      },
+      "colab_rescored_here": {
+        "n_up": 510,
+        "n_down": 508,
+        "n_deg": 1018,
+        "signed_score": 0.09095,
+        "wetlab_concordance_z": 26.879,
+        "wetlab_p": 0.001,
+        "wetlab_concordance_z_10k_perm": 26.66,
+        "sign_accuracy": 0.8482,
+        "n_sign_evaluated": 962,
+        "stage2_spearman": 0.123,
+        "stage2_pearson": 0.3533,
+        "residual_only_spearman": 0.1336,
+        "mean_shift_only_spearman": 0.1098,
+        "top10_up": [
+          "FGL2",
+          "CD74",
+          "HLA-DPA1",
+          "TMSB10",
+          "GBP5",
+          "LYZ",
+          "HLA-DPB1",
+          "HLA-DRA",
+          "HLA-DRB1",
+          "HLA-DRB5"
+        ],
+        "top10_down": [
+          "SPP1",
+          "FTH1",
+          "SELENOP",
+          "DAB2",
+          "APLP2",
+          "APOC1",
+          "GPNMB",
+          "MT-ND3",
+          "CD84",
+          "VSIG4"
+        ]
+      },
+      "colab_gen_tokens": 2048,
+      "sherlock": {
+        "backend": "hf",
+        "temperature": 0.7,
+        "valid_token_ratio": 1.0,
+        "n_invalid_tokens": 0,
+        "n_up": 501,
+        "n_down": 505,
+        "raw_output_chars": 7395,
+        "raw_output_head": "+CXCL9 -MT-ND2 +CXCL10 -SPP1 +IDO1 -APLP2 +GBP1 -SELENOP +GBP5 -DAB2 +HLA-A -MT-ND3 +LYZ -MT-ATP8 +HLA-DPB1 -MT-ND1 +HLA-DPA1 -APOC1 +TMSB10 -GPNMB +CD74 -MT-CY",
+        "n_deg": 1006,
+        "signed_score": 0.09305,
+        "wetlab_concordance_z": 27.905,
+        "wetlab_p": 0.001,
+        "wetlab_concordance_z_10k_perm": 27.208,
+        "sign_accuracy": 0.8444,
+        "n_sign_evaluated": 945,
+        "stage2_spearman": 0.1288,
+        "stage2_pearson": 0.3587,
+        "residual_only_spearman": 0.1359,
+        "mean_shift_only_spearman": 0.1098,
+        "top10_up": [
+          "CXCL9",
+          "CXCL10",
+          "IDO1",
+          "GBP1",
+          "GBP5",
+          "HLA-A",
+          "LYZ",
+          "HLA-DPB1",
+          "HLA-DPA1",
+          "TMSB10"
+        ],
+        "top10_down": [
+          "MT-ND2",
+          "SPP1",
+          "APLP2",
+          "SELENOP",
+          "DAB2",
+          "MT-ND3",
+          "MT-ATP8",
+          "MT-ND1",
+          "APOC1",
+          "GPNMB"
+        ]
+      },
+      "sherlock_vs_colab_lists": {
+        "up": {
+          "jaccard": 0.5,
+          "top50_overlap": 44,
+          "identical_prefix_len": 0,
+          "identical": false
+        },
+        "down": {
+          "jaccard": 0.7435,
+          "top50_overlap": 38,
+          "identical_prefix_len": 0,
+          "identical": false
+        }
+      }
+    },
+    "verdict": {
+      "criteria": "sign_accuracy >= 0.80 and wetlab_concordance_z > 20 (Colab: 0.853, +28.32)",
+      "pass": true,
+      "delta_z_vs_colab_reported": -0.74,
+      "delta_z_vs_colab_rescored": 0.089,
+      "delta_sign_accuracy_vs_colab": -0.0048
+    }
+  },
+  "smoke__k562_MYC_KD": {
+    "colab_T0.7": {
+      "n_up": 417,
+      "n_down": 341,
+      "n_invalid_tokens": 0,
+      "top10_up": [
+        "GYPB",
+        "BLVRB",
+        "HBZ",
+        "CPXM1",
+        "SLC25A37",
+        "KEL",
+        "ALAS2",
+        "FAM210B",
+        "CRYM",
+        "CTSL"
+      ],
+      "top10_down": [
+        "HMGA1",
+        "VIM",
+        "RPL12",
+        "HSP90AA1",
+        "GAPDH",
+        "ENO1",
+        "TOMM40",
+        "PPP1R14B",
+        "SRM",
+        "CMBL"
+      ]
+    },
+    "sherlock_T0": {
+      "backend": "hf",
+      "temperature": 0.0,
+      "valid_token_ratio": 1.0,
+      "n_invalid_tokens": 0,
+      "n_up": 325,
+      "n_down": 386,
+      "raw_output_chars": 5120,
+      "raw_output_head": "+GYPB -VIM +BLVRB -WDR43 +HBZ -TSR1 +ALAS2 -PSMG1 +SLC25A37 -NDUFAF2 +CRYM -TIMM10 +TXNIP -DCTPP1 +CPXM1 -MRPL15 +LGALS1 -PPAT +CTSL -MGST1 +PSAP -EIF2B3 +UROD ",
+      "top15_up": [
+        "GYPB",
+        "BLVRB",
+        "HBZ",
+        "ALAS2",
+        "SLC25A37",
+        "CRYM",
+        "TXNIP",
+        "CPXM1",
+        "LGALS1",
+        "CTSL",
+        "PSAP",
+        "UROD",
+        "CCND3",
+        "TF",
+        "RHCE"
+      ],
+      "top15_down": [
+        "VIM",
+        "WDR43",
+        "TSR1",
+        "PSMG1",
+        "NDUFAF2",
+        "TIMM10",
+        "DCTPP1",
+        "MRPL15",
+        "PPAT",
+        "MGST1",
+        "EIF2B3",
+        "PAICS",
+        "DCAF13",
+        "PPID",
+        "GLRX2"
+      ],
+      "marker_hits_up_in_up": [
+        "ALAS2",
+        "BLVRB",
+        "FAM210B",
+        "GYPA",
+        "GYPB",
+        "HBA2",
+        "HBG2",
+        "HBZ",
+        "KEL",
+        "SLC25A37"
+      ],
+      "marker_hits_down_in_down": [
+        "ENO1",
+        "GAPDH",
+        "HMGA1",
+        "HSP90AA1",
+        "HSPD1",
+        "MYC",
+        "NCL",
+        "NME1",
+        "NOP56",
+        "NPM1",
+        "PPP1R14B",
+        "SRM",
+        "TOMM40"
+      ],
+      "marker_wrong_sign": [
+        "TFRC"
+      ]
+    },
+    "sherlock_vs_colab_lists": {
+      "up": {
+        "jaccard": 0.354,
+        "top50_overlap": 34,
+        "identical_prefix_len": 3,
+        "identical": false
+      },
+      "down": {
+        "jaccard": 0.6713,
+        "top50_overlap": 14,
+        "identical_prefix_len": 0,
+        "identical": false
+      }
+    },
+    "pass": true
+  },
+  "smoke__tahoe_Panobinostat_0.5uM": {
+    "colab_T0.7": {
+      "n_up": 493,
+      "n_down": 490,
+      "n_invalid_tokens": 0,
+      "top10_up": [
+        "H3-3B",
+        "H1-0",
+        "ZSWIM6",
+        "MYH9",
+        "EXT1",
+        "HSP90AA1",
+        "DHRS2",
+        "AREG",
+        "EGR1",
+        "ALDOA"
+      ],
+      "top10_down": [
+        "MDM2",
+        "CA12",
+        "SMAD3",
+        "PTPRJ",
+        "GRB10",
+        "FNDC3B",
+        "SPTBN1",
+        "NDRG1",
+        "SOD2",
+        "PTK2"
+      ]
+    },
+    "sherlock_T0": {
+      "backend": "hf",
+      "temperature": 0.0,
+      "valid_token_ratio": 1.0,
+      "n_invalid_tokens": 0,
+      "n_up": 505,
+      "n_down": 499,
+      "raw_output_chars": 7392,
+      "raw_output_head": "+HSP90AA1 -MDM2 +H1-0 -CA12 +H3-3B -SMAD3 +DHRS2 -FNDC3B +ARL6IP1 -PTPRJ +JPT1 -NDRG1 +MKI67 -GRB10 +TOP2A -SPTBN1 +CALM2 -SOD2 +AREG -SERPINE1 +CALM1 -GBE1 +RR",
+      "top15_up": [
+        "HSP90AA1",
+        "H1-0",
+        "H3-3B",
+        "DHRS2",
+        "ARL6IP1",
+        "JPT1",
+        "MKI67",
+        "TOP2A",
+        "CALM2",
+        "AREG",
+        "CALM1",
+        "RRM2",
+        "CENPF",
+        "ZSWIM6",
+        "ALDOA"
+      ],
+      "top15_down": [
+        "MDM2",
+        "CA12",
+        "SMAD3",
+        "FNDC3B",
+        "PTPRJ",
+        "NDRG1",
+        "GRB10",
+        "SPTBN1",
+        "SOD2",
+        "SERPINE1",
+        "GBE1",
+        "PDE4D",
+        "PTK2",
+        "USP34",
+        "PARD3"
+      ],
+      "marker_hits_up_in_up": [
+        "AREG",
+        "H1-0",
+        "H1-2",
+        "H3-3B",
+        "HSP90AA1",
+        "STMN1"
+      ],
+      "marker_hits_down_in_down": [
+        "CA12",
+        "MDM2",
+        "SMAD3"
+      ],
+      "marker_wrong_sign": [
+        "E2F1"
+      ]
+    },
+    "sherlock_vs_colab_lists": {
+      "up": {
+        "jaccard": 0.4156,
+        "top50_overlap": 32,
+        "identical_prefix_len": 0,
+        "identical": false
+      },
+      "down": {
+        "jaccard": 0.6763,
+        "top50_overlap": 44,
+        "identical_prefix_len": 3,
+        "identical": false
+      }
+    },
+    "pass": true
+  },
+  "all_pass": true
+}

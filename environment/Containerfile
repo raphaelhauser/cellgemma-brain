@@ -1,0 +1,67 @@
+Bootstrap: docker
+From: python:3.12-slim-bookworm
+
+%labels
+    Description CellGemma-Brain inference/benchmark/LoRA container (glibc 2.36, PyTorch 2.6.0+cu124, transformers 5.22.2)
+    CudaRuntime 12.4 (for NVIDIA drivers that support CUDA 12.4)
+
+%environment
+    export PATH="/opt/cgbrain/bin:$PATH"
+    export PYTHONNOUSERSITE=1
+    export TOKENIZERS_PARALLELISM=false
+
+%post
+    set -eux
+    export DEBIAN_FRONTEND=noninteractive
+    apt-get update && apt-get install -y --no-install-recommends \
+        git curl ca-certificates build-essential && \
+        rm -rf /var/lib/apt/lists/*
+
+    python -m pip install --no-cache-dir uv
+    export UV_LINK_MODE=copy
+    export UV_CACHE_DIR=/tmp/uv-cache
+
+    uv venv /opt/cgbrain --python 3.12
+    uv pip install --python /opt/cgbrain/bin/python --upgrade pip
+
+    # 1) CUDA 12.4 PyTorch ONLY from the cu124 index (the GPU nodes used support CUDA 12.4).
+    #    PyPI vllm==0.34.0 pins torch==2.14.0 built for cu130 -> "NVIDIA driver too old (12040)"; not installed.
+    uv pip install --python /opt/cgbrain/bin/python \
+        --index-url https://download.pytorch.org/whl/cu124 \
+        "torch==2.6.0+cu124"
+
+    # 2) Everything else from PyPI; torch stays pinned at the cu124 build via a constraint.
+    echo "torch==2.6.0+cu124" > /tmp/torch-constraint.txt
+    uv pip install --python /opt/cgbrain/bin/python \
+        --constraint /tmp/torch-constraint.txt \
+        --index-url https://pypi.org/simple \
+        --extra-index-url https://download.pytorch.org/whl/cu124 \
+        --index-strategy unsafe-best-match \
+        "transformers==5.22.2" \
+        "safetensors>=0.8.0" \
+        "huggingface_hub>=1.31.0,<3.0" \
+        "peft>=0.14.0" \
+        "accelerate>=1.2.0" \
+        "anndata>=0.11.0" \
+        "mudata>=0.3.1" \
+        "h5py>=3.12.0" \
+        "scipy>=1.13.0" \
+        "scikit-learn>=1.5.0" \
+        "pandas>=2.2.0" \
+        "numpy>=1.26.0" \
+        "matplotlib>=3.8.0" \
+        "seaborn>=0.13.0" \
+        "requests>=2.31.0"
+
+    rm -rf /tmp/uv-cache /root/.cache /tmp/torch-constraint.txt
+
+    /opt/cgbrain/bin/python - <<'PY'
+import torch, transformers, peft, accelerate, anndata, mudata, h5py, sklearn
+from transformers.models.auto.modeling_auto import MODEL_FOR_CAUSAL_LM_MAPPING_NAMES
+print("torch:", torch.__version__, "cuda:", torch.version.cuda)
+print("transformers:", transformers.__version__, "| peft:", peft.__version__, "| accelerate:", accelerate.__version__)
+print("anndata:", anndata.__version__, "| mudata:", mudata.__version__)
+assert torch.version.cuda == "12.4", f"torch must target CUDA 12.4 , got {torch.version.cuda}"
+assert "Gemma4ForCausalLM" in set(MODEL_FOR_CAUSAL_LM_MAPPING_NAMES.values()), "transformers lacks Gemma4ForCausalLM (google/cellgemma-e4b)"
+print("container OK")
+PY
